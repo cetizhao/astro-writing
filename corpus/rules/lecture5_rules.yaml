@@ -1,0 +1,298 @@
+version: 1
+provenance: greg_lecture
+rules:
+
+  - id: R-L05-001
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §A [16:15]
+    principle: Ask which targets were detected and which population the reported result describes.
+    why: Selection can affect an inference about a wider population. Readers need to know which objects enter the statistic and how relevant limits are handled.
+    applies_at: Results, Analysis, Discussion — anywhere selection effects matter
+    overlaps: []
+    bad_example: We detect O I in 30% of stars and report a mean mass-loss rate for the sample.
+    good_example: We report the mean mass-loss rate for the 30% of stars with O I detections.
+    note: Greg asks what is missing. Check the stated scope before asking for clarification.
+
+  - id: R-L05-002
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §A [16:56]
+    principle: Ask how the fit treats limits when they matter to the stated population.
+    why: Readers need the inclusion criteria to interpret the reported slope.
+    applies_at: linear fits, correlation analyses with censored data
+    overlaps: []
+    note: The lecture discusses survival analysis as one option. A writing review should clarify the actual choice without prescribing a statistical method.
+
+  - id: R-L05-003
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §A [10:50, 12:17]
+    principle: When comparing populations across epochs / conditions, ensure you're comparing the same underlying systems, not different samples.
+    why: 'Case study: comparing 20% (disk-bearing at 10 Myr) to 80% (disk-bearing at 1 Myr) conflates ''stars with disks'' and ''stars that ever had disks''. The 60% that lost disks between 1 and 10 Myr are the real comparison group — but you can''t identify them retrospectively. Population-synthesis models are the workaround.'
+    applies_at: population comparisons across redshift, age, environment
+    overlaps:
+      - R-L05-001
+    overlap_note: Specific instance of R-L05-001 (detection bias) — applied to evolutionary comparisons.
+
+  - id: R-L05-004
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §B [19:34]
+    principle: Keep Results section objective; interpretations go later.
+    why: 'Editor example: paper had interpretation interspersed throughout Section 3 (Results) — very distracting. Strip interpretation from Results; collect in Analysis or Discussion.'
+    applies_at: Results section
+    overlaps:
+      - R-L02-020
+      - R-L02-021
+    overlap_note: lecture2 R-L02-020 (interpretation in Results) and R-L02-021 (Results cites others' science) cover this; lecture5 reinforces with the edited-paper example.
+
+  - id: R-L05-005
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §C [21:34]
+    principle: Ask your advisor about coauthor decisions and authorship order.
+    why: 'Students don''t have the experience to make these calls. Authorship decisions and order are the advisor''s responsibility. Field standards vary (theory: 2–3 coauthors; observational: 50).'
+    applies_at: paper submission preparation
+    overlaps: []
+    note: Especially important for cross-institution collaborations (extended trips).
+
+  - id: R-L05-006
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §C [22:39]
+    principle: 'Minimum bar for coauthorship: substantive contribution + read the paper.'
+    why: Ethical standard. Many large-collaboration papers violate this (30 of 50 coauthors only skim), but the principle stands.
+    applies_at: deciding who to include as coauthor
+    overlaps: []
+    note: Greg notes the field's actual practice often falls short of this bar.
+
+  - id: R-L05-007
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture5 §C [24:12]
+    principle: Political coauthors are tolerated even if not ethically optimal.
+    why: Sometimes you include a coauthor to keep people happy (e.g., home advisor on a paper from an extended trip where they didn't contribute). Slightly unethical but standard. Greg acknowledges the system isn't optimal.
+    applies_at: cross-institution papers, collaborative projects
+    overlaps: []
+    note: Tolerated practice, not endorsed. Don't volunteer this if unnecessary.
+
+  - id: R-L05-008
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §C [25:05, 26:00]
+    principle: Use your coauthors as experts — send personal emails asking for specific review.
+    why: Coauthors have expertise you don't. A direct email ('I wrote this subsection, can you take a quick look?') usually gets a good response. Professors like this — shows you're serious.
+    applies_at: paper revision process
+    overlaps: []
+    note: Most authors underuse this. Don't just send the whole paper to all coauthors — targeted requests work better.
+
+  - id: R-L05-009
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §C [26:21]
+    principle: Criticism is essential to science. Don't be defensive about it.
+    why: Criticism feels hard but is how science improves. Ask coauthors for criticism, including requests to write subsections or review figures.
+    applies_at: receiving and soliciting feedback
+    overlaps: []
+    note: Mindset rule — applies to coauthor comments, referee reports, advisor feedback.
+
+  - id: R-L05-010
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §D [27:47, 29:12]
+    principle: Advisor comments change over time; expect inconsistency.
+    why: Your advisor today is different from your advisor 3 months from now. They forget what they said. They give different advice. This is normal. First author's job is to balance competing comments — make everyone 'not unhappy', communicate how you considered each comment.
+    applies_at: paper revision with multiple coauthors
+    overlaps: []
+    note: Especially important when you have 10+ coauthors giving incompatible comments.
+
+  - id: R-L05-011
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §D [30:08]
+    principle: Distinguish presentation disagreements (defer) from science disagreements (argue).
+    why: If the disagreement is about presentation/superficial style, defer to advisor — not worth fighting. If it's about science, argue your case. Advisors want students who argue for scientific positions.
+    applies_at: paper revision process
+    overlaps: []
+    bad_example: Fighting with your advisor over whether the abstract opens with a background sentence.
+    good_example: Arguing with your advisor over whether to include a controversial interpretation.
+
+  - id: R-L05-012
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §D [30:08]
+    principle: You should disagree with your advisor sometimes. Never disagreeing means you're not developing scientific intuition.
+    why: Advisors like being wrong — they learn something. By 5th year you should be having real scientific arguments with your advisor.
+    applies_at: whole-PhD arc
+    overlaps: []
+    note: Mindset rule — separates passive students from developing scientists.
+
+  - id: R-L05-013
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §F [34:06]
+    principle: Slides should be clean — no orphan words spilling over, no awkward line breaks.
+    why: Single-word overflow looks like you didn't care. Adjust font size or box dimensions to clean it up.
+    applies_at: slide preparation
+    overlaps: []
+    note: Visual-design rule for talks.
+
+  - id: R-L05-014
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §F [35:13]
+    principle: One plot per slide is ideal. Thick lines, legible axes. Overwrite axis labels if the originals are unclear for a talk audience.
+    why: Audience has 1–2 minutes per slide. Multiple plots dilute. Paper-grade labels (e.g., 'Σ') may need to be expanded for talks.
+    applies_at: slide preparation
+    overlaps: []
+    note: Greg admits he violates this — but the rule stands.
+
+  - id: R-L05-015
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §F [36:50]
+    principle: Slide title short; one idea per slide.
+    why: If you have multiple ideas on one slide, the audience can't track. Title signals the single idea.
+    applies_at: slide preparation
+    overlaps: []
+    note: Pairs with R-L05-016.
+
+  - id: R-L05-016
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §F [36:50]
+    principle: Audience remembers only ~3 things from a talk.
+    why: Memory limit. Emphasize those 3 things; don't overwhelm with detail.
+    applies_at: talk preparation
+    overlaps: []
+    note: Greg's cognitive-limit framing for talks.
+
+  - id: R-L05-017
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §F [37:18]
+    principle: Bullet points on slides — no complete sentences.
+    why: Complete sentences on slides are too long, always distracting. People can follow fragments.
+    applies_at: slide text
+    overlaps: []
+    bad_example: We find that the star formation rate correlates with stellar mass with a slope of 0.7.
+    good_example: 'SFR–M* relation: slope = 0.7'
+
+  - id: R-L05-018
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §F [39:32]
+    principle: Cite people in the audience during talks; cite work from groups other than your own in papers.
+    why: Audience members like being cited — they remember you. Papers that cite only the author's own group seem insular and either boring or unappreciative of others' work.
+    applies_at: talk introductions, paper citation choices
+    overlaps: []
+    note: Especially cite groups you disagree with — you want them citing you back.
+
+  - id: R-L05-019
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §F [37:40]
+    principle: Colloquium talks should target first-year PhD student level (non-experts).
+    why: Most colloquia fail this — too focused on specialists. Have a few things for experts, but the bulk should be accessible. Topical seminars can assume higher-level knowledge.
+    applies_at: colloquium / broad-seminar talks
+    overlaps: []
+    note: Greg's audience-level doctrine for talks.
+
+  - id: R-L05-020
+    category: abstract
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §G [45:24, 47:31, 48:00]
+    principle: 'Press releases: aim at your parents. Avoid jargon and acronyms.'
+    why: Your parents are smart but not astronomers. Use words they know. Avoid acronyms entirely. Simplify technical terms.
+    applies_at: press releases, popular articles
+    overlaps: []
+
+  - id: R-L05-021
+    category: abstract
+    severity: error
+    strictness: law
+    source:
+      - lecture5 §G [48:19, 48:42]
+    principle: Press releases can enhance the truth but must never lie.
+    why: 'Case study: an astrobiology group writes careful papers but their press releases imply ''evidence for life on other planets''. Frustrates careful astronomers. Stay true to the paper.'
+    applies_at: press releases, popular articles
+    overlaps: []
+    note: Career/reputation rule — overhyping burns trust.
+
+  - id: R-L05-022
+    category: abstract
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §G [49:40]
+    principle: 'Press release opening: hook the reader. Don''t start with date or ''On date X, astronomers published...''.'
+    why: Boring openings lose readers. Open with a hook that excites.
+    applies_at: press release opening sentence
+    overlaps: []
+    bad_example: On May 6, 2026, astronomers published a paper on...
+    good_example: A new chapter in the search for life opened this week as...
+
+  - id: R-L05-023
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture5 §G [49:40]
+    principle: Press releases follow logical flow similar to papers.
+    why: Same structure / logic discipline applies. Hook → context → result → implication.
+    applies_at: press release structure
+    overlaps: []
+    note: Press-release-specific application of class2/3 doctrine.
+
+  - id: R-L05-024
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture5 §F [41:28, 42:20]
+    principle: Go to out-of-field talks; learn framing from in-field talks.
+    why: Out-of-field talks teach content; in-field talks teach framing. Bad talks teach you what to avoid. Always come up with questions.
+    applies_at: professional development
+    overlaps: []
+    note: Mindset / career rule — not strictly writing, but Greg's broader doctrine.

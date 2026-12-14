@@ -1,0 +1,345 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-001
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p08
+    principle: Give readers the main point early enough to understand the supporting details.
+    why: A brief orientation can help the reader understand the finding.
+    applies_at:
+      - section_level
+      - paragraph_level
+    bad_example: Build up to a surprising conclusion at the end of the section.
+    good_example: State the conclusion in the first 1–2 sentences, then expand.
+    greg_comment_template: What should readers take from these details? Give them that context earlier.
+    trigger: A long setup leaves the reader unsure what claim it supports.
+
+  - id: R-002
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p08
+    principle: Avoid withholding a result for dramatic effect. Give necessary context before the claim when it aids comprehension.
+    why: Scientific writing is not suspense narrative. Readers are selective and need the point immediately.
+    greg_comment_template: The result would help me follow these details. Can you introduce it earlier?
+
+  - id: R-003
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p08
+    principle: The Lead (first ~30 words, 1–2 thin paragraphs) answers Who? What? Where? When? Why? How? May include a hook.
+    why: The lead carries the highest-information density; everything else is qualified by it.
+
+  - id: R-004
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class2:p08
+    principle: The Body carries argument, evidence, background, logic, supporting/disputing material.
+    why: Body is where the case is made; structure it so each piece of evidence visibly connects to the lead.
+
+  - id: R-005
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class2:p08
+    principle: The Tail carries extra/related context. In editorials it may carry the writer's assessment.
+    why: Tail content must be expendable — reader should already have the core message.
+
+  - id: R-010
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p11
+      - class2:p12
+    principle: Check whether the paper fulfills the relevant section duties. Combined sections and descriptive headings can serve more than one duty.
+    section_duties:
+      Title: Orient the reader.
+      Abstract: Tell the reader what happens.
+      Introduction: Prepare the reader with context and importance (does NOT begin the argument).
+      Methods: Enable a trained scientist to repeat the work.
+      Results: Dig into the details.
+      Analysis: Apply the results.
+      Discussion: Connect analysis back to the Introduction; answer why results matter.
+      Conclusion: Summarize results + key limitations.
+
+  - id: R-011
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p14
+    principle: Consider motivation, background, unknowns, contribution, scope and roadmap as possible functions of the introduction.
+    why: These help identify missing context. A short article may combine several or have no need for a roadmap.
+    checklist:
+      - motivation
+      - background
+      - unknowns
+      - contribution
+      - scope_limitations
+      - roadmap
+    greg_comment_template: What does the reader need to know about {missing_dimension} to understand the question?
+
+  - id: R-012
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p14
+    principle: The Introduction does NOT begin the argument. It only prepares the reader.
+    why: Arguing results in the intro breaks the funnel (reader hasn't been given enough context yet to evaluate the argument).
+
+  - id: R-020
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class2:p12
+      - class2:p15
+    principle: Methods must contain enough detail for a trained scientist to repeat the work.
+    why: Repeatability is the bar for how much detail to include. If a competent peer cannot reproduce, the section is incomplete.
+    greg_comment_template: Could someone reproduce this from what's written? If not, add {missing_detail}.
+
+  - id: R-021
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p15
+    principle: Justify why you chose the setup or sample.
+    why: Reader needs to know whether your choices were principled or arbitrary.
+
+  - id: R-022
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p15
+    principle: 'Include observational/simulation details: seeing, calibrations, accuracy, data reduction steps (sky subtraction, nods, etc.).'
+    why: These determine whether the data are trustworthy; omitting them reads as evasive.
+
+  - id: R-023
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class2:p15
+    principle: Use tense to distinguish completed observations from current descriptions of models, procedures or general results.
+    why: A switch is useful when the time or function changes. Check it only when the timeline becomes unclear.
+
+  - id: R-024
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class2:p15
+    principle: Cite and credit all data sources, surveys, codes, and instruments. Surveys (2MASS, WISE, Gaia), codes, and instruments all have citable origins.
+    why: Failing to credit is both a scientific and an ethical problem.
+    greg_comment_template: Who took this data? Who built this code/instrument? Cite them.
+
+  - id: R-025
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p15
+    principle: Use subsections within Methods to split different data types.
+    why: Mixed data types in one running section are hard to scan.
+
+  - id: R-030
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p18
+    principle: Place results in the context of other work in the Discussion. State explicitly whether findings agree or disagree with prior work.
+    why: Without comparison, the reader can't assess the contribution's significance.
+
+  - id: R-031
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p18
+    principle: Address whether results answer the testable hypotheses posed in the Introduction.
+    why: If the paper doesn't close the loop on its own stated questions, it reads as incomplete.
+
+  - id: R-032
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class2:p18
+    principle: Connect the Discussion back to the Introduction; if needed, rewrite the Introduction to match.
+    why: Discussion that drifts away from the intro's framing loses the reader.
+
+  - id: R-033
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p18
+    principle: Some speculation is acceptable; sensationalism is not. Always label speculation as speculation.
+    why: Readers need to know what is data-supported vs. preferred interpretation.
+    greg_comment_template: This is speculation — fine, but say so. Don't sell an interpretation as a result.
+
+  - id: R-034
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p18
+    principle: Identify assumptions and caveats clearly in the Discussion.
+    why: Hidden assumptions erode trust when the reader eventually finds them.
+
+  - id: R-040
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class2:p12
+      - class2:p16
+    principle: Trace new scientific results, ideas and arguments in Conclusions to their support in the body.
+    why: Reader skipping to conclusions must get a faithful summary, not new content they can't evaluate without the body.
+    greg_comment_template: Where is this result established? Present the evidence in the body first.
+
+  - id: R-041
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p11
+      - class2:p16
+    principle: 'Conclusions must include: the most important results, the most important caveats, and a reminder of comparisons to prior work.'
+    why: Many readers read only abstract + conclusions; this section must stand alone.
+
+  - id: R-042
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p16
+    principle: Conclusions must be more detailed than the abstract but not introduce new argument.
+    why: If conclusions = abstract, the reader who skipped ahead gained nothing.
+
+  - id: R-050
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class2:p17
+    principle: 'Use an Appendix for content that would break the reader''s focus in the main text: source/code details, tangential investigations, extra data/plots/tables/derivations.'
+    why: Main text must maintain narrative flow; anything that interrupts goes to the appendix.
+
+  - id: R-060
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p13
+    principle: Title must be exact, clear, complete, and succinct. Either 'strong and noticeable' or deliberately boring is acceptable.
+    why: Title is the primary discovery surface; precision matters more than flair.
+    greg_comment_template: Title is vague — what specifically did you find? An exact noun phrase beats a catchy one.
+
+  - id: R-061
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p13
+    principle: Abstract should be concise, enticing, descriptive. An optional one-sentence intro is permitted.
+    why: After the title, the abstract is the only thing most readers see.
+
+  - id: R-062
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p13
+    principle: Treat title and abstract as marketing — they carry disproportionate weight for whether anyone reads the rest.
+    why: Indexing services and skim-readers see only these.
+
+  - id: R-070
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p07
+    principle: Greg prefers few acronyms. Explain unfamiliar terms for the intended audience and weigh the benefit of frequent reuse.
+    why: An unfamiliar abbreviation can interrupt reading. Established instrument names and field conventions often help readers.
+    greg_comment_template: What does this abbreviation mean for your intended readers?
+    exceptions:
+      - telescope_names
+      - instrument_names
+      - ISM
+      - AGN
+      - FRB
+    note: Greg flags this as a personal rule; advisor preference may differ.
+
+  - id: R-080
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class2:p07
+      - class2:p10
+    principle: Begin from the end, not the beginning — write conclusions/results first, then build the argument backward.
+    why: Starting from the intro usually means rewriting it after the results settle.
+
+  - id: R-081
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class2:p07
+      - class2:p10
+    principle: Tell the story in plots first, then explain the plots with text.
+    why: In empirical astronomy, figures carry the narrative; text in service of figures is sharper than text drifting on its own.
+    greg_comment_template: What's the plot that tells this story? Build the paragraph around it.
+
+  - id: R-082
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p23
+    principle: Work on global issues (content, organization, structure, logic, assumptions, evidence) before local issues (paragraph, sentence, word, mechanics).
+    why: Polishing sentences in a structurally broken section is wasted effort.
+    greg_comment_template: Hold the grammar fixes — the structure isn't right yet. Fix the logic first.
+
+  - id: R-083
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p22
+    principle: Reverse-outline the introduction (sentence by sentence) to expose structure and verify transitions.
+    why: Forward outlining reveals intent; reverse outlining reveals what's actually on the page.
+
+  - id: R-084
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class2:p22
+    principle: Pay explicit attention to transitions between sentences when reverse outlining.
+    why: Broken transitions are the most common structural failure in student drafts.
+
+  - id: R-085
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class2:p25
+    principle: 'Take the reader''s perspective: readers are selective and must be drawn in. Place reader needs above writer needs. Lead from familiar to unfamiliar. Above all, connect ideas.'
+    why: Writer-centered prose assumes the reader cares; reader-centered prose earns that care.

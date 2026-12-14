@@ -1,0 +1,685 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-400
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p01
+    principle: Orient readers early at both section and paragraph level.
+    why: Readers can follow the evidence once they understand what question or result it addresses.
+    applies_at:
+      - section_level
+      - paragraph_level
+    note: Restates class2 R-001/R-002. class3 re-displays the funnel slide as the opening of the deck.
+
+  - id: R-401
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p01
+    principle: Lead the reader from the familiar to the unfamiliar.
+    why: Directional complement to big-to-small — both encode the same reader-onboarding doctrine.
+    note: Pairs with R-400. Same doctrine as class2 R-085 (reader-centricity).
+
+  - id: R-402
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p03
+      - class3:p04
+    principle: 'Revise global (big-picture) issues first: content, organization, structure, logic, assumptions, evidence, arguments, relationships. Revise local issues (paragraph, sentence, word, style, terminology, mechanics) second.'
+    why: Polishing sentences in a structurally broken section is wasted effort.
+    greg_comment_template: Hold the grammar fixes — the structure isn't right yet. Fix the logic first.
+    note: Restates class2 R-082. p03 and p04 are near-duplicate slides (see duplicates_noted).
+
+  - id: R-403
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p03
+    principle: Treat the writing process as iterative — moving entire paragraphs around late in drafting is normal, not a sign of failure.
+    why: Structural reshuffling is part of revision; do not treat a late reorg as defeat.
+    note: Extends class2 R-082. p04 drops this iteration bullet; doctrine still holds from p03.
+
+  - id: R-404
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p02
+    principle: Start the document from an Outline OR Figures OR Introduction — never from a blank page.
+    why: A skeleton (outline or figure set) gives the draft a spine to grow on.
+    greg_comment_template: What's the outline or the figure set this draft is built around? Start there, not from a blank page.
+
+  - id: R-405
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p02
+    principle: 'Apply ''less is more'': cut ideas when needed. Provide enough detail, but not so much that it becomes confusing.'
+    why: Reader attention is finite; padding dilutes the main points and supporting logic.
+    greg_comment_template: What can you cut here? Less is more — if it's not load-bearing, it's hurting.
+
+  - id: R-406
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p02
+    principle: Write the abstract and finalize the title as the LAST step of the draft, not the first.
+    why: Abstract and title summarize the body; they can only be written accurately once the body has settled.
+    greg_comment_template: Title and abstract are summative — write them last, once the body is locked.
+    note: Greg's personal workflow disclosure; complements class2 R-080 (begin from the end).
+
+  - id: R-407
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p02
+    principle: Title and Abstract must draw both people AND search engines — design for discoverability as well as human readers.
+    why: Indexing services and skim-readers see only these; precision keywords matter.
+    note: Extends class2 R-062 (title/abstract as marketing) with explicit SEO/discoverability framing.
+
+  - id: R-408
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p05
+    principle: Title should be exact, clear and complete but succinct. Either 'strong and noticeable' OR deliberately boring is acceptable — but never misleading.
+    why: Title is the primary discovery surface; precision matters more than flair.
+    greg_comment_template: Title is vague or misleading — what specifically did you find? Exact noun phrase beats catchy.
+    note: 'Restates class2 R-060 with the ''or boring'' candid admission: a flat-but-accurate title beats a misleading catchy one.'
+
+  - id: R-409
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p05
+    principle: 'Abstract: optional one-sentence intro; express key information concisely; enticing and inspirational; descriptive.'
+    why: After the title, the abstract is the only thing most readers see.
+    note: Restates class2 R-061. Title+Abstract are the primary reader attractors.
+
+  - id: R-410
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p06
+    principle: Use the six introduction moves as a guide to reader needs, including motivation, background, unknowns, contribution, scope and a roadmap where useful.
+    why: Use the six moves to locate a gap in the reader's preparation. Combine or omit moves according to article length and purpose.
+    checklist:
+      - motivation
+      - background
+      - unknowns
+      - contribution
+      - scope_limitations
+      - roadmap
+    greg_comment_template: How does {missing_move} connect to the question you address?
+    note: Restates class2 R-011 with Greg's parenthetical labels (why?/theory/questions/hypothesis/objective/roadmap) as the scaffold.
+
+  - id: R-411
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p06
+    principle: The Introduction does NOT begin the argument — it only prepares the reader. Follow funnel-flow structure within the intro.
+    why: 'Arguing in the intro breaks the funnel: reader lacks context to evaluate the argument.'
+    note: Restates class2 R-012. Common student error is to start arguing instead of preparing.
+
+  - id: R-412
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class3:p07
+    principle: 'Observations/Methods: describe fully the parameters of the observations, simulations, or codes. Provide enough detail for the paper to be repeatable.'
+    why: Repeatability is the bar for how much detail to include.
+    greg_comment_template: Could a trained peer reproduce this? If not, add {missing_detail}.
+    note: Restates class2 R-020.
+
+  - id: R-413
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p07
+    principle: 'Justify why you chose the setup or sample. Include observational details that affect interpretation: seeing, calibrations, accuracy. Describe data reduction (sky subtraction, nods, etc.).'
+    why: Reader needs to know choices were principled, not arbitrary, and that the data are trustworthy.
+    note: Restates class2 R-021, R-022.
+
+  - id: R-414
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p07
+    principle: Use tense to distinguish completed observations from current descriptions of models, procedures or general results.
+    why: A switch is useful when the time or function changes. Check it only when the timeline becomes unclear.
+    note: 'Restates class2 R-023. ESL-relevant: ESL writers frequently mix tense.'
+
+  - id: R-415
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class3:p07
+    principle: Cite and credit all data sources, surveys, codes, and instruments. Cite the source of downloaded data and identify who took it / whether previously published. Describe and cite surveys (2MASS, WISE, Gaia). Cite codes (someone wrote them) and instruments (some group built them).
+    why: Failing to credit is both a scientific and an ethical problem.
+    greg_comment_template: Who took this data? Who built this code/instrument? Cite them.
+    note: Restates class2 R-024. Greg names 2MASS/WISE/Gaia as the canonical examples reviewers expect cited.
+
+  - id: R-416
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p07
+    principle: Use subsections within Methods/Observations to split different data types.
+    why: Mixed data types in one running section are hard to scan.
+    note: Restates class2 R-025.
+
+  - id: R-417
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p08
+    principle: 'Results: objectively present key results in an orderly, logical sequence. Keep data-driven, usually without interpretation — leave interpretation for Analysis.'
+    why: Mixing interpretation into Results muddies what was measured vs. what was inferred.
+    note: Extends class2 R-010 (section duties) with the data-driven / interpretation-deferred split.
+
+  - id: R-418
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p08
+    principle: Organize Results around Tables and Figures — make the Tables and Figures first, then build the text around them. Keep style concise and objective.
+    why: In empirical astronomy the artifacts carry the narrative; text scaffolded on them is sharper than free-floating prose.
+    greg_comment_template: What's the figure that tells this story? Build the paragraph around it.
+    note: Restates class2 R-081 (tell story in plots first) in the Results-specific context.
+
+  - id: R-419
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p08
+    principle: Highlight the key results explicitly. Describe negative results and assumptions, not only positive findings.
+    why: Reader needs to know what failed as well as what worked; hidden negative results erode trust.
+    greg_comment_template: What about the non-detections / null results? State them — readers need to see the full outcome.
+
+  - id: R-420
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p09
+    principle: Put the key results up front within the Results section. Organize into subsections by distinct result, each focused on one topic, ~3–6 paragraphs per subsection.
+    why: Funnel applies recursively inside sections; subsection structure makes scanning feasible.
+    greg_comment_template: Subsections should each own one result. ~3–6 paragraphs each — split if longer.
+
+  - id: R-421
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - class3:p09
+    principle: Be quantitative, especially in Results. Avoid vague comparatives like 'Galaxy A is more massive than Galaxy B' — give the values and the ratio. Never write the weaker 'Galaxy A and Galaxy B have different masses.'
+    why: Without numbers the reader cannot assess magnitude; the 'different masses' form is actively less informative than the comparative already flagged as weak.
+    bad_example: Galaxy A is more massive than Galaxy B.
+    worse_example: Galaxy A and Galaxy B have different masses.
+    good_example: Galaxy A has log(M/Msun) = 11.2, a factor of 3.5 more massive than Galaxy B (log(M/Msun) = 10.7).
+    greg_comment_template: How much more massive? Give the numbers. 'Different' tells the reader nothing.
+
+  - id: R-422
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p09
+    principle: Divide labor between text and caption. Caption carries descriptive figure mechanics ('the red line shows...'); text carries the scientific description / interpretation.
+    why: Duplicating mechanics in both wastes space; readers use captions to decode figures without reading the body.
+    greg_comment_template: This sentence belongs in the caption, not the body — it's figure mechanics, not science.
+
+  - id: R-423
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p09
+    principle: For controversial key results, ensure readers can SEE the results for themselves — they will not take them on faith. Routine results that conform to expectations can be stated more briefly.
+    why: Believability scales with controversy; surprising claims need visible evidence.
+    greg_comment_template: This is a controversial claim — show the reader the data. They won't take it on faith.
+    note: 'Greg''s framing: ''people will believe boring results that conform to expectations.'''
+
+  - id: R-424
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p09
+    principle: It is acceptable to split Results into multiple sections when warranted by distinct result types.
+    why: Single monolithic Results sections are hard to navigate; splitting is legitimate when results are heterogeneous.
+
+  - id: R-425
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p10
+    principle: Treat Analysis as the bridge connecting Results (data-heavy) to Discussion (broad interpretation and importance). Broaden out from raw data toward physical meaning.
+    why: Without a bridging layer, readers jump abruptly from numbers to interpretation with no connective tissue.
+    greg_comment_template: Where's the bridge between the numbers and the meaning? Add an Analysis layer.
+
+  - id: R-426
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p10
+    principle: In Analysis, consider physical interpretations, interpretive equations, and modeling of observations (or observational predictions from models).
+    why: Analysis is where data meets theory — both directions of the modeling comparison belong here.
+
+  - id: R-427
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p10
+    principle: Consider stating the conclusion early when the reader needs it to follow the reasoning.
+    why: The best placement depends on how much context the reader needs.
+    greg_comment_template: Which claim do these details support? Orient the reader earlier.
+    note: Recursion of class2 R-001/R-002 to the argument-paragraph scale.
+
+  - id: R-428
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - class3:p10
+      - class3:p14
+    principle: Greg favors descriptive headings when these help readers locate a finding or distinguish adjacent topics.
+    why: A conventional heading can orient readers well, especially with descriptive subheadings or a prescribed journal structure.
+    bad_example: Results
+    good_example: Stellar Masses of Galaxy Pairs from KMOS Kinematics
+    greg_comment_template: Which finding would help a reader locate this section?
+    note: p10 introduces titles-tell-a-story; p14 reinforces with the 'no information' judgment of bare genre titles.
+
+  - id: R-429
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p11
+    principle: In the Discussion, place results in context of other work. State what YOU have done first, then compare. Explicitly state agreement/disagreement with prior work.
+    why: Reader needs to see your contribution before the comparison; leading with others buries your result.
+    greg_comment_template: State what you did first, then compare to others. Don't bury your result under the literature.
+
+  - id: R-430
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p11
+    principle: If results disagree with prior work, address whether they suggest an alternative explanation OR an unforeseen design flaw — in your experiment OR theirs.
+    why: Disagreement demands a diagnosis; assuming you are wrong by default surrenders the contribution prematurely.
+    greg_comment_template: Why do you disagree with {prior_work}? Is it alt physics, your flaw, or theirs? Diagnose it.
+    note: Greg's parenthetical 'or theirs?' — reminder that the prior work may be the flawed one.
+
+  - id: R-431
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class3:p11
+    principle: Connect the Discussion back to the Introduction. Articulate the new understanding of the problem given results + analysis. Be willing to REWRITE the Introduction to make the loop close cleanly.
+    why: Paper is a loop, not a one-way path — if intro and discussion don't meet, the reader is stranded.
+    greg_comment_template: Does the discussion close the loop on the intro's questions? If not, rewrite the intro to match.
+    note: Restates class2 R-032 + the explicit permission to revise the Introduction.
+
+  - id: R-432
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p11
+    principle: Tie results back to testable hypotheses from the Introduction and state how you interpret the findings. Answer 'why is this important?'
+    why: Unanswered hypotheses make the paper feel unfinished; missing the 'why' makes it feel trivial.
+    note: Restates class2 R-031 + the 'why is this important?' obligation.
+
+  - id: R-433
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p11
+    principle: If warranted, propose the next step in the study (what experiments/observations would you do next?).
+    why: Future-work framing positions the contribution as a step in a larger program.
+
+  - id: R-434
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p11
+    principle: Some speculation is acceptable; sensationalism is NEVER acceptable. Always label speculation as speculation (preferred interpretations consistent with data). Always identify assumptions and caveats clearly.
+    why: Readers need to know what is data-supported vs. preferred interpretation.
+    greg_comment_template: This is speculation — fine, but say so. Don't sell an interpretation as a result.
+    note: Restates class2 R-033, R-034 with the speculation/sensationalism split made explicit.
+
+  - id: R-435
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class3:p12
+    principle: Keep the conclusions grounded in the body of the paper. Distinguish synthesis from a previously unreported finding.
+    why: Reader skipping to conclusions must get a faithful summary, not new content they can't evaluate without the body.
+    greg_comment_template: Where do you report the evidence for this finding?
+    note: Restates class2 R-040.
+
+  - id: R-436
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p12
+    principle: 'Conclusions must: summarize main points; include most important caveats; remind of comparisons to previous work; be more detailed than the abstract (some readers skip directly here); highlight new ideas and anything controversial.'
+    why: Treat abstract / conclusions / main text as a layered redundancy system — conclusions must carry more than the abstract because some readers enter there.
+    note: Restates class2 R-041, R-042. Skip-reader assumption is the load-bearing reason.
+
+  - id: R-437
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p13
+    principle: 'Use the Appendix for material that would otherwise break the reader''s focus: source/code details, tangential investigations, extras (data, plots, tables, formulae, derivations).'
+    why: Main text must maintain narrative flow; the Appendix is a focus-preservation device, not a dumping ground.
+    greg_comment_template: Move this to the Appendix — it's breaking the flow of the main argument.
+    note: Restates class2 R-050.
+
+  - id: R-438
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - class3:p14
+      - class3:p21
+    principle: Greg favors descriptive headings when these help readers locate a finding or distinguish adjacent topics.
+    why: A conventional heading can orient readers well, especially with descriptive subheadings or a prescribed journal structure.
+    note: p21 is a single-sentence slide restating the doctrine; merged with p14.
+
+  - id: R-439
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p14
+    principle: Use parallel structure across sibling section titles when possible — consistent phrasing/grammar across sibling headings.
+    why: Parallel headings make the outline visible at a glance and signal parallel internal structure.
+
+  - id: R-440
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p15
+    principle: Treat document layout (grid, white space, margins, justification, indentation, spacing, font, headings, paragraph length, bullets) as part of the writing, not decoration.
+    why: Layout invites a diversity of readers in, guides them through, and helps them understand and remember — functional, not aesthetic.
+    greg_comment_template: Layout is part of the writing. Is your white space / paragraph length helping or hurting the reader?
+
+  - id: R-441
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p16
+    principle: 'Classify paragraphs by function: introductory (sets stage), supporting (stand-alone content), transitional (brief, logical continuity), concluding (wrap up). For supporting paragraphs, ensure clear topic, unity, and coherence establishing the conclusion.'
+    why: Knowing the paragraph's job tells you how long it should be and what shape it should take.
+
+  - id: R-442
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class3:p16
+    principle: Each paragraph must FOCUS on a single topic. Make paragraphs flow together — look for parallel structures.
+    why: Multi-topic paragraphs bury the topic sentence; readers cannot scan them.
+    greg_comment_template: One topic per paragraph. What's the topic here? If it's two, split.
+
+  - id: R-443
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p17
+    principle: Open a paragraph with an (optional) topic sentence providing overview; follow with supporting sentences that expand, clarify, detail. Maintain consistent point of view and consistent verb tense.
+    why: Predictable paragraph shape lets readers skim; tense/POV shifts break the reader's parsing.
+
+  - id: R-444
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p17
+    principle: Use tense to distinguish completed observations from current descriptions of models, procedures or general results.
+    why: A switch is useful when the time or function changes. Check it only when the timeline becomes unclear.
+    note: Refines class2 R-023 / class3 R-414 at the paragraph level.
+
+  - id: R-445
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p17
+    principle: Repeat key terms for continuity and to link ideas. Use linking words within sentences and transitions between sentences for logical flow — e.g., therefore, thus, consequently, as a result; however, nevertheless, alternatively, unfortunately, instead, in contrast; in addition; in particular, finally, furthermore, moreover, for example, currently.
+    why: Without explicit links, sentences read as a list rather than an argument.
+    note: Extends class2 R-084 (transitions during reverse outlining) with an explicit lexicon.
+
+  - id: R-446
+    category: grammar
+    severity: style
+    strictness: guideline
+    source:
+      - class3:p17
+    principle: Greg prefers explicit transitions to sentence-initial 'Besides,' in formal prose.
+    why: Choose a connector that conveys the intended logical relationship.
+    bad_example: Besides this data, we also used...
+    good_example: In addition to these data, we also used...
+    greg_comment_template: What does the next sentence add? Make the connection clear.
+    note: Explicit ESL peeve Greg singles out mid-list.
+
+  - id: R-447
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p17
+    principle: 'For each sentence, ask: what is it about, and how does it move the argument along?'
+    why: Per-sentence diagnostic that generalizes the funnel/flow doctrine to the sentence level.
+    greg_comment_template: What is this sentence about, and how does it move the argument? If you can't answer both, cut it.
+
+  - id: R-448
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p18
+    principle: 'Establish relevance: get the reader''s attention, speak to their goals and interests, explain facts from their perspective, use examples and analogies as appropriate. Make information easy to find — state main points up front, order by importance, use clear headings and bulleted lists, attend to table/figure/caption details, eliminate irrelevant information.'
+    why: Writer-centered prose assumes the reader cares; reader-centered prose earns that care.
+    greg_comment_template: Why should the reader care about this paragraph? Establish relevance.
+    note: 'Generalizes class2 R-085 (reader-centricity). Greg''s marginal idiom: 对牛弹琴 (''playing lute to a cow'' = casting pearls before swine).'
+
+  - id: R-449
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p18
+    principle: Use Greg's 35-word sentence and 150-word paragraph guides to check readability.
+    why: A reader can lose the main clause or a change of topic in a long passage. A clear passage can stay intact.
+    greg_comment_template: Separate these ideas where the focus changes.
+    note: Greg's phrase 'need surgery' expresses a strong numerical preference.
+
+  - id: R-450
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p19
+    principle: 'During revision: reorganize information (be willing to move entire paragraphs, not just sentences); state what you have done first; deepen or extend the analysis; narrow focus and scope; add data and supporting information; adjust details of argument; eliminate repetition and restating the obvious; allocate space deliberately to highlight or diminish points.'
+    why: Revision is structural, not cosmetic — moving paragraphs is the default activity, not a failure mode.
+    greg_comment_template: Revision here means moving paragraphs and cutting the obvious — not polishing words.
+    note: 'Greg''s marginal idiom on ''reorganize information'': 畫蛇添足 (''drawing legs on a snake'' = adding the superfluous).'
+
+  - id: R-451
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p20
+    principle: 'Keep the order of arguments consistent across the paper. Keep flow parallel: if two competing ideas are presented in (e.g.) §4.1 and §4.2, mirror the paragraph structure so they can be compared like-for-like. Match sub-section titles when possible.'
+    why: Parallel structure surfaces comparison; divergent structure hides it.
+    greg_comment_template: Mirror the paragraph order between {section_a} and {section_b} so readers can compare them.
+    note: Cross-references lecture 5 (parallelism). Extends R-439 (parallel titles) to paragraph-level structure.
+
+  - id: R-452
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class3:p22
+    principle: Use visuals to SHOW, DON'T TELL. Visuals help readers interpret and remember complex information in simplified form. Use them to convey how analysis looks/works, how data are organized or actions performed, and how elements/data are related.
+    why: Most readers look at visuals first — visuals carry disproportionate narrative weight.
+
+  - id: R-453
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p22
+      - class3:p23
+    principle: 'Make visuals audience-centered: keep as simple as possible; include explanatory labels, title, caption; use them to enhance the story; ensure each visual STANDS ON ITS OWN — the reader should see the story without reading any text. Use the fewest number of plots that still tell the story.'
+    why: Self-contained visuals survive skim-reading; redundant or context-dependent figures fail.
+    greg_comment_template: Can I see the story from the figure alone, without reading text? If not, redesign.
+    note: p22 and p23 together establish self-containment + minimum-figure-count. p23 cites Henning & Semenov 2013 as a positive clean-figure example.
+
+  - id: R-454
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p23
+    principle: 'Assume most readers look at visuals first. Invest time in making plots clean and easy to understand — this effort is well spent. Recognize the exception: readers skip visuals only when logic or results are unsurprising.'
+    why: Figure polish is high-leverage because visuals are the entry point for most readers.
+    greg_comment_template: Spend more time on this plot — it's the first thing readers look at.
+
+  - id: R-455
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class3:p24
+    principle: Place the independent variable on the x-axis (abscissa) and the dependent variable on the y-axis (ordinate). Ensure figure points, lines, axes, and scales are easy to interpret. Avoid 'confusograms' (cluttered, unreadable plots).
+    why: Reversed axes force readers to remap coordinates; cluttered plots are unreadable.
+    greg_comment_template: Independent variable on x, dependent on y. And this plot is a confusogram — declutter.
+
+  - id: R-456
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p24
+    principle: Legend and caption must be descriptive of the figure's content. The figure must explain itself; the caption is only for details.
+    why: If the figure cannot be understood from its own labels, the caption cannot rescue it.
+
+  - id: R-457
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p24
+    principle: 'Maintain a parallel outline: the figure set and the text outline should mirror each other — one structure in text form, one in figure form.'
+    why: Parallel text/figure outlines let readers cross-reference effortlessly.
+    note: Specific form of R-451 (parallel arguments) applied to the figure–text relationship.
+
+  - id: R-458
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p24
+    principle: Test readability by showing the plot to a friend with NO context. If they cannot understand it, redesign.
+    why: Context-free comprehension is the gate — friends-without-context is the practical version of the self-containment rule (R-453).
+    greg_comment_template: Show this plot to someone with no context. If they can't explain it back, redesign.
+
+  - id: R-459
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p24
+    principle: 'Tell the story through figures: Results/Analysis describes the analysis feeding the figures; Discussion interprets the figures.'
+    why: 'Implicit mapping: Results = build the figure; Discussion = read the figure. Figures are the spine.'
+    note: Extends R-418 (build text around figures) into a Results/Discussion division of labor.
+
+  - id: R-460
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p25
+    principle: Keep table structure simple, designed around how readers will actually use the table. Place familiar content on the left and new/important information toward the right (left-to-right novelty gradient). Design the table title to identify the specific topic, not a generic label.
+    why: Left-to-right novelty mirrors the funnel/known-to-new doctrine (R-401); readers process familiar → novel.
+    greg_comment_template: 'Reorder the columns: familiar on the left, new result on the right.'
+
+  - id: R-461
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p25
+    principle: In tables, put dependent variables in column headings and independent variables in row headings.
+    why: Convention lets readers parse the table without re-deriving its geometry.
+
+  - id: R-462
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p25
+    principle: For long data catalogs, check with co-authors first to confirm the table is usable.
+    why: Catalog tables are a common point of friction in astronomy papers; usability should be verified by the people who will actually query the table.
+    greg_comment_template: Long catalog? Run it past co-authors — make sure they can actually use it.
+
+  - id: R-463
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class3:p25
+    principle: Treat equations and formulas as part of the text, not detached objects. Define every variable. State assumptions behind each equation. Keep equations as simple as possible.
+    why: Undefined variables or unstated assumptions force readers to reverse-engineer the equation from context.
+
+  - id: R-464
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class3:p25
+    principle: For most papers, move derivations to the Appendix rather than inline in the main text.
+    why: Derivations are reference material; inline they break narrative flow.
+    note: Specific application of R-437 (Appendix for derivations).

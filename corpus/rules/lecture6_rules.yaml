@@ -1,0 +1,277 @@
+version: 1
+provenance: greg_lecture
+rules:
+
+  - id: R-L06-001
+    category: structure
+    severity: warn
+    strictness: law
+    source:
+      - lecture6 §A [02:30]
+    principle: Know your thesis sentence before writing — a single sentence describing both results and methods.
+    why: If you can't compress the paper to one sentence, you don't yet know what the paper is. The thesis sentence anchors every other decision.
+    applies_at: paper planning, before drafting
+    overlaps: []
+    note: Greg's go-to test for topic clarity.
+
+  - id: R-L06-002
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §A [02:30]
+    principle: Own your topic — the goal of the PhD.
+    why: If you know your topic well enough, the papers sort of write themselves once you have enough data and plots. Owning the topic is the real goal; papers are the byproduct.
+    applies_at: PhD trajectory
+    overlaps: []
+    note: Career-level rule, not a single-paper rule. Reinforces lecture1 R-L01-004 (write for reader) — you can only write for the reader once you own the topic.
+
+  - id: R-L06-003
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture6 §A [03:33, 04:40, 05:13]
+    principle: Start the Overleaf file early. Section titles, placeholder abstract, plots — anything to get text on the page.
+    why: First structure is the hardest part. Once you have placeholder text, editing becomes easy. Don't wait for inspiration — open the file and put anything in.
+    applies_at: paper kickoff
+    overlaps: []
+    note: Pairs with R-L06-006 (don't aim for perfect in first draft).
+
+  - id: R-L06-004
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture6 §A [04:09, 04:30]
+    principle: Choose the outlining method that works for you — text-outline OR figures-first.
+    why: Greg uses figures-first (against the textbook recommendation) because that's how he works. The recommended method is text-outline. **Pick what works for you**, not what works for your advisor.
+    applies_at: paper planning
+    overlaps: []
+    note: Workflow rule — Greg explicitly acknowledges his method isn't universal.
+
+  - id: R-L06-005
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §A [06:18, 14:54]
+    principle: 'First draft: get text down. Don''t aim for perfect.'
+    why: If you try to write perfectly on the first pass, you'll go home with nothing done. Editing existing text is easier than creating text from scratch. Permit yourself a messy first draft.
+    applies_at: first draft
+    overlaps:
+      - R-L01-013
+      - R-L03-016
+    overlap_note: lecture1 R-L01-013 (10:1 editing ratio) and lecture3 R-L03-016 (write fast, edit slow) — same doctrine. R-L06-005 is the first-draft version.
+
+  - id: R-L06-006
+    category: structure
+    severity: warn
+    strictness: law
+    source:
+      - lecture6 §B [07:08, 07:44]
+    principle: Paper will never be perfect. Submit when you can no longer look at it.
+    why: Repeated low-impact revisions can delay a manuscript that is ready for review.
+    applies_at: submission decision
+    overlaps: []
+    note: Strong doctrine. Counter-impulse to keep adding more.
+
+  - id: R-L06-007
+    category: structure
+    severity: warn
+    strictness: heuristic
+    source:
+      - lecture6 §C [09:02, 09:18, 10:01]
+    principle: Build the paper in small steps — paragraph or plot per day. Don't try to finish in one session.
+    why: '''I''ll finish the Discussion today'' leads to staring at the screen and losing the day. ''Write one paragraph about this plot'' leads to progress. Baby steps accumulate.'
+    applies_at: daily writing practice
+    overlaps: []
+    note: Productivity rule — Greg's most-emphasized practical advice.
+
+  - id: R-L06-008
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §C [10:01]
+    principle: Don't lose days staring at the computer.
+    why: 'Lost days compound. If you''re not moving forward, change tactics: smaller goals, walk, change scenery. 30,000-day lifetime budget — minimize lost days.'
+    applies_at: daily writing practice
+    overlaps:
+      - R-L01-026
+    overlap_note: lecture1 R-L01-026 is the 6–12 month timeline rule; lecture6 R-L06-008 is the same doctrine at daily granularity.
+
+  - id: R-L06-009
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - lecture6 §D [10:53, 11:41]
+    principle: Writing in Chinese first and translating is acceptable (Greg's tolerance).
+    why: ~20% of students are more comfortable in Chinese. Translate, then edit the English. Logic matters more than initial language. Other advisors may disagree — follow your advisor.
+    applies_at: drafting workflow
+    overlaps:
+      - R-L02-001
+    overlap_note: lecture2 R-L02-001 (ChatGPT-hua) flags the post-translation editing need; lecture6 R-L06-009 explicitly permits the Chinese-first workflow.
+
+  - id: R-L06-010
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §E [12:37, 13:08]
+    principle: If stuck, copy STRUCTURE from a related paper (never text).
+    why: Reverse-outline a similar paper's Introduction or subsection. Copy the structure, replace the content. Not plagiarism (text), just structural inspiration (allowed).
+    applies_at: getting un-stuck on a section
+    overlaps: []
+    note: Operationalizes reverse-outlining as a writing-start technique.
+
+  - id: R-L06-011
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §E [16:10]
+    principle: Occasionally read papers for STRUCTURE, not just for science.
+    why: Most reading is for conclusions (skim). But reading for structure — how the author chains paragraphs, where the topic sentences are — teaches writing. Different mode of reading.
+    applies_at: paper-reading practice
+    overlaps: []
+    note: Mindset rule for professional development.
+
+  - id: R-L06-012
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §F [13:48, 14:03]
+    principle: Write about plots the same day you make them.
+    why: If you make a plot today and write about it 6 months from now, you've forgotten the analysis steps. You'll spend hours or a day reconstructing what you did. Write up as you go.
+    applies_at: data-analysis workflow
+    overlaps: []
+    note: Operational rule — pairs with R-L06-007 (small steps).
+
+  - id: R-L06-013
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture6 §G.1 [17:13]
+    principle: When stuck writing, turn off WiFi.
+    why: Every WeChat message costs 5 seconds to read and 2 minutes to recover context. Notifications are productivity death. WiFi off = forced focus.
+    applies_at: writing sessions
+    overlaps: []
+    note: Practical rule. Greg acknowledges self-distraction is universal.
+
+  - id: R-L06-014
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture6 §G.2 [18:19, 19:19]
+    principle: If not productive, take a walk. If you hit your daily goal, stop.
+    why: 'Forced office time when stuck just loses the day. Walk, change scenery, come back. Conversely: if you hit your small goal for the day, stop — reward success with a short day.'
+    applies_at: writing sessions
+    overlaps: []
+    note: Work-life-balance rule. Pairs with R-L06-007.
+
+  - id: R-L06-015
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §H.1 [20:34, 20:59]
+    principle: Don't outsource editing to LLMs entirely. Develop your own editing skill.
+    why: Better editing → better logic creation → better ideas. If you let LLMs (or your advisor) do all the editing, you stop improving. Implement ~50% of LLM comments; the rest, you judge.
+    applies_at: LLM-assisted editing
+    overlaps:
+      - R-L04-002
+    overlap_note: lecture4 R-L04-002 (don't auto-replace nominalizations) is the specific case; lecture6 R-L06-015 generalizes to all LLM editing.
+
+  - id: R-L06-016
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §H.2 [21:35]
+    principle: 'For grammar: trust LLM. For structure and argument weaknesses: ask LLM.'
+    why: Grammar is mechanical — LLMs do it well. Structure and argument evaluation is where LLMs add the most value, because they catch gaps you're blind to.
+    applies_at: LLM-assisted editing
+    overlaps: []
+    note: Greg's split rule for LLM use.
+
+  - id: R-L06-017
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §H.3 [22:21, 22:59]
+    principle: Read your own comments FIRST, then consult the LLM.
+    why: If you read the LLM's comments first, your brain locks onto those and you miss what you'd have caught independently. Read cold, comment yourself, then see what AI thinks — even of your own comments.
+    applies_at: LLM-assisted editing workflow
+    overlaps: []
+    note: Avoids AI-bias contamination of independent judgment.
+
+  - id: R-L06-018
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture6 §H.4 [23:24]
+    principle: 10:1 editing-to-writing ratio is the goal.
+    why: Write quickly, spend your time editing. Editing is where quality comes from.
+    applies_at: writing workflow
+    overlaps:
+      - R-L01-013
+      - R-L03-016
+    overlap_note: Same rule as lecture1 R-L01-013 and lecture3 R-L03-016 — reinforced with explicit ratio.
+
+  - id: R-L06-019
+    category: structure
+    severity: warn
+    strictness: heuristic
+    source:
+      - lecture6 §I [23:52]
+    principle: Set section-level deadlines, not paper-level.
+    why: '''Finish by end of June'' is too vague and rarely met. ''Finish Section 3 by next Friday'' is concrete and achievable. Section-level deadlines compound.'
+    applies_at: paper-progress planning
+    overlaps:
+      - R-L06-007
+    overlap_note: R-L06-007 is the small-steps principle; R-L06-019 is the deadline-application.
+
+  - id: R-L06-020
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture6 §K [28:07, 29:16, 30:45]
+    principle: Take responsibility for your PhD progression. If your advisor is stuck, escalate.
+    why: If feedback has stalled for a long time, a committee meeting can help agree on the next steps.
+    applies_at: advisor-stuck situations
+    overlaps: []
+    note: Career-management rule. 6 months without comments = problem.
+
+  - id: R-L06-021
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture6 §J [26:51]
+    principle: 'Figures: thick lines, large fonts, legible. Improve them constantly.'
+    why: Reinforces lecture3 R-L03-021 (large fonts) and R-L03-022 (no confusograms).
+    applies_at: figure design
+    overlaps:
+      - R-L03-021
+      - R-L03-022
+    overlap_note: Same rule, reinforced with 'improve your figures' as a daily-progress lever.
+
+  - id: R-L06-022
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture6 §J [26:51]
+    principle: When stuck, make a cartoon — have some fun.
+    why: 'Cartoons are a different mode of thinking. They can unstick you when text-writing is blocked. Also: good cartoons get reused by others (better advertising than your own talks).'
+    applies_at: writing-block remedy
+    overlaps: []
+    note: Pairs with lecture3 visual-design rules (R-L03-019 show-don't-tell, R-L03-020 self-explanatory figures).

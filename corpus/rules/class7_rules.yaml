@@ -1,0 +1,551 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-200
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class7:p05
+      - class7:p09
+    principle: 'Duke''s three principles: (1) put actions in verbs, (2) put characters in subjects, (3) keep subjects near verbs.'
+    why: These three rules together produce sentences that match reader expectations of who did what.
+    greg_comment_template: 'Three Duke rules: actions in verbs, characters in subjects, subjects near verbs. Which one is this sentence breaking?'
+
+  - id: R-201
+    category: grammar
+    severity: style
+    strictness: guideline
+    source:
+      - class7:p10
+      - class7:p13
+      - class7:p16
+    principle: Use a verb when a noun buries the action in a wordy construction.
+    why: A direct verb often reads more easily. Keep established technical terms and nouns that name the topic.
+    bad_example: We performed an analysis on the data.
+    good_example: We analyzed the data.
+    trigger: Words ending in -tion, -ment, -ance, -ing used where a verb would carry the action.
+    greg_comment_template: Verbs should be actions! 'Performed an analysis' -> 'analyzed'.
+    note: 'Common nominalization pairs on p10: regulate/regulation, analyze/analysis, occur/occurrence, understand/understanding, investigate/investigation, delineate/delineation, perform/performance.'
+
+  - id: R-202
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p13
+    principle: 'Editing technique for nominalizations: underline all nominalizations and check whether each should be a verb. Or invert it — underline all verbs and ask whether each verb captures the sentence''s action.'
+    why: Mechanical underlining surfaces patterns the eye skips when reading.
+
+  - id: R-203
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p13
+    principle: Edit section by section to make a global pass tractable.
+    why: Whole-manuscript editing is overwhelming; chunking produces reliable results.
+
+  - id: R-204
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class7:p08
+      - class7:p12
+    principle: Put characters (the actors doing the action) in subjects. Let the science be the subject.
+    why: Readers expect the grammatical subject to be the agent of the verb; mismatched subjects force re-reading.
+    bad_example: The movement in the liquid medium of the bacteria was accomplished by microflagella.
+    good_example: The bacteria move themselves in the liquid medium with microflagella.
+    greg_comment_template: Let the science be the subject. Who's doing the action here? Make that the subject.
+
+  - id: R-205
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p08
+    principle: Maintain a logical flow of grammatical subjects across a paragraph. Either (1) keep a common subject throughout a one-topic paragraph (parallel structure), or (2) shift the subject deliberately when the topic shifts.
+    why: Subject flow is how readers track topic continuity; jumps read as incoherence.
+
+  - id: R-206
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p14
+    principle: Highlight the subject of each sentence. Check whether subjects shift only when you intend to shift the topic, not randomly.
+    why: Subject-tracking exposes whether your paragraph is actually about one thing.
+    greg_comment_template: Highlight your subjects. Are they jumping around or shifting on purpose?
+
+  - id: R-207
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7:p15
+      - class7:p16
+    principle: Keep subjects near verbs. A sentence tells readers who and what action; readability improves when subject and verb are close.
+    why: Long insertions between subject and verb force the reader to hold the subject in memory.
+    bad_example: The ABC database has been subject to different improvements, modifications, and extensions in structure and content over the years.
+    good_example: The curators have improved the structure and content of the ABC database.
+    greg_comment_template: Subject and verb too far apart. Move them together.
+
+  - id: R-208
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p15
+    principle: Do not separate subject and verb with long clauses for most sentences.
+    why: Intervening clauses between subject and verb are the most common source of unreadable sentences.
+    trigger: Subject ... [long relative clause or parenthetical] ... verb.
+
+  - id: R-209
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p15
+    principle: 'Editing technique: underline the noun (subject) and the verb of each sentence and confirm they are close.'
+    why: Visual proximity check catches sentences that read fine in the author's head but break for the reader.
+
+  - id: R-210
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7:p03
+      - class7:p11
+    principle: Use parallel phrasing in lists and when addressing similar ideas. Mix gerund and infinitive forms only deliberately.
+    why: Parallel form signals parallel content; broken parallelism makes the reader re-parse the list.
+    bad_example: Jiangchuan likes hiking, swimming, and to ride a bicycle.
+    good_example: Jiangchuan likes hiking, swimming, and riding a bicycle.
+    greg_comment_template: Parallel structure. Pick one form for the list — gerunds or infinitives, not both.
+
+  - id: R-211
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class7:p17
+      - class7:p18
+      - class7:p19
+      - class7:p20
+    principle: Put new (unfamiliar) information last. Begin sentences with a backwards link to familiar (old) information.
+    why: Beginning with new information gives the reader a concept with no anchor; they invent a wrong link and have to revise.
+    greg_comment_template: New info goes last. Start the sentence with something the reader already knows.
+
+  - id: R-212
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p19
+    principle: The first sentence of the Introduction should be something every reader already knows.
+    why: Provides readers with a familiar anchor before introducing new ideas; mirrors the new-info-last rule at the document scale.
+
+  - id: R-213
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p17
+      - class7:p18
+      - class7:p20
+    principle: 'Revision technique: read through the manuscript and underline any piece of new information in each sentence. Confirm each sentence begins with an appropriate backwards link, not an unfamiliar concept.'
+    why: Underlining new info reveals whether the sentence front-loads the unfamiliar.
+
+  - id: R-214
+    category: grammar
+    severity: style
+    strictness: guideline
+    source:
+      - class7:p03
+      - class7:p21
+    principle: Prefer active voice when naming the actor clarifies who did what. Keep passive voice if it maintains focus on the object.
+    why: Readers follow a passage more easily when its grammatical subject matches its topic.
+    bad_example: The ball was chased by the dog.
+    good_example: The dog chased the ball.
+    greg_comment_template: Who performed this step? Name the actor if it matters here.
+    note: Greg frames this as US-scientist preference; UK usage is more permissive of passive.
+
+  - id: R-215
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p03
+      - class7:p22
+    principle: 'Use passive voice selectively: when the object is more important than the subject, to avoid bluntness, or to soften speculation.'
+    why: Passive wording can maintain the scientific topic across sentences. Use explicit qualifiers for uncertainty when necessary.
+    exceptions:
+      - object_more_important_than_subject
+      - softening_bluntness
+      - speculation
+
+  - id: R-216
+    category: style
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p22
+    principle: (Almost) always be direct and simple.
+    why: Directness is the default; indirect constructions are reserved for deliberate effect.
+    note: Filed as 'style' severity — this is a posture rule, not a grammar rule.
+
+  - id: R-217
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p02
+      - class7:p03
+      - class7:p04
+      - class7:p21
+    principle: Check repeated 'we' when it displaces the scientific topic. Greg's once-per-paragraph target is a rhythm exercise.
+    why: First person can clarify authorship of choices, especially in Methods. Keep clear parallel actions.
+    greg_comment_template: Bring the finding forward where this sequence of actions obscures it.
+    exceptions:
+      - necessary_for_clarity
+      - methods_section_describing_actions
+    note: 'Greg acknowledges the tension: it''s challenging to maintain active voice without ''we''. Not at all costs.'
+
+  - id: R-218
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p21
+    principle: Underline each 'we' as an editing exercise and check whether the focus shifts away from the topic.
+    why: Repetition can reveal a habit. Keep it when the actor or the parallel structure matters.
+
+  - id: R-219
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p02
+      - class7:p04
+    principle: Inspect generic verbs when they hide a specific action. Keep auxiliaries that express uncertainty, ability, obligation, tense or a necessary definition.
+    why: A more specific verb can clarify the action. Removing 'may' or 'might' can turn a possible explanation into a finding.
+    greg_comment_template: What action is hidden here? Keep the degree of certainty.
+    note: Greg showed a school exercise listing common verbs, including 'be', 'may' and 'might'. The list is a prompt to reread.
+
+  - id: R-220
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p02
+      - class7:p04
+    principle: Avoid 'It is' and 'there are' constructions (with some exceptions).
+    why: These constructions defer the real subject and verb; sentences have actual subjects — use them.
+    trigger: Sentences beginning with 'It is ...' or 'There are ...' / 'There is ...'.
+    greg_comment_template: '''It is'' / ''there are'' — what''s the real subject? Use it.'
+
+  - id: R-221
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p24
+      - class7:p25
+    principle: Remove redundant qualifiers that convey the same uncertainty. Preserve distinct qualifications, scope and degree of confidence.
+    why: A single precise qualifier can express uncertainty clearly.
+    trigger: Stacked expressions with the same function, such as 'may possibly perhaps'.
+
+  - id: R-222
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - class7:p25
+    principle: Trim empty prefaces such as 'Note that' where the sentence reads as clearly without them.
+    why: Keep words that carry information. 'Respectively' can make the pairing of two short lists unambiguous.
+
+  - id: R-223
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p26
+    principle: Replace wordy phrases with concise alternatives.
+    why: Strunk & White canonical list; concision improves readability.
+    bad_example: the question as to whether
+    good_example: whether
+    note: 'Other pairs on p26: ''there is no doubt but that'' -> ''doubtless''; ''used for fuel purposes'' -> ''used for fuel''; ''in a careful manner'' -> ''carefully''; ''this is a subject that'' -> ''this subject''.'
+
+  - id: R-224
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p27
+    principle: Replace wordy phrases with concise alternatives.
+    why: Same Strunk-and-White-style discipline.
+    bad_example: due to the fact that
+    good_example: because
+    note: 'Other pairs on p27: ''a large majority of'' -> ''most''; ''has the capacity to'' -> ''can''; ''whether or not'' -> ''whether''; ''are in agreement'' -> ''agree''; ''prior to'' -> ''before''; ''subsequent to'' -> ''after''; ''at this point in time'' -> ''now''; ''in the event that'' -> ''if''; ''a new initiative'' -> ''an initiative''; ''nearly unique'' -> ''unique/rare''; ''plays a key role in'' -> ''is essential to''.'
+
+  - id: R-225
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p24
+      - class7:p29
+    principle: Use adjectives and adverbs rarely. Avoid overusing 'very' and 'extremely'.
+    why: Adjectives and adverbs substitute for stronger nouns and verbs; 'very' is especially overused.
+    greg_comment_template: Cut the adverb. Find the stronger word.
+    note: Greg flags 'very' as overused especially by Chinese-ESL writers.
+
+  - id: R-226
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - class7:p32
+    principle: 'Omit words that stress how good your analysis is: ''carefully'', ''clearly'', ''proven'', ''doubtless''. Let details demonstrate care; let clear figures speak for themselves.'
+    why: Self-praise words are red flags — they invite the reader to doubt the claim.
+    trigger: '''carefully'', ''clearly'', ''proven'', ''doubtless'' applied to one''s own work.'
+    greg_comment_template: Red flag word. Don't tell me it's careful — show me. Don't tell me the figure is clear — let it be clear.
+
+  - id: R-227
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - class7:p35
+    principle: 'Avoid ''demeaning adverbs'': obviously, clearly, undoubtedly.'
+    why: These adverbs imply the reader is stupid for not already knowing the point; if it's truly obvious, the adverb is unnecessary, and if not, it is condescending.
+    bad_example: Obviously, the star is a white dwarf.
+    good_example: The star is a white dwarf.
+
+  - id: R-228
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p30
+    principle: Don't tell the reader something is important — describe why it is important.
+    why: Asserting importance forces the reader to take your word; demonstrating importance earns it.
+    trigger: '''This is important.'' / ''... is an important problem.'' without supporting why.'
+    greg_comment_template: Don't tell me it's important. Show me why.
+
+  - id: R-229
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p24
+      - class7:p28
+      - class7:p31
+    principle: Prefer simple subjects. Split compound actions buried in one subject into separate sentences.
+    why: A subject loaded with relative clauses forces the reader to wait for the verb.
+    bad_example: The sequences that had passed our filtering, trimming, and alignment with ClustalX, were scanned for conserved elements across mammals.
+    good_example: The sequences were trimmed, filtered, and aligned with ClustalX. The resulting alignments were scanned for conserved elements across mammals.
+    greg_comment_template: Subject too heavy. Split the actions into separate sentences.
+
+  - id: R-230
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p24
+    principle: Prefer simple words.
+    why: Latinate or inflated vocabulary does not make writing more scientific.
+
+  - id: R-231
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p23
+    principle: Make sure the first and last sentences of a paragraph match. Match adjacent sentences, especially when transitioning between paragraphs.
+    why: Paragraph coherence is verified at its boundaries; if the seams don't fit, the paragraph doesn't either.
+
+  - id: R-232
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - class7:p06
+      - class7:p07
+    principle: 'Use ''effect'' as a noun (the usual case). Use ''affect'' as a verb (the usual case). Know the exceptions: ''effect'' as a verb (to effect change); ''affect'' as a noun (demeanor).'
+    why: Confusing these is one of the most common and most visible ESL errors.
+    bad_example: The AGN effects the nearby cloud.
+    good_example: The AGN affects the nearby cloud.
+
+  - id: R-233
+    category: format
+    severity: style
+    strictness: guideline
+    source:
+      - class7:p33
+      - class7:p34
+    principle: Greg prefers the serial comma before the last item in a list. Follow journal style and resolve any real ambiguity.
+    why: An extra comma can separate items that would otherwise be read as appositives.
+    bad_example: I like cooking my family and my pets.
+    good_example: I like cooking, my family, and my pets.
+
+  - id: R-234
+    category: format
+    severity: style
+    strictness: guideline
+    source:
+      - class7:p01
+    principle: Write out integer numbers less than 11 as words (six, ten). Write numbers greater than 10 as numerals (11, 888).
+    why: Conventional threshold that balances readability with numeric density.
+    note: Standard scientific-writing convention; aligns with most journal style guides.
+
+  - id: R-235
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p01
+    principle: If a number begins a sentence, write it out as words — but prefer to avoid starting a sentence with a number.
+    why: Numerals at sentence start read awkwardly; rewording avoids the issue entirely.
+    greg_comment_template: Don't start a sentence with a number. Reword.
+
+  - id: R-236
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7:p36
+    principle: Articles ('the', 'a', 'an') are required before singular countable nouns in English. Omitting them is a common ESL error.
+    why: Article omission is the single most visible marker of non-native English in scientific writing.
+    trigger: Singular countable noun with no article.
+
+  - id: R-237
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p36
+    principle: With proper nouns like 'Earth' / 'Sun', usage varies ('the Earth' vs 'Earth'). Choose one convention and apply it consistently.
+    why: Consistency matters more than the specific choice for proper-noun articles.
+
+  - id: R-238
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7:p37
+    principle: 'Use the correct idiomatic preposition: ''interested in'' (not ''on''), ''dependent on'' (not ''of''), ''different from'' (not ''than'').'
+    why: Preposition choice is idiomatic in English — wrong prepositions mark non-native writing.
+    bad_example: We are interested on the spectrum.
+    good_example: We are interested in the spectrum.
+
+  - id: R-239
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7:p38
+    principle: Distinguish 'few' from 'a few' (and 'little' from 'a little'). 'Few' = almost none (limiting, negative). 'A few' = several (positive). Adding the article flips the meaning.
+    why: This pair is near-opposite in meaning; confusing them inverts the claim.
+    bad_example: '"Few papers discuss this." (intending ''several do'')'
+    good_example: '"A few papers discuss this." (intending ''several do'')'
+
+  - id: R-240
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7:p39
+    principle: Place 'only' immediately before the word or phrase it modifies. Moving 'only' changes the meaning.
+    why: '''Only'' is a restrictive modifier; its position determines what is restricted.'
+    bad_example: '"I only hit him in the eye yesterday." (ambiguous — restricts what?)'
+    good_example: '"I hit him only in the eye yesterday." (restricts location)'
+
+  - id: R-241
+    category: grammar
+    severity: style
+    strictness: guideline
+    source:
+      - class7:p40
+    principle: If 'besides' introduces a comparison, make the object clear. Distinguish its adverbial use.
+    why: A reader may need the second item to follow the comparison.
+    bad_example: I have other interests besides.
+    good_example: I have other interests besides astrophysics.
+    exceptions:
+      - '''Besides, ...'' as a sentence adverb meaning ''in addition'' is acceptable.'
+
+  - id: R-242
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p41
+      - class7:p42
+    principle: Use the singular 'they' for gender-inclusive writing. Avoid 'he/she' clunks. 'They' is also the preferred pronoun for some individuals.
+    why: Language evolves; the singular 'they' is now standard and respectful.
+    bad_example: Each student should bring his or her laptop.
+    good_example: Each student should bring their laptop.
+    note: p42 is a near-duplicate of p41 — possibly a continuation slide. Same rule.
+
+  - id: R-243
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class7:p43
+    principle: Verb tense in Introductions is a convention, not a law. Survey recent astro-ph papers to see what the field actually does.
+    why: Tense conventions shift; empirical check beats rigid rule.
+    greg_comment_template: What tense does the field use here? Go look at today's astro-ph.
+
+  - id: R-244
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class7:p44
+    principle: ESL writers (especially Chinese authors) make systematic, repeatable mistakes. Consult Zhang & Xu (arXiv:1011.5973) for a curated, audience-specific list of common errors.
+    why: A targeted reference for the most common ESL-error patterns in astronomy/physics writing.
+    note: Examples on p44 are in Chinese; consult source PDF for the verbatim list. This is a pointer rule, not a content rule — flag for human review to expand specific ESL examples.
+
+  - id: R-245
+    category: process
+    severity: error
+    strictness: law
+    source:
+      - class7:p45
+    principle: 'Order sentence-construction priorities: (1) Clarity, (2) Accuracy, (3) Conciseness, (4) Flow, (5) Elegance.'
+    why: An elegant but unclear sentence fails its purpose; clarity always comes first.
+    greg_comment_template: 'Priorities: clarity, accuracy, concision, flow, elegance. In that order. Which one is this sentence failing?'
+
+  - id: R-246
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class7:p46
+      - class7:p47
+    principle: Never present another author's words or ideas as your own. When in doubt, cite. Do not come close to the line of plagiarism — even close paraphrases are problematic.
+    why: Plagiarism violates academic integrity and can end a career; borderline paraphrase is risky even when technically legal.
+    greg_comment_template: Too close to the source. Rewrite from scratch in your own voice, then cite.
+    note: Greg points to Purdue OWL (https://owl.purdue.edu/) as the canonical reference for plagiarism and paraphrasing.
+
+  - id: R-247
+    provenance: derived
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - derived_from_R-228_family
+    principle: When a result is called surprising, check whether the contrast with expectations is clear.
+    why: Readers need the basis for the comparison to assess what was unexpected.
+    bad_example: Surprisingly, the break is at L*.
+    good_example: The break lies at log L* = X, a factor of 2 below the value predicted by Y (cite).
+    trigger: An evaluative adverb stands in for the missing expectation or comparison.
+    overlaps:
+      - R-225
+      - R-226
+      - R-228
+    overlap_note: Extends R-228 to expressions of surprise.
+    greg_comment_template: Don't tell me to be surprised — show me the contrast with prior expectations.
+    note: Gap-fill rule (2026-06-13) derived from internal skill self-review, NOT from a specific Greg slide. Greg's lecture2 [46:07] doctrine ('show, don't tell' for surprising claims — readers believe controversial results only if they can see them in the figure) is the closest anchor. Same logic as R-228 extended from importance-assertion to emotional-stage-direction.

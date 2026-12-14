@@ -1,0 +1,538 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-500
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class4:p04
+      - class4:p05
+    principle: 'Before drafting any document, answer two framing questions: Who is your audience? and What is your goal? Audience and goal determine every structural and stylistic choice.'
+    why: Writing without settled audience and goal is writing into the void — every subsequent decision (length, jargon, figure density, ordering) becomes arbitrary.
+    greg_comment_template: Who is this for, and what are you trying to achieve? Fix those before rewriting.
+
+  - id: R-501
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class4:p05
+    principle: 'Adopt reader-centered strategies. Two pillars: (1) establish relevance, (2) make information easy to find. Write for the reader, not for yourself.'
+    why: Writer-centered prose assumes the reader cares; reader-centered prose earns that care.
+    note: 'Chinese idiom 对牛弹琴 (duìniútánqín — ''playing the lute to a cow'') annotated beside ''get the reader''s attention.'' Greg''s peeve: a paper that fails to grab the reader is wasted effort, like music for an indifferent animal.'
+
+  - id: R-502
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p05
+    principle: 'Establish relevance by: getting the reader''s attention; speaking to the reader''s goals and interests; explaining facts from the reader''s perspective; using examples and analogies as appropriate.'
+    why: Relevance is earned, not assumed — every section must justify why the reader should keep reading.
+
+  - id: R-503
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p05
+    principle: 'Make information easy to find: state main points up front; provide an overview; order information by importance; use clear headings and bulleted lists; pay attention to details of tables, figures, captions; eliminate irrelevant information.'
+    why: Readers are selective and skim — findability determines whether your content is read at all.
+
+  - id: R-504
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p05
+    principle: Order information by importance, not by the chronology of discovery or analysis.
+    why: Chronological order serves the writer's memory, not the reader's need.
+    greg_comment_template: Reorder by importance, not by when you did it. Reader doesn't care about your timeline.
+
+  - id: R-505
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p05
+    principle: Eliminate irrelevant information. Reader attention is finite — do not dilute the signal.
+    why: Every irrelevant sentence taxes the reader and buries the contribution.
+    greg_comment_template: Does this sentence earn its place? If not, cut it.
+
+  - id: R-506
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class4:p05
+    principle: Use Greg's 35-word sentence and 150-word paragraph guides to check readability.
+    why: A reader can lose the main clause or a change of topic in a long passage. A clear passage can stay intact.
+    greg_comment_template: Separate these ideas where the focus changes.
+    trigger: Length contributes to a specific ambiguity or forces the reader to backtrack.
+
+  - id: R-507
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p06
+    principle: Treat document design as part of writing, not decoration. The layout of words and graphics determines how the document reads.
+    why: Layout is communication — design choices (grid, white space, margins, font, headings, paragraph length, bullets) directly affect comprehension and memory.
+    design_levers:
+      - grid_pattern
+      - white_space
+      - margins
+      - justification
+      - indentation
+      - spacing
+      - font
+      - headings
+      - paragraph_length
+      - bullets
+
+  - id: R-508
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p06
+    principle: 'Design serves a functional goal: invite a diversity of readers in, guide them through the material, help them understand, and help them remember.'
+    why: Design for a diversity of readers — not just the specialist. Layout should lower the entry barrier, not gatekeep.
+    checklist:
+      - invite
+      - guide
+      - help_understand
+      - help_remember
+    note: The 'invite / guide / help understand / help remember' four-step reader journey is the design checklist.
+
+  - id: R-509
+    category: structure
+    severity: style
+    strictness: guideline
+    source:
+      - class4:p07
+      - class4:p11
+    principle: Greg favors descriptive headings when these help readers locate a finding or distinguish adjacent topics.
+    why: A conventional heading can orient readers well, especially with descriptive subheadings or a prescribed journal structure.
+    bad_example: Results; Analysis; Discussion; Background; Conclusions.
+    good_example: Results of New Design; Conclusions and Recommendations.
+    greg_comment_template: Which finding should a scanning reader be able to locate here?
+    note: Greg's preference applies most directly to uninformative headings within a section.
+
+  - id: R-510
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p07
+      - class4:p11
+    principle: 'Use descriptive section titles that tell the reader what the section actually found or argued. Descriptive titles do three jobs: invite readers in, tell them where information is located, and provide an obvious outline.'
+    why: The section-title list should read as a sentence-level summary of the paper's argument; a good outline tells the story on its own.
+    bad_example: Background; Marx Generators; Line Pulse; Beam Generation; Transporting Beam; Pellets.
+    good_example: Past Designs for Particle Beam Fusion; Charging Marx Generators; Forming Line Pulse; Generating Particle Beam; Transporting Particle Beam; Irradiating Deuterium-Tritium Pellets.
+
+  - id: R-511
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p07
+      - class4:p10
+      - class4:p11
+    principle: 'Use parallel structure across sibling section and sub-section titles. Match grammatical form (e.g., gerunds: Charging…, Forming…, Generating…, Transporting…, Irradiating…).'
+    why: Parallel headings let the reader pattern-match the paper's structure at a glance.
+    bad_example: Marx Generators; Line Pulse; Beam Generation; Transporting Beam; Pellets.
+    good_example: Charging Marx Generators; Forming Line Pulse; Generating Particle Beam; Transporting Particle Beam; Irradiating Deuterium-Tritium Pellets.
+
+  - id: R-512
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p10
+    principle: Keep the order of arguments the same throughout — match the order in which items are introduced, discussed, and summarized.
+    why: Reordering across sections forces the reader to remap; consistency is a cognitive subsidy.
+
+  - id: R-513
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p10
+    principle: 'Keep the flow parallel across sections: if two competing ideas are presented in (e.g.) Sections 4.1 and 4.2, make the internal paragraph structure of those sections match.'
+    why: Parallel sections let the reader compare like with like.
+    greg_comment_template: 4.1 and 4.2 cover parallel cases — make their internal structure match so the reader can compare.
+
+  - id: R-514
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p08
+    principle: 'Recognize four paragraph types and use each appropriately: introductory (sets the stage), supporting (traditional stand-alone content), transitional (brief; provides logical continuity), and concluding (wraps up).'
+    why: Misusing a paragraph type (e.g., a content-stuffed transitional paragraph) breaks the reader's rhythm.
+
+  - id: R-515
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class4:p08
+    principle: Each paragraph should FOCUS on a single topic — one idea per paragraph.
+    why: Multi-topic paragraphs force the reader to do the work of splitting them.
+    greg_comment_template: This paragraph is doing two jobs. Split it.
+
+  - id: R-516
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p08
+    principle: 'A supporting paragraph must have: (a) a clear topic, (b) unity of sentences developing that topic, and (c) coherence of sentences that establishes the conclusion.'
+    why: Without all three, the paragraph is a list of sentences rather than an argument.
+    checklist:
+      - clear_topic
+      - unity
+      - coherence
+
+  - id: R-517
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p08
+    principle: Keep transitional paragraphs brief — their job is logical continuity, not content.
+    why: Bloating a transition buries the bridge between sections.
+
+  - id: R-518
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p08
+    principle: Make paragraphs flow together across the document. Actively look for opportunities to use parallel structures between them.
+    why: Paragraph-to-paragraph flow is the macro-continuity the reader relies on.
+
+  - id: R-519
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class4:p09
+    principle: 'Shape information within a paragraph: an (optional) topic sentence gives the overview; supporting sentences expand, clarify, and provide details.'
+    why: Topic-then-support is the default scaffold; depart from it deliberately, not accidentally.
+
+  - id: R-520
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p09
+    principle: Maintain a consistent point of view within a paragraph.
+    why: Shifting point of view (e.g., from 'we' to 'the authors' to passive) disorients the reader.
+
+  - id: R-521
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class4:p09
+    principle: Use tense to distinguish completed observations from current descriptions of models, procedures or general results.
+    why: A switch is useful when the time or function changes. Check it only when the timeline becomes unclear.
+    note: Reinforces class2:R-023 (past tense for Methods/Observations, present for the rest).
+
+  - id: R-522
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - class4:p09
+    principle: Repeat key terms to provide continuity and link ideas across sentences.
+    why: Synonym-swapping for variety breaks the chain of reference; repetition is a continuity device, not poor style.
+
+  - id: R-523
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p09
+    principle: 'Use transitional words and phrases between sentences to provide logical flow: therefore, thus, consequently, as a result; however, nevertheless, alternatively, unfortunately, instead, in contrast; in addition; in particular, finally, furthermore, moreover, for example, currently.'
+    why: Explicit connectives tell the reader the logical relationship between sentences.
+    greg_comment_template: How does this sentence connect to the last? Add the connective.
+
+  - id: R-524
+    category: grammar
+    severity: style
+    strictness: guideline
+    source:
+      - class4:p09
+    principle: Greg prefers explicit transitions to sentence-initial 'Besides,' in formal prose.
+    why: Choose a connector that conveys the intended logical relationship.
+    bad_example: Besides, the data show…
+    good_example: Besides this dataset, we also analyzed…
+    greg_comment_template: What does the next sentence add? Make the connection clear.
+
+  - id: R-525
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p09
+    principle: 'For every sentence, ask: what is it about, and how does it move the argument along?'
+    why: Sentences that don't move the argument are dead weight.
+    greg_comment_template: What is this sentence about, and what work does it do? If you can't answer, cut it.
+
+  - id: R-526
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p12
+    principle: During revision, reorganize information — be willing to move entire paragraphs.
+    why: Revision is structural, not cosmetic. Paragraph order is on the table.
+    note: 'Chinese idiom 畫蛇添足 (huàshétiānzú — ''drawing legs on a snake'') annotated beside ''reorganize information.'' Greg''s peeve: revision is also about cutting what is superfluous. Over-adding detail that doesn''t serve the argument is the snake-with-legs error.'
+
+  - id: R-527
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p12
+    principle: 'Revision tasks: deepen or extend the analysis; narrow the focus and scope where diffuse; add data and supporting information; adjust the details of the argument; eliminate repetition and avoid restating the obvious; reallocate space deliberately to highlight or diminish points.'
+    why: Revision is a substantive intellectual task, not a copy-edit.
+    checklist:
+      - reorganize
+      - deepen_analysis
+      - narrow_scope
+      - add_data
+      - adjust_argument
+      - eliminate_repetition
+      - reallocate_space
+
+  - id: R-528
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p12
+    principle: Eliminate repetition and avoid restating the obvious.
+    why: Restating what the reader already knows signals lack of confidence and wastes space.
+    greg_comment_template: You've said this already. Cut.
+
+  - id: R-529
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p12
+    principle: Reallocate space deliberately — to highlight or to diminish specific points.
+    why: 'Space allocation is an argument signal: what you spend words on is what you tell the reader matters.'
+
+  - id: R-530
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p13
+      - class4:p14
+    principle: Use visuals to show, don't tell. They let the reader interpret and remember complex information in simplified form.
+    why: A figure carries information that prose cannot compress; under-using visuals forces verbose explanation.
+    greg_comment_template: Don't describe it — plot it. Show, don't tell.
+
+  - id: R-531
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p14
+    principle: Assume most readers look at the visual first. Design accordingly — the visual is the first contact, not the afterthought.
+    why: 'Eye-tracking studies and reader self-report agree: figures are scanned before text. A weak figure loses the reader before they read a word.'
+
+  - id: R-532
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p14
+    principle: The story must be told in both text and visuals — they are parallel narrative channels, not decoration vs. content.
+    why: Text-only stories miss the visual-first readers; figure-only stories miss the readers who want logic.
+    greg_comment_template: Where's the figure that tells this story? And where's the text that explains the figure?
+
+  - id: R-533
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p13
+      - class4:p14
+    principle: Use illustrations as well as plots — visuals are not limited to quantitative figures. Show how the analysis looks/works, how data are organized, and how elements relate.
+    why: Schematic illustrations convey structure that quantitative plots cannot.
+
+  - id: R-534
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p13
+    principle: Make visuals audience-centered and keep them as simple as possible. Include explanatory labels, a title, and a caption on every visual.
+    why: Complexity is the enemy of comprehension; an audience-centered visual lowers the entry barrier.
+    greg_comment_template: Strip this down. What's the minimum that tells the story?
+
+  - id: R-535
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p13
+    principle: A visual should stand on its own — the reader should grasp the story without reading the surrounding text.
+    why: If the reader has to consult the prose to decode the figure, the figure has failed.
+    greg_comment_template: Can a reader get the story from this figure alone? If not, redesign.
+
+  - id: R-536
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p13
+    principle: Use the fewest number of plots sufficient to tell the story. Do not pad with redundant figures.
+    why: Each figure competes for attention; redundant figures dilute the signal.
+    greg_comment_template: Does this figure earn its place? If figure N repeats figure M, cut one.
+
+  - id: R-537
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p14
+    principle: Invest time in making plots clean and easy to understand. Authors routinely under-invest in figure quality.
+    why: A polished figure communicates more per square inch than polished prose.
+    greg_comment_template: Spend time on this plot — make it clean. It's the first thing the reader sees.
+
+  - id: R-538
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p15
+    principle: Place the independent variable on the abscissa (x-axis) and the dependent variable on the ordinate (y-axis).
+    why: Convention readers expect; inverting axes forces remapping.
+
+  - id: R-539
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p15
+    principle: Ensure figure points, lines, axes, and scales are easy to interpret. Avoid 'confusograms' — figures that are dense, ambiguous, or hard to parse.
+    why: A confusogram repels the reader and undermines the result.
+    greg_comment_template: This is a confusogram. What is the reader supposed to see? Redesign.
+    note: '''confusograms'' is Greg''s coinage/peeve for over-complicated, unreadable plots.'
+
+  - id: R-540
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p13
+      - class4:p15
+    principle: Make the legend and caption descriptive of the figure's content. The figure should explain itself; the caption is for details only.
+    why: 'A vague caption (''Figure 1: Results.'') wastes the highest-leverage text in the paper.'
+
+  - id: R-541
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p15
+    principle: 'Keep a parallel outline: the text and the figure should present the same structure (one in text form, one in figure form).'
+    why: Text-figure parallelism lets the reader cross-check the narrative against the visual.
+    greg_comment_template: The figure outline and the text outline should match. Do they?
+
+  - id: R-542
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p15
+    principle: Test figure readability by showing the plot to someone with no context. If they cannot follow it, redesign it.
+    why: The no-context reader is the canonical user test for figure clarity.
+    greg_comment_template: Show this to a friend with no context. If they can't follow it, redesign.
+
+  - id: R-543
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p15
+    principle: Use figures as an outlining tool. The Results/Analysis section describes the analysis behind the figures; the Discussion interprets the figures.
+    why: Figures are the spine of the empirical narrative — text is in service of figures, not the reverse.
+    note: Reinforces class2:R-081 (tell the story in plots first).
+
+  - id: R-544
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p16
+    principle: Keep table structure simple. Design for how readers will actually use the table.
+    why: A table that's hard to scan is a table that won't be used.
+
+  - id: R-545
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p16
+    principle: Place familiar content on the left and new/important information towards the right of a table.
+    why: 'Left-to-right familiar-to-new mirrors the funnel doctrine: lead with what the reader knows, deliver the contribution where attention is highest.'
+
+  - id: R-546
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p16
+    principle: Design the table title to identify the specific topic. Label dependent variables in column headings and independent variables in row headings.
+    why: Title and axis-variable convention let the reader parse the table without consulting prose.
+
+  - id: R-547
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p16
+    principle: For long data catalogs, check with co-authors that the table is usable as formatted.
+    why: Large tables are a collaboration/UX problem, not just a formatting one.
+
+  - id: R-548
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p16
+    principle: Treat equations and formulas as part of the text — they flow with the prose, not as detached objects.
+    why: A floating equation with no connection to surrounding sentences forces the reader to reconstruct the link.
+    greg_comment_template: This equation reads like it dropped from the sky. Connect it to the sentence before.
+
+  - id: R-549
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class4:p16
+    principle: Define all variables in an equation and state the assumptions behind it.
+    why: Undefined variables and hidden assumptions are the two ways equations exclude readers.
+    greg_comment_template: Define every variable. State every assumption. What's {symbol}?
+
+  - id: R-550
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class4:p16
+    principle: Keep equations as simple as possible. For most papers, leave derivations in the Appendix.
+    why: Inline derivations break the narrative; the main text needs the result, not the algebra.
+    greg_comment_template: Move the derivation to the Appendix. Reader needs the result, not every step.
+    note: Reinforces class2:R-050 (Appendix for content that breaks the reader's focus).

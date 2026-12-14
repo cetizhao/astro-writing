@@ -1,0 +1,260 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-600
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p04
+      - class5:p10
+    principle: When prompting an LLM to edit prose, ask it to revise along multiple axes (logic, content, grammar) and to LIST every modification with its rationale — not silently rewrite.
+    why: A silent rewrite teaches nothing and hides errors the author must judge. An explicit changelog forces the LLM to justify each edit, which is itself the lesson.
+    applies_at:
+      - prompt_design
+    good_example: Act as a field paper review expert to revise the introduction in logic, content, grammar, and list all modifications and suggestions.
+    bad_example: Fix my introduction.
+    greg_comment_template: Ask the model to list every change and why — a silent rewrite is useless to you.
+    note: Greg's p04 'comprehensive check prompt' and p10 referee-report prompts both encode this.
+
+  - id: R-601
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p04
+      - class5:p11
+    principle: 'Specify the dimensions to check explicitly: (a) logic — background, prior studies, remaining problems; (b) structure — inverse pyramid at section AND paragraph scale, plus transitions; (c) language — typos, grammar, sentence structure; (d) citations — anything missing.'
+    why: An unspecified 'edit this' prompt gets unspecified results. Naming the axes is how Greg's own rubric becomes machine-actionable.
+    applies_at:
+      - prompt_design
+    dimensions:
+      - logic
+      - structure
+      - language
+      - citations
+    greg_comment_template: 'Tell the model what to check: logic, structure (with the funnel), language, citations. Otherwise it will fix grammar and miss the rest.'
+    note: Prioritize the issues that actually affect the reader.
+
+  - id: R-602
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class5:p04
+    principle: When asking for a stylistic model, name a SPECIFIC target journal's style (e.g., Physical Review Letters) rather than a vague 'academic tone'.
+    why: Vague tone instructions produce generic ornamental prose. A concrete journal reference pins the register.
+    applies_at:
+      - prompt_design
+
+  - id: R-603
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p11
+    principle: When seeding an LLM to draft an introduction, give it the abstract, a one-sentence goal for the paper, and a one-sentence guide for EACH paragraph — a paragraph skeleton, not freeform prose.
+    why: The paragraph-by-paragraph skeleton enforces the funnel structure and prevents the LLM from drifting. Freeform drafts come back generic.
+    applies_at:
+      - prompt_design
+    good_example: 'Paragraph 1: general introduction to star and planet formation. Paragraph 2: importance of evolution of the star and disk. Paragraph 3: uncertainties in ages of pre-main sequence stars ...'
+    greg_comment_template: Don't ask for an introduction; ask for paragraph N about X. The skeleton is the structure.
+
+  - id: R-604
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p11
+    principle: Anchor each paragraph to a specific reference when known ('rely on Pascucci+2023 PPVII review', 'beginning with the uncertainties described in Soderblom et al. 2014'). Sequence the citation order explicitly.
+    why: Naming exact reviews and follow-up papers forces the LLM to ground claims rather than hallucinate. The citation order is itself a structure.
+    applies_at:
+      - prompt_design
+    note: This is Greg's citation-driven drafting style — directly observable in his own prompts on p11.
+
+  - id: R-605
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class5:p11
+    principle: Greg's prompt experiment invited suggestions about the science. Treat such questions as prompts for the author to check.
+    why: A request for feedback on the science needs explicit scope. Preserve the claim during a writing review.
+    applies_at:
+      - prompt_design
+    good_example: Could you please improve it, including with science changes.
+
+  - id: R-610
+    category: format
+    severity: style
+    strictness: guideline
+    source:
+      - class5:p11
+    principle: Greg prefers continuous prose in his revision prompts. Check whether bullets or dashes interrupt the argument.
+    why: Prose helps explain relationships. A list can make distinct steps easier to follow.
+    applies_at:
+      - sentence_level
+      - paragraph_level
+    bad_example: The disk evolves — accretion, winds, and photoevaporation — over Myr timescales.
+    good_example: The disk evolves over Myr timescales through accretion, winds, and photoevaporation.
+    trigger: Formatting obscures how the ideas connect.
+    greg_comment_template: Connect these points in prose so readers see the relationship.
+    note: Preference expressed in the class exercise.
+
+  - id: R-614
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p15
+    principle: Improve paragraph-to-paragraph transition logic explicitly. Do not let paragraphs stand as isolated blocks.
+    why: Broken transitions are the most common structural failure; the reader loses the thread between paragraphs. p15 lists transitions as a first-class LLM strength, which makes their absence a first-class failure.
+    applies_at:
+      - paragraph_level
+    greg_comment_template: How does this paragraph follow from the last? Add the connective step.
+    note: Reinforces class2 R-084 (transitions during reverse outlining).
+
+  - id: R-620
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class5:p15
+    principle: Make the source of a specific borrowed claim, measurement or idea traceable.
+    why: Readers need to distinguish earlier work from the present study.
+    applies_at:
+      - sentence_level
+      - paragraph_level
+    trigger: An external claim has no identifiable attribution after checking the surrounding text, citation commands and cross-references.
+    greg_comment_template: Which study established this result?
+    note: Reinforces class2 R-024 (cite data/code/instruments) — extends the citation duty to scientific claims.
+
+  - id: R-621
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class5:p15
+    principle: NEVER let an LLM-assisted edit delete existing citations. Reject any revision pass that removes a \cite.
+    why: p15 lists 'sometimes delete existing citations' as a documented LLM-editor weakness. Silent citation loss is a scientific-integrity problem.
+    applies_at:
+      - llm_review_pass
+    trigger: Diff between original and LLM-revised text shows a \cite command removed without replacement.
+    greg_comment_template: The model deleted a citation here. Restore it — never let an edit drop a reference.
+
+  - id: R-630
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p15
+    principle: Use an overview when needed to orient readers before details.
+    why: The reader needs a reason to follow the details.
+    applies_at:
+      - section_level
+      - paragraph_level
+    greg_comment_template: What point do these details develop?
+    note: Class5 recap of class2 R-001 / R-082.
+
+  - id: R-650
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class5:p10
+    principle: Every figure and table must be referenced in the text, in the correct order. Every appendix must also be referenced in the main text — not merely exist.
+    why: An unreferenced figure/table/appendix is dead weight; the reader cannot tell why it is there. Greg audits this explicitly in his own LLM prompts.
+    applies_at:
+      - document_level
+    trigger: \begin{figure}, \begin{table}, or \appendix with no \ref / \label cross-reference in the body text.
+    greg_comment_template: Is this figure/table/appendix referenced in the text? If not, reference it or remove it.
+
+  - id: R-651
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p10
+    principle: 'Use the LLM as a referee / proposal reviewer: ask explicitly for scientific concerns, structure/grammar improvement, plot quality, and missing references — the questions a real referee asks.'
+    why: The referee's checklist (science, structure, grammar, plots, references) is the same checklist Greg applies when HE reviews; encoding it as a prompt gives a consistent self-review pass.
+    applies_at:
+      - prompt_design
+      - self_review
+    greg_comment_template: 'Run this past the model as a referee: science concerns? structure? grammar? plots? missing refs?'
+
+  - id: R-652
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p10
+    principle: Ask the LLM to surface MISSING LOGIC and UNESTABLISHED science goals in a proposal. 'Is there missing logic? Have we established each of our science goals?'
+    why: Borderline proposals fail on logic gaps, not on prose; the LLM can probe for these if asked directly.
+    applies_at:
+      - proposal_review
+    note: Specific to proposals; pairs with the proposals deck (R-8XX, pending).
+
+  - id: R-653
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class5:p10
+    principle: Request SPECIFIC edits, not generalities. 'Please be specific.'
+    why: Vague LLM feedback ('consider improving flow') is unactionable; specific feedback ('move sentence 3 before sentence 1') is.
+    applies_at:
+      - prompt_design
+
+  - id: R-660
+    category: process
+    severity: error
+    strictness: law
+    source:
+      - class5:p15
+      - class5:p16
+    principle: Communication, not science. This agent's scope is language, grammar, tone, transitions, and structure. Scientific logic, fact accuracy, motivation, and context awareness remain the HUMAN author's responsibility.
+    why: The author is responsible for the scientific interpretation and the accuracy of the data.
+    applies_at:
+      - agent_scope
+    greg_comment_template: I cannot help you generate your science, but I can help you communicate it.
+
+  - id: R-661
+    category: process
+    severity: error
+    strictness: law
+    source:
+      - class5:p15
+      - class5:p16
+    principle: Never trust LLM-generated facts, catalog numbers, observational parameters, or journal rules unchecked. Fact accuracy is the human's responsibility.
+    why: LLMs invent and outdate facts (DeepSeek, Gemini noted failure modes). Treating LLM output as fact-checked is a scientific-integrity failure.
+    applies_at:
+      - llm_review_pass
+    trigger: Numerical value, catalog ID, or instrumental parameter introduced by an LLM without a citation the author has verified.
+    greg_comment_template: Verify this number / catalog / parameter against the source. The model invents these.
+
+  - id: R-662
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p15
+    principle: Preserve the author's original voice. Do not flatten idiosyncratic-but-correct prose into generic template style.
+    why: 'Voice loss is an explicit LLM anti-pattern (p15: ''Generic & rigid style ... lose the author''s original voice''). The skill must not homogenize.'
+    applies_at:
+      - llm_review_pass
+      - voice
+    greg_comment_template: This phrasing was yours and it was fine. The model's rewrite is more generic — keep your version.
+    note: Pairs with the AI anti-patterns listed in voice_profile.md.
+
+  - id: R-663
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class5:p15
+    principle: When the LLM revises prose, every change must be HIGHLIGHTED or itemized. Silent rewrites are unacceptable.
+    why: Without a visible diff, the author cannot judge which edits to accept. p15 lists 'some LLMs clearly highlight changes or explain revisions' as a strength — its absence is a failure mode.
+    applies_at:
+      - llm_review_pass
+    greg_comment_template: Show me what you changed. Silent rewrites don't help.

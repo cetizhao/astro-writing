@@ -1,0 +1,538 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-100
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p01
+      - class6:p07
+      - class6:p34
+    principle: Prefer active voice over passive voice. The subject should do the action.
+    why: Active voice is more straightforward; US scientists in particular dislike passive voice.
+    bad_example: The ball was chased by the dog.
+    good_example: The dog chased the ball.
+    greg_comment_template: Active voice. Who's doing the action?
+    note: 'Greg notes US vs UK preference: US scientists hate passive, UK scientists rely more on it.'
+
+  - id: R-101
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p34
+    principle: Check repeated 'we' when it displaces the scientific topic. Greg's once-per-paragraph target is a rhythm exercise.
+    why: First person can clarify authorship of choices, especially in Methods. Keep clear parallel actions.
+    greg_comment_template: Bring the finding forward where this sequence of actions obscures it.
+    trigger: Repeated first-person framing obscures the topic.
+
+  - id: R-102
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p35
+    principle: A passive construction can keep the scientific object in focus or convey distance from an interpretation.
+    why: The reader needs to know which observations or claims are uncertain. State that uncertainty explicitly where necessary.
+    exceptions:
+      - politeness
+      - speculation
+    note: 'Basic premise: (almost) always be direct and simple.'
+
+  - id: R-110
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p03
+      - class6:p04
+    principle: Tone should be mature and authoritative — personable, consistent, not pretentious and not silly/colloquial.
+    why: Authority earns reader trust; pretension or slang loses it.
+    greg_comment_template: Tone drifts — keep it mature and authoritative.
+
+  - id: R-111
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p03
+      - class6:p04
+    principle: Use tense to distinguish completed observations from current descriptions of models, procedures or general results.
+    why: A switch is useful when the time or function changes. Check it only when the timeline becomes unclear.
+    greg_comment_template: Is this a completed observation or a general description? Clarify the timing.
+
+  - id: R-112
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - class6:p03
+      - class6:p04
+    principle: Simplify double negatives only when the positive wording preserves the claim.
+    why: A null result or a limit often needs explicit negation. Preserve the actual strength of the evidence.
+    bad_example: The result is not inconsistent with...
+    good_example: The result is consistent with...
+
+  - id: R-120
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p02
+    principle: Vary sentence structure and the length of sentences and paragraphs.
+    why: Uniform sentence rhythm puts the reader to sleep.
+    greg_comment_template: Vary the rhythm — every sentence is the same shape here.
+
+  - id: R-121
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p02
+    principle: Connect sentences appropriately; do not overwhelm the reader with strings of detail.
+    why: Disconnected strings of detail force the reader to infer relationships.
+
+  - id: R-122
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p02
+    principle: Use connected prose when a list leaves the logic between the items unclear.
+    why: Lists work well for distinct items. They can hide causes or comparisons.
+    greg_comment_template: This is a list — what's the relationship between these items?
+
+  - id: R-130
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: When in doubt, use simple rather than complex words.
+    why: Complex words exclude readers and rarely add precision.
+    greg_comment_template: Simpler word exists — use it.
+
+  - id: R-131
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: Choose strong nouns and strong, active verbs.
+    why: Strong nouns/verbs carry meaning; weak ones require modifiers to compensate.
+
+  - id: R-132
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: Make the antecedent clear when 'this', 'it' or 'they' has more than one plausible referent.
+    why: A specific noun can distinguish between competing antecedents.
+    bad_example: This shows that...
+    good_example: This shift in flux shows that...
+    greg_comment_template: '''This'' without a noun — what does ''this'' refer to? Spell it out.'
+
+  - id: R-133
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: Employ correct terminology and define unfamiliar or jargon-y terms.
+    why: Wrong or undefined terms erode credibility and exclude readers.
+
+  - id: R-134
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: Omit unnecessary and meaningless (zero) words.
+    why: Zero-contribution words dilute meaning and slow the reader.
+
+  - id: R-135
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+      - class6:p23
+    principle: Avoid nominalization — prefer the verb form when the verb expresses the action directly.
+    why: Noun-form actions bury the verb and pad the sentence.
+    bad_example: We performed an analysis on the data.
+    good_example: We analyzed the data.
+    greg_comment_template: Verbs should be actions! Use 'analyzed', not 'performed an analysis'.
+
+  - id: R-136
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: Re-work stacked modifying nouns (noun-noun-noun chains).
+    why: Stacked modifiers are hard to parse and ambiguous.
+
+  - id: R-137
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+      - class6:p16
+    principle: Do not use contractions in scientific writing.
+    why: Contractions read as informal/colloquial.
+
+  - id: R-138
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: 'Eliminate clutter words: ''very'', ''quite'', ''actually'', ''somewhat''.'
+    why: Clutter words carry no information and signal hedging.
+
+  - id: R-139
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p05
+    principle: 'Avoid absolutes: ''always'', ''never'', ''most critical'', ''first discovered''.'
+    why: Absolutes invite refutation and rarely survive review.
+    greg_comment_template: '''Always''? Are you sure? Soften it.'
+
+  - id: R-140
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p05
+    principle: Avoid the word 'nature' as a vague catch-all. Greg's personal pet peeve.
+    why: '''Nature'' is meaningless without specification.'
+    note: Greg flags this explicitly as a pet peeve.
+
+  - id: R-150
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - class6:p06
+      - class6:p09
+    principle: Say what you mean; don't say what you don't mean.
+    why: Core directive of clarity — everything else follows from it.
+
+  - id: R-151
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p06
+      - class6:p09
+      - class6:p10
+    principle: Position modifiers next to the word they modify; in particular, position 'only' next to the word it modifies.
+    why: Misplaced modifiers change the sentence's meaning.
+    bad_example: The team only scored two runs in the first seven innings.
+    good_example: The team scored only two runs in the first seven innings.
+
+  - id: R-152
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p06
+      - class6:p09
+    principle: Keep to the simplest words and sentences that do the job — without too many syllables, words, prepositions, semicolons, or ideas per sentence.
+    why: Cognitive load scales with sentence complexity.
+    greg_comment_template: Too many ideas in one sentence — split it.
+
+  - id: R-160
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p11
+      - class6:p19
+    principle: Use 'that' for restrictive clauses (necessary to identify the noun); no comma. Use 'which' for non-restrictive clauses (incidental); comma required.
+    why: Restrictive vs. non-restrictive distinction changes meaning.
+    good_example:
+      - Brad's sweater that has fancy elbow pads was a birthday gift from his sister.
+      - Stacy's truck, which is painted red, has a dent in the back bumper.
+    greg_comment_template: That or which? Restrictive = that (no comma); non-restrictive = which (comma).
+
+  - id: R-170
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p13
+    principle: 'Delete pointless throat-clearing phrases: ''Note that'', ''It should be noted that'', ''It is important to realize'', ''So-called''.'
+    why: If something should be noted, it's in the paper. These phrases add no information.
+    bad_example: It should be noted that the flux decreased by a factor of two.
+    good_example: The flux decreased by a factor of two.
+    greg_comment_template: If it should be noted, it's in the paper. Delete the phrase.
+    note: Greg qualifies 'so-called' as sometimes likable but acknowledges it reads as snarky.
+
+  - id: R-180
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p14
+      - class6:p15
+    principle: 'Comma use before ''and'' in a compound sentence: use a comma when the two subjects differ; omit when the subject is the same.'
+    why: Comma placement signals clause structure to the reader.
+    note: Punctuation rules exist so the sentence can only be read one way.
+
+  - id: R-181
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p14
+      - class6:p15
+    principle: Use a colon to introduce a formal list, long quotation, equation, or definition.
+    why: Colon signals 'what follows is the thing I just announced'.
+
+  - id: R-182
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p14
+      - class6:p15
+    principle: Use semicolons sparingly. Prefer to avoid joining independent clauses with a semicolon.
+    why: Semicolon usage is complicated; readers often misparse.
+    greg_comment_template: Avoid the semicolon here — split into two sentences.
+
+  - id: R-183
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p14
+      - class6:p15
+    principle: Use a dash as a parenthesis to separate items that cannot be separated by commas.
+    why: Dashes set off parenthetical content where commas would be ambiguous.
+
+  - id: R-190
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class6:p16
+    principle: 'Avoid errors that DISTURB the reader: run-on sentences, affect/effect confusion, its/it''s, spelling errors.'
+    why: These errors break the reader's concentration entirely.
+
+  - id: R-191
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p16
+    principle: 'Avoid errors that DISTRACT: missing intro comma, faulty parallelism, unclear pronoun reference, subject-verb disagreement, incorrect verb tense.'
+    why: These errors slow the reader but do not stop them outright.
+
+  - id: R-192
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p16
+    principle: 'Lower-priority errors few readers notice: different from/than, compare with/to, contractions, split infinitives.'
+    why: These are convention differences; fix them but do not agonize.
+
+  - id: R-300
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p17
+    principle: Use repetition (without redundancy), short sentences, dashes, colons, dependent clauses, lists, and figures/tables to emphasize important points.
+    why: Emphasis devices direct reader attention to load-bearing claims.
+    greg_comment_template: What's the key point here? Make it stand out.
+
+  - id: R-310
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - class6:p16
+      - class6:p21
+    principle: Use 'affect' as a verb (to influence) and 'effect' as a noun (a result).
+    why: Confusing these is a Tier-1 'disturb' error.
+    good_example:
+      - This effect applies to clouds that are forming high mass stars.
+      - The AGN affects the nearby cloud by...
+    note: '''effect'' can rarely be a verb (''to effect change''); ''affect'' can rarely be a noun (demeanor).'
+
+  - id: R-320
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p18
+    principle: Write out integers less than 11 (six, ten). Use numerals for 10 and above (11, 888). Write out any number at the start of a sentence — but try to avoid starting a sentence with a number.
+    why: Consistent number formatting aids scanning.
+    greg_comment_template: Spell out numbers under 11. (And don't start a sentence with a numeral.)
+
+  - id: R-330
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p16
+      - class6:p22
+    principle: Use parallel grammatical structure within lists and across sentences addressing similar ideas.
+    why: Parallelism lets the reader compare like with like.
+    bad_example: Jiangchuan likes hiking, swimming, and to ride a bicycle.
+    good_example: Jiangchuan likes hiking, swimming, and riding a bicycle.
+
+  - id: R-340
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p20
+      - class6:p23
+      - class6:p24
+    principle: 'Duke Exercise I, Principle 1: Put actions in verbs. Avoid nominalizations; let the verb carry the action.'
+    why: Actions buried in noun-forms weaken the sentence.
+    greg_comment_template: Verbs should be actions! Underline the nominalizations and convert them.
+    trigger: Sentences with 'perform an analysis', 'make an investigation', 'carry out a study', etc.
+
+  - id: R-341
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p20
+      - class6:p25
+      - class6:p26
+      - class6:p27
+    principle: 'Duke Exercise I, Principle 2: Put characters in subjects. Make the science (the actor) the grammatical subject.'
+    why: When the actor is buried, the reader cannot tell who did what.
+    bad_example: The movement in the liquid medium of the bacteria was accomplished by microflagella.
+    good_example: The bacteria move in the liquid medium with microflagella.
+    greg_comment_template: Let the science be the subject! Who/what is doing the action?
+
+  - id: R-342
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p20
+      - class6:p26
+      - class6:p27
+    principle: Maintain a common subject throughout a one-topic paragraph; shift subjects only when the story logically warrants.
+    why: Jumping subjects within a paragraph breaks flow.
+    greg_comment_template: Subjects are jumping around — keep them consistent within the paragraph.
+
+  - id: R-343
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p20
+      - class6:p28
+      - class6:p29
+    principle: 'Duke Exercise I, Principle 3: Keep subjects near verbs. Do not separate subject and verb with long intervening clauses.'
+    why: Distance between subject and verb taxes working memory.
+    greg_comment_template: Subject and verb too far apart — bring them together.
+
+  - id: R-250
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p24
+    principle: 'Editing technique for nominalizations: underline nominalizations, OR underline verbs and ask ''Does this verb capture the action?'''
+    why: Underlining makes weak verbs visible.
+
+  - id: R-251
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p24
+    principle: Break editing work into section-by-section pieces rather than tackling the whole manuscript at once.
+    why: Chunked editing is tractable; whole-document editing is paralyzing.
+
+  - id: R-252
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p28
+      - class6:p29
+    principle: 'Editing technique for subject-verb distance: underline the noun and verb of each sentence and check they are close.'
+    why: Underlining exposes the structural skeleton.
+
+  - id: R-260
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p30
+      - class6:p31
+      - class6:p32
+      - class6:p33
+      - class6:p37
+    principle: 'Duke Lesson II, Principle 1: Put new information last. Begin sentences with familiar (old) information; end with unfamiliar (new).'
+    why: Old-to-new ordering matches how readers assimilate content.
+    greg_comment_template: Start with what the reader knows, end with what's new.
+
+  - id: R-261
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p31
+    principle: The very first sentence of the paper should be something every reader knows.
+    why: Provides readers with something familiar to anchor the rest.
+
+  - id: R-262
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p32
+      - class6:p33
+    principle: 'Revision technique for new/old info: underline new information in each sentence; ensure each sentence begins with an appropriate backwards link, not an unfamiliar concept.'
+    why: Backwards links are the connective tissue of prose.
+    greg_comment_template: Underline the new info — does the sentence start with a backwards link?
+
+  - id: R-263
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p30
+      - class6:p34
+      - class6:p37
+    principle: 'Duke Lesson II, Principle 2: Use passive voice rarely.'
+    why: Recap of R-100 under the Duke framework.
+
+  - id: R-264
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class6:p30
+      - class6:p36
+      - class6:p37
+    principle: 'Duke Lesson II, Principle 3: The first and last sentences of a paragraph should match; the last sentence of one paragraph should set up the first sentence of the next.'
+    why: Cross-paragraph transitions are more important than within-paragraph coherence for smooth flow.
+    greg_comment_template: Does the last sentence set up the next paragraph? That's where the transition lives.
+    note: Greg is unsure about within-paragraph first/last matching ('sometimes? I'm not sure I like this one'); he considers cross-paragraph matching more important.
+
+  - id: R-265
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class6:p36
+    principle: 'Revision technique for paragraph coherence: highlight the first sentence of each paragraph; compare across paragraphs to verify the overall story is progressing.'
+    why: Highlighted first sentences expose the spine of the argument.

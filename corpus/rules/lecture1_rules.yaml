@@ -1,0 +1,309 @@
+version: 1
+provenance: greg_lecture
+rules:
+
+  - id: R-L01-001
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:09:04
+    principle: Clarity of thought → clarity of expression. If the thought is muddled, the writing will be muddled.
+    why: Writing is the test of thinking. Muddy prose usually means muddy understanding, not a vocabulary problem.
+    greg_comment_template: If you can't say it clearly, you don't understand it yet. Go back to the logic.
+    note: Aphorism. Lives in voice_profile.md too. Use as a diagnostic frame, not a single-issue flag.
+
+  - id: R-L01-002
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:09:04
+    principle: If you haven't written it, you haven't done it.
+    why: Unwritten research does not exist for the community. Publication is part of the scientific method, not an afterthought.
+    greg_comment_template: This claim hasn't been written up yet — which means as far as the field is concerned, it isn't done.
+
+  - id: R-L01-003
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:09:04
+      - lecture1:09:40
+    principle: If you write it but nobody reads it, you still haven't done it.
+    why: Unread papers are functionally equivalent to unwritten papers. The audience matters as much as the content.
+    greg_comment_template: Who is the reader here, and why would they keep reading past this sentence?
+
+  - id: R-L01-004
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:09:04
+    principle: Write FOR the reader, not just TO the reader.
+    why: Writing TO the reader dumps information; writing FOR the reader curates it for their time, background, and goals.
+    trigger: 'Self-centered prose: long author-timeline narratives, exhaustive method listings, ''we did X then we did Y'' chronologies that serve the author''s workflow rather than the reader''s questions.'
+    greg_comment_template: This reads like a lab notebook. Rewrite for the reader who doesn't care about your timeline.
+
+  - id: R-L01-005
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:11:32
+      - lecture1:10:52
+    principle: 'Before writing, answer three audience questions: WHO is reading? HOW will they interact with the document? HOW MUCH TIME do they have?'
+    why: Audience determines format, depth, and pace. A proposal reviewer, a referee, and a press-release reader have different needs.
+    applies_at:
+      - paper_level
+      - section_level
+    greg_comment_template: Who's the audience here? Adjust depth and pace accordingly.
+    note: Enriches class2 R-003 (the Lead) and R-011 (Intro six dimensions) with the meta-frame. Lives above both.
+
+  - id: R-L01-006
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:10:52
+    principle: 'Different writing formats have different goals: paper (inform), proposal (persuade for resources), job application (persuade for hire), press release (engage public).'
+    why: Rules transfer partially across formats, not wholesale. A press release is not a paper with simpler words.
+    trigger: Paper-style prose appearing in a proposal (too dense, no thesis sentence) or vice versa.
+
+  - id: R-L01-007
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:15:06
+    principle: Written communication is fundamentally different from oral. Do not write the way you talk.
+    why: Oral communication leans on story, presentation, momentum. Written communication is interrogated for logic, sentence by sentence.
+    trigger: Conversational fillers, run-on sentences, tangent asides, rhetorical questions in formal prose.
+
+  - id: R-L01-008
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:15:30
+    principle: Writing is the best way to interrogate your own logic. Until it's written, you haven't found the flaws.
+    why: Advisors and colleagues ask soft questions. The act of writing exposes every gap because you must explain each step in rigorous detail.
+    trigger: Sections that hand-wave over a logical jump; phrases like 'it is obvious that' or 'as is well known'.
+
+  - id: R-L01-009
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:15:30
+      - lecture1:16:50
+    principle: Don't save writing until the last minute — that strips the time needed to interrogate your own logic.
+    why: Writing is the discovery process for logical flaws. Last-minute writing means last-minute logic, which means flawed logic ships.
+    note: Process rule. Not directly triggerable on prose — surfaces as the absence of revision depth in the submitted draft.
+
+  - id: R-L01-010
+    category: logic
+    severity: error
+    strictness: law
+    source:
+      - lecture1:18:57
+    principle: The worst writing problem is unclear logic. Grammar and style problems are secondary.
+    why: A reader who can't follow the logical chain assumes the authors themselves don't know what they're doing. That's catastrophic for credibility.
+    trigger: Sentences where the connection to the previous or next sentence is unstated; sections that present results without explaining how they were reached.
+    greg_comment_template: How does this follow from the previous sentence? I can't reconstruct your logic here.
+
+  - id: R-L01-011
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:31:20
+    principle: 'For ESL writers: logic is the bigger problem, not language. Language gaps are addressable with tools; logic gaps aren''t.'
+    why: 'ESL students over-attribute writing struggles to English. Greg''s experience: native and non-native students struggle equally with logic.'
+    note: Anti-fatalism rule. Not triggerable on prose; informs how the agent frames ESL-flagged comments.
+
+  - id: R-L01-012
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:21:56
+    principle: 'Goal: become a good editor, not a good writer. Quality comes from editing.'
+    why: First drafts are universally bad. The skill that distinguishes senior scientists is editing, not initial prose generation.
+    note: Core doctrine, lives in philosophy.md. Not a per-sentence trigger; informs agent framing.
+
+  - id: R-L01-013
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:22:31
+    principle: Editing:writing time ratio should be approximately 10:1 at PhD-student career stage.
+    why: 'Sets a calibration: an hour of drafting should be matched by ~10 hours of revision. Most students invert this.'
+    note: Process rule, not triggerable on prose. Useful as advisor-comment material when reviewing thin drafts.
+
+  - id: R-L01-014
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:26:58
+    principle: 'First draft: ''throw up on the page''. Get words down without quality filter, then edit.'
+    why: Perfectionism in the first draft blocks progress. Editing requires substrate to work on.
+    note: Process rule. Useful when author is stuck or unwilling to commit words to page.
+
+  - id: R-L01-015
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:22:31
+    principle: Editing others' writing is the fastest path to improving your own.
+    why: Distance from your own work lets you see flaws you're blind to in your own prose. Class editing assignments exist for this reason.
+    note: Pedagogical rule; not triggerable on prose.
+
+  - id: R-L01-016
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - lecture1:27:33
+    principle: 'Use inverse-pyramid / funnel flow at all scales: paper, section, paragraph. Start big, narrow down.'
+    why: Readers are busy and lazy. They decide whether to keep reading based on the first sentence. Front-load context and conclusions.
+    applies_at:
+      - paper_level
+      - section_level
+      - paragraph_level
+    overlaps:
+      - R-001
+    overlap_note: R-001 states the principle; R-L01-016 adds the multi-scale application (paper/section/paragraph all use it).
+    greg_comment_template: Invert this. Lead with the biggest context, narrow down — same shape at every scale.
+
+  - id: R-L01-017
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:17:20
+      - lecture1:18:12
+    principle: Astronomy papers have a specific expected flow. Deviating from it costs reader effort.
+    why: Experienced readers pattern-match against the standard flow. Mismatches force re-reading and create doubt about the authors' command of the field.
+    trigger: Non-standard section ordering, missing or out-of-order standard sections, Introduction that doesn't establish the field's open question before pivoting to the contribution.
+
+  - id: R-L01-018
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - lecture1:28:32
+    principle: In results sections, state the result at the beginning of the section/subsection. Don't save it for the end.
+    why: A six-paragraph subsection where the result appears only at the last sentence will not be read. Readers stop before reaching it.
+    overlaps:
+      - R-002
+    overlap_note: R-002 says 'no surprise endings'; R-L01-018 specifies results sections explicitly and quantifies the six-paragraph threshold.
+    trigger: Subsection >3 paragraphs where the result-shaped sentence appears only in the final paragraph.
+
+  - id: R-L01-019
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:28:32
+    principle: Most important points come first. Ends of sections and paragraphs are the least relevant material.
+    why: Reader attention is highest at the start and decays. Putting critical material at the end wastes the attention peak.
+    trigger: Key results, novel contributions, or surprising findings appearing in mid-or-late paragraph positions when they could lead.
+    note: Reinforces R-L01-016 / R-001 / R-002 from a different angle (attention economics).
+
+  - id: R-L01-020
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:33:03
+    principle: Put what YOU did first. Background and others' work set context; they should not dominate.
+    why: Papers that open with extensive literature review or methodological caveats bury the actual contribution. Reader leaves without knowing what was done.
+    trigger: Subsection opening with 3+ sentences of others' work before the authors' contribution appears; long 'what we didn't do' passages.
+
+  - id: R-L01-021
+    category: logic
+    severity: error
+    strictness: law
+    source:
+      - lecture1:32:09
+    principle: 'Use conclusion-first argumentation: ''X is true because A, B, C.'' Avoid build-up argumentation: ''A, B, C, therefore X''.'
+    why: Chinese-language argumentation often builds to a conclusion at the end. Scientific writing inverts this. ESL Chinese writers carry the build-up habit into English prose, producing papers that feel suspenseful and unscientific.
+    trigger: Paragraphs or sections that delay the main claim until the final sentence, with preceding sentences only laying groundwork. Multi-sentence build-ups with no forward pointers.
+    greg_comment_template: You're building to the conclusion. State it first, then justify. This isn't suspense — it's science.
+    note: Greg explicitly names this as a Chinese-language ESL trap. Highest-value rule for the target user. Cross-reference to Zhang & Xu corpus for related ESL traps.
+
+  - id: R-L01-022
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:25:46
+    principle: Outline before drafting. Mapping the logical flow first makes the writing faster and clearer.
+    why: Drafting into a blank page encourages stream-of-consciousness. Drafting into an outline forces logical commitment up front.
+    overlaps:
+      - class3 outlining rules
+    note: Reinforces existing outline doctrine. Greg himself uses plot-first outlining as a personal variant — flag as 'do what I say, not what I do'.
+
+  - id: R-L01-023
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:23:54
+      - lecture1:24:51
+    principle: 'Avoid acronyms. Exceptions: telescope/instrument names and field-universal abbreviations (e.g., ISM, AGN, FRB). All others should not appear anywhere in a paper or proposal.'
+    why: Words have meaning; acronyms force the reader to maintain a lookup table. The cost compounds for non-native readers and readers skimming.
+    overlaps:
+      - R-070
+    overlap_note: R-070 bans undefined acronyms; R-L01-023 is the stronger form — even defined acronyms should be avoided except for the explicit allow-list. Greg-contested rule.
+    greg_comment_template: Spell this out. (Or justify why this abbreviation is community-standard.)
+    note: 'Greg-contested. Agent should add: ''(Greg''s rule — your advisor may differ.)'' See R-L01-024.'
+
+  - id: R-L01-024
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:24:51
+    principle: 'On contested rules (acronyms, etc.): your advisor''s preference overrides Greg''s. Adopt the advisor''s standard during your PhD.'
+    why: Greg teaches preferences, not laws. Coherence with your advisor avoids rework and preserves the advisor-student editing loop.
+    note: Meta-rule. Agent should attach this caveat to all Greg-contested rules (acronyms, Oxford comma, etc.).
+
+  - id: R-L01-025
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture1:30:28
+    principle: Describe results in the simplest possible terms. Don't make research sound needlessly complex.
+    why: Bad papers use complexity as a shield. Good papers earn credibility through clarity, which is harder than jargon.
+    trigger: Gratuitous acronyms (R-L01-023), nominalization chains, jargon where plain English works, passive constructions that hide agency.
+    overlaps:
+      - class6 nominalization
+      - class7 jargon rules
+    greg_comment_template: Say this in plain English. Complexity here isn't a feature.
+
+  - id: R-L01-026
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:44:12
+    principle: 'Realistic writeup timeline: 6–12 months from research completion to submission, not 2–3 months.'
+    why: Students systematically underestimate this. The first paper is especially slow because every section is being written for the first time.
+    note: Not triggerable on prose. Useful in advisor / mentoring context. Pairs with R-L01-013 (10:1 editing ratio).
+
+  - id: R-L01-027
+    category: logic
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture1:45:50
+      - lecture1:46:08
+    principle: Use LLMs for grammar and standard comment automation. Reserve human (advisor) time for logic.
+    why: Advisors see the same grammar/style mistakes repeatedly. Automating that layer frees advisor attention for the logic, which is where human judgment is irreplaceable.
+    note: Meta-rule, project-origin. Not triggerable on prose. This is the philosophical justification for the /astro-writing skill itself.

@@ -1,0 +1,277 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-700
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class7b:p03
+    principle: 'Duke''s three core principles: (1) put actions in verbs, (2) put characters in subjects, (3) keep subjects near verbs.'
+    why: These three rules together produce sentences that match reader expectations of who did what.
+    greg_comment_template: 'Three Duke rules: actions in verbs, characters in subjects, subjects near verbs. Which one is this sentence breaking?'
+    note: Recap of class7 R-200 under the Duke-exercise framing (p03 lists the triad explicitly as Duke Exercise 1).
+
+  - id: R-701
+    category: grammar
+    severity: style
+    strictness: guideline
+    source:
+      - class7b:p01
+      - class7b:p04
+    principle: Use a verb when a noun buries the action in a wordy construction.
+    why: A direct verb often reads more easily. Keep established technical terms and nouns that name the topic.
+    bad_example: We performed an analysis on the data.
+    good_example: We analyzed the data.
+    trigger: Words ending in -tion, -ment, -ance, -ing used where a verb would carry the action.
+    greg_comment_template: Verbs should be actions! 'Performed an analysis' -> 'analyzed'.
+    note: Recap of class7 R-201. class7b p01 and p04 are genuine duplicates (same Principle 1 slide re-displayed); merged here. Note slide preserves Greg's original spellings 'occurance' and 'deliniation'.
+
+  - id: R-702
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7b:p14
+    principle: Avoid weak-verb + nominalization constructions built around 'make', 'get', 'have', 'do', 'take'. These are diagnostic markers of buried actions typical of inexperienced writers.
+    why: When the action is buried in a noun after a colorless verb, the sentence loses force and the reader does extra work.
+    bad_examples:
+      - The scientist made an adjustment to the instrument.
+      - The committee came to the conclusion that...
+      - The team undertook an investigation of...
+      - The government made an announcement...
+    good_example: The committee concluded that...
+    trigger: Light verbs (make/get/have/do/take) + noun formed from a verb (adjustment/conclusion/investigation/announcement).
+    greg_comment_template: Weak verb + nominalization. Find the verb hidden in that noun and use it.
+    note: 'class7b-specific: p14 names the explicit weak-verb blacklist (make/get/have/do/take) as a concrete grep target. class7 R-219 covers a different weak-verb list (be/have/can/should/etc.). This rule complements R-219, not duplicates it.'
+
+  - id: R-703
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class7b:p05
+      - class7b:p07
+    principle: Put characters (the agents who perform the action) in the grammatical subject position. Ask 'who?' or 'what?' to find the hidden agent, then rewrite so the agent becomes the subject.
+    why: Readers expect the grammatical subject to be the agent of the verb; when the agent is buried, readers lose track of who did what and lose interest.
+    bad_examples:
+      - The decision to increase the budget was made by the committee.
+      - There are several reasons for the delay.
+      - Various reasons were given for the delay.
+      - Reasons for the decision were given.
+    good_example: The committee decided to increase the budget.
+    trigger: Passive clauses with a 'by ...' agent; 'There are/came ...' openers with no real subject; abstract nouns ('the decision', 'the cause', 'reasons') as pseudo-subjects.
+    greg_comment_template: Who's the agent here? Ask 'who?' or 'what?' and put the answer in the subject.
+    note: Recap of class7 R-204 under different (committee/budget) examples. p05 and p07 are near-duplicate slides with the same example set; merged here.
+
+  - id: R-704
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p06
+    principle: Let the science be the subject. In astronomy/physics prose, the scientific entity itself (the galaxy, the star, the data) should be the grammatical subject of the sentence describing its action.
+    why: Greg's astronomy-specific reframing of 'characters in subjects' — the 'character' is the physical system under study.
+    bad_example: The movement in the liquid medium of the bacteria was accomplished by microflagella.
+    good_example: The bacteria move in the liquid medium with microflagella.
+    greg_comment_template: Let the science be the subject. Who's doing the action here? Make that the subject.
+    note: Recap of class7 R-204 under the astronomy/biology example; same slogan 'Let the science be the subject'. Greg also flags reflexive filler like 'themselves' as a follow-on stylistic tic to clean up after the structural fix.
+
+  - id: R-705
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p08
+    principle: Maintain consistency and flow of grammatical subjects across consecutive sentences. Subjects should shift only when you intend to shift the topic under discussion, not randomly.
+    why: Subject flow is how readers track topic continuity; jumps read as incoherence.
+    greg_comment_template: Highlight your subjects. Are they jumping around or shifting on purpose?
+    note: Recap of class7 R-205 + R-206 under the diagnostic-question framing ('are the subjects jumping from one thing to another?').
+
+  - id: R-706
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - class7b:p09
+    principle: Keep subjects near verbs. A sentence tells readers who and what action; readability improves when subject and verb are close.
+    why: Long insertions between subject and verb force the reader to hold the subject in working memory.
+    bad_example: The ABC database has been subject to different improvements, modifications, and extensions in structure and content over the years.
+    good_examples:
+      - The ABC database has been improved, modified, and extended in both structure and content over the years. (passive)
+      - The curators have improved the structure and content of the ABC database. (active)
+    greg_comment_template: Subject and verb too far apart. Move them together.
+    note: Recap of class7 R-207 under the same ABC-database example. class7b p09 explicitly presents both passive and active rewrites and labels them — active is preferred when an agent ('the curators') exists.
+
+  - id: R-707
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p12
+      - class7b:p13
+    principle: Avoid long gaps between subject and verb. Expletive openers ('There are ...', 'It is thought that ...') push the true subject far from its verb; long modifying phrases between subject and verb have the same effect.
+    why: Either kind of gap forces the reader to hold the subject in memory; the reader loses the thread.
+    bad_examples:
+      - There are some surprising findings in the mass scaling relations on galaxy mass functions.
+      - It is thought that these galaxies formed at an early epoch.
+      - The star formation rates of these galaxies suggest they formed in bursts.
+    good_examples:
+      - Some findings on the mass scaling relations for galaxy mass functions are surprising.
+      - These galaxies are thought to have formed at an early epoch.
+      - Their star formation rates suggest these galaxies formed in bursts.
+    trigger: Sentences opening with 'There are/is ...' or 'It is thought/known that ...'; subject followed by 'of <noun>' possessor phrase before the verb.
+    greg_comment_template: Gap between subject and verb is too wide. Drop the expletive opener or compress the modifying phrase.
+    note: 'Recap of class7 R-208. p12 covers expletive-opener gaps with astronomy examples (galaxy mass functions, formation epochs); p13 covers possessor-phrase gaps (''of these galaxies'' -> possessive ''Their''). Merged here as one continuous rule per task instructions. Closing aphorism on p13: ''the reader will lose the thread of your sentence''.'
+
+  - id: R-708
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - class7b:p10
+    principle: Put new (unfamiliar) information last. Begin sentences with familiar (old) information so the reader has an anchor.
+    why: Beginning a sentence with new information gives the reader a concept with no context; they may mis-link it to the previous sentence and then have to revise their understanding.
+    greg_comment_template: New info goes last. Start the sentence with something the reader already knows.
+    note: Recap of class7 R-211 under the same old-before-new doctrine; p10 frames it in terms of reader cognition (working-memory cost of mis-linking).
+
+  - id: R-709
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p10
+    principle: The first sentence of the Introduction should be something every reader already knows.
+    why: Provides readers with a familiar anchor before introducing new ideas; mirrors the new-info-last rule at the document scale.
+    note: Recap of class7 R-212; p10 draws the explicit fractal analogy (sentence-level old->new applies at document scale too).
+
+  - id: R-710
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - class7b:p11
+    principle: 'Revision technique for information flow: read through the manuscript and, in each sentence, underline every piece of new information. Confirm each sentence begins with an appropriate backwards link (a reference to previously established information), not an unfamiliar concept.'
+    why: Underlining new info mechanically reveals whether the sentence front-loads the unfamiliar.
+    note: Recap of class7 R-213 under the same underline-and-check procedure.
+
+  - id: R-711
+    category: grammar
+    severity: style
+    strictness: guideline
+    source:
+      - class7b:p15
+    principle: Prefer active voice when naming the actor clarifies who did what. Keep passive voice if it maintains focus on the object.
+    why: Readers follow a passage more easily when its grammatical subject matches its topic.
+    bad_examples:
+      - The ball was chased by the dog.
+      - The ball was chased.
+    good_example: The dog chased the ball.
+    greg_comment_template: Who performed this step? Name the actor if it matters here.
+    note: 'Recap of class7 R-214 under the same dog/ball example. p15 frames the US/UK split: ''US scientists hate passive voice. UK scientists rely much more heavily on passive voice.'''
+
+  - id: R-712
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p15
+      - class7b:p16
+    principle: Use passive voice selectively when it preserves the topic or signals distance from a claim.
+    why: Readers can track an object through several operations. Make the degree of confidence explicit when it matters.
+    exceptions:
+      - politeness
+      - speculation
+      - object_more_important_than_subject
+    note: Recap of class7 R-215 + R-216. p15 notes speculation 'is often better in passive voice, since passive voice gives the reader a sense that the authors lack confidence'; p16 lists the indirect/polite/speculation exceptions and restates '(almost) always be direct and simple'.
+
+  - id: R-713
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - class7b:p15
+    principle: Check repeated 'we' when it displaces the scientific topic. Greg's once-per-paragraph target is a rhythm exercise.
+    why: First person can clarify authorship of choices, especially in Methods. Keep clear parallel actions.
+    greg_comment_template: Bring the finding forward where this sequence of actions obscures it.
+    note: 'Recap of class7 R-217 + R-218. p15 gives the editing drill: ''underline all we; at most one we per paragraph'' and ''underline the noun and verb. Is the verb active? Is the subject noun doing the verb.'''
+
+  - id: R-714
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p18
+    principle: 'Duke Lesson 3 on concision and simplicity: (1) omit needless words (excessive hedging, ineffectual phrases); (2) prefer simple words; (3) use simple subjects; (4) use adjectives/adverbs rarely.'
+    why: Filler dilutes signal; simplicity maximizes information per word.
+    trigger: Hedging stacks (may possibly, might possibly); inflated vocabulary; adjectives/adverbs substituting for stronger nouns/verbs.
+    note: Recap of class7 R-221 + R-225 + R-229 + R-230 under Duke Lesson 3's four-bullet framing. class7b p18 explicitly attributes this list to Duke sciwriting.
+
+  - id: R-715
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - class7b:p19
+    principle: Trim empty prefaces such as 'Note that' where the sentence reads as clearly without them.
+    why: Keep words that carry information. 'Respectively' can make the pairing of two short lists unambiguous.
+    trigger: Deleting the phrase preserves the claim and all pairings.
+    note: Recap of R-222. Review the function of each phrase in context.
+
+  - id: R-716
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p17
+    principle: Make sure the first and last sentences of a paragraph match. Match adjacent sentences, especially when transitioning between paragraphs.
+    why: Paragraph coherence is verified at its boundaries; if the seams don't fit, the paragraph doesn't either.
+    note: Recap of class7 R-231 under the same first-last-match doctrine.
+
+  - id: R-717
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - class7b:p20
+    principle: 'Ordered priorities for sentence construction: (1) complete sentence; (2) not a run-on; (3) sentence and language simple; (4) explain why something is important (show, don''t tell — but split into two sentences if needed); (5) subject close to the verb.'
+    why: When priorities conflict, the lower number wins. Completeness outranks non-run-on outranks simplicity outranks explained-importance outranks subject-verb proximity.
+    greg_comment_template: 'Priorities: complete, non-run-on, simple, justified, subject near verb. Which one is this sentence failing?'
+    note: 'class7b-specific: distinct from class7 R-245 (which lists clarity/accuracy/concision/flow/elegance). p20 is a more mechanical construction checklist; R-245 is a higher-level prioritization. Both apply; cross-reference when reviewing.'
+
+  - id: R-718
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class7b:p21
+    principle: Never commit plagiarism. A scientist's most prized possession is their integrity; careers depend on reputation, which depends on integrity. Be true to the data.
+    why: Plagiarism and data falsification end careers; the boundary is ethical, not stylistic.
+    greg_comment_template: Too close to the source. Rewrite from scratch in your own voice, then cite.
+    note: Recap of class7 R-246 under the integrity framing. Ethics rule, not a grammar rule. p21 cites Purdue OWL (https://owl.purdue.edu/owl/avoiding_plagiarism/index.html) as canonical.
+
+  - id: R-719
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class7b:p22
+    principle: You are fully responsible for every word you submit, including words an LLM generated. LLM output has unknowable provenance — treat all of it as a potential plagiarism source. Edit every LLM sentence before it enters your manuscript, and pre-check against plagiarism detectors before submission.
+    why: Journal plagiarism software is not guaranteed to catch LLM-mediated plagiarism; the editorial responsibility is yours, not the tool's. Career-threatening trouble either way.
+    greg_comment_template: If this sentence came from an LLM, you own it. Edit it. Check it. Cite the underlying source.
+    note: class7b-specific extension of R-246 to the LLM-provenance case. p22 frames LLM-assisted plagiarism as 'career-threatening trouble' and acknowledges both false negatives and false positives in journal plagiarism software.
+
+  - id: R-720
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - class7b:p23
+    principle: 'Do not even approach plagiarism — leave a wide margin, not just the legal minimum. Plagiarism extends beyond text to plots and figures: reusing figures ''very similar'' to prior published work without sufficient attribution is a violation, as is submitting analysis of someone else''s proprietary data under a near-identical title.'
+    why: Borderline paraphrase or figure reuse is risky even when technically legal; close imitation invites community-side accountability.
+    bad_examples:
+      - Redrawing another group’s published figure without crediting the original source.
+    trigger: Figure closely resembling a prior published figure without explicit attribution/citation; paper title suspiciously close to a prior paper on the same dataset.
+    greg_comment_template: These plots are too close to {prior_source}. Either cite and attribute explicitly, or regenerate from scratch.
+    note: Apply the attribution principle in R-246 to figures as well as text.

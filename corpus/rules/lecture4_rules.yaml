@@ -1,0 +1,410 @@
+version: 1
+provenance: greg_lecture
+rules:
+
+  - id: R-L04-001
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §B [10:07]
+    principle: Use verbs, not nominalizations ('analysis' → 'analyze', 'investigation' → 'investigate').
+    why: Nominalizations are longer and weaker. 'We performed an analysis of the data' → 'We analyzed the data'. Fewer words, more direct.
+    applies_at: line editing
+    overlaps:
+      - R-L03-045
+    overlap_note: lecture3 R-L03-045 is the specific 'providing constraints' → 'constraining' instance; lecture4 R-L04-001 generalizes to all nominalizations.
+    note: Don't replace ALL nominalizations — sometimes 'analysis' is what you want. Eyeball each.
+
+  - id: R-L04-002
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §B [10:38]
+    principle: When using an LLM for anti-nominalization edits, never let it auto-replace. Eyeball each change.
+    why: Greg's hit rate with LLM edits is ~50%. Some changes are improvements, some aren't. LLMs are tools for surfacing candidates, not for autonomous rewriting.
+    applies_at: LLM-assisted editing
+    overlaps: []
+    note: Applies to all LLM-assisted line editing, not just nominalizations.
+
+  - id: R-L04-003
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §B [11:52]
+    principle: Print papers and edit with a red pen — don't edit only on screen.
+    why: Physical engagement forces focus. Greg prints papers because seeing the PDF form (vs Overleaf source) helps him catch more. Underlining as an editing technique only works on paper.
+    applies_at: editing workflow
+    overlaps: []
+    note: Workflow rule — not a content rule but a process rule.
+
+  - id: R-L04-004
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §C [12:51, 13:44]
+    principle: Let the science be the subject, not the scientist.
+    why: Active subject = the entity actually doing the action. 'The bacteria move...' > 'The movement of bacteria was accomplished by...'. Keeps logical flow.
+    applies_at: sentence construction
+    overlaps: []
+    bad_example: An analysis of the data was performed by us.
+    good_example: We analyzed the data.
+    note: Counter-balances R-L04-009 (active voice risks 'we' overuse).
+
+  - id: R-L04-005
+    category: transitions
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §C [14:00]
+    principle: Repeat scientific keywords through a paragraph; vary generic words ('use', 'however').
+    why: Scientific keywords are the through-line — repeating them helps the reader track. Generic words repeated look lazy. Use generic words once per paragraph; repeat the science term freely.
+    applies_at: word choice within paragraph
+    overlaps:
+      - R-L03-012
+    overlap_note: lecture3 R-L03-012 is the keyword-repetition rule; lecture4 adds the generic-word-variation counter-rule.
+
+  - id: R-L04-006
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §C [14:52]
+    principle: Subjects of adjacent sentences should match the logical flow — don't jump topic to topic and back.
+    why: Paragraphs that bounce from topic A to topic B and back to A are very hard to read. Sentences about one topic should be adjacent.
+    applies_at: paragraph-level editing
+    overlaps:
+      - R-L03-009
+    overlap_note: lecture3 R-L03-009 is the one-topic-per-paragraph rule; lecture4 R-L04-006 is the same idea at sentence level.
+
+  - id: R-L04-007
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §D [16:19, 16:49, 17:38]
+    principle: Keep the subject close to the verb.
+    why: Distance between subject and verb = sentence complexity. Long separations lose readers.
+    applies_at: sentence construction
+    overlaps:
+      - R-L03-037
+    overlap_note: lecture3 R-L03-037 covers modifier-noun proximity; lecture4 R-L04-007 covers subject-verb proximity specifically.
+    bad_example: The assumptions that A, that B, that C, and that D, all represent over-simplifications of complex processes.
+    good_example: 'The assumptions are over-simplifications: (1) A; (2) B; (3) C; (4) D.'
+
+  - id: R-L04-008
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §E [20:00, 21:22]
+    principle: Start sentences with familiar information; put new information last.
+    why: If you start with new info, the reader's brain races ahead and connects it to unintended ideas. Start familiar → end new. The reader doesn't have to revise mid-sentence.
+    applies_at: sentence-level information ordering
+    overlaps:
+      - R-L03-013
+    overlap_note: lecture3 R-L03-013 is the familiar-to-unfamiliar rule at paragraph level; lecture4 R-L04-008 is the same at sentence level.
+
+  - id: R-L04-009
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §E [21:22]
+    principle: The very first sentence of the paper should be something all readers know.
+    why: Boring but important — places everyone in shared context. Same familiar-to-unfamiliar principle applied to the paper's opening.
+    applies_at: opening sentence of Introduction
+    overlaps:
+      - R-L03-042
+    overlap_note: lecture3 R-L03-042 notes the first sentence is hardest and often written last; lecture4 R-L04-009 prescribes its content — familiar framing.
+
+  - id: R-L04-010
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §F [23:20, 24:00]
+    principle: Use passive voice rarely. Active voice is more direct.
+    why: US scientific writing prefers active voice. Greg admits he overuses passive — it's a habit he fights.
+    applies_at: voice choice in most sentences
+    overlaps: []
+    note: Greg-contested in the other direction — UK tradition uses more passive. Pairs with R-L04-011 (when passive is OK).
+
+  - id: R-L04-011
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §F [24:50, 25:44, 27:30]
+    principle: Use passive voice deliberately for hedging or speculation.
+    why: 'Active = confident; passive = hedging. In Discussion, when speculating, passive signals ''I lack confidence''. Also: ''it has been claimed that...'' distances you from the claim.'
+    applies_at: Discussion speculation, attributing claims you don't endorse
+    overlaps: []
+    note: Greg's distinctive use — most style guides say 'avoid passive'; Greg says 'use it as a hedging tool'.
+
+  - id: R-L04-012
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §F [27:30]
+    principle: Don't use 'claimed' to attribute a result you disagree with — it's transparently hostile.
+    why: '''Jang et al. claimed that X'' implies you don''t believe X. It''s a polite way of saying ''they''re wrong'', but readers hear it. Either argue the case directly or use neutral attribution (''Jang et al. reported'', ''Jang et al. argued'').'
+    applies_at: citation attribution
+    overlaps: []
+    note: Same logic applies to similar distancing verbs ('suggested' when overused).
+
+  - id: R-L04-013
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §G [28:11, 28:40]
+    principle: 'Smooth transitions: match the last sentence of one paragraph to the first sentence of the next.'
+    why: Greg's tweak on Duke's principle — the inter-paragraph bridge matters more than intra-paragraph sentence matching. Going through first sentences of every paragraph reveals the introduction's structure.
+    applies_at: paragraph-level editing
+    overlaps:
+      - R-L03-010
+    overlap_note: lecture3 R-L03-010 covers topic-sentence transitions; lecture4 R-L04-013 specifies the last-of-previous to first-of-next technique.
+
+  - id: R-L04-014
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §H [29:09]
+    principle: Keep a single hedge for each distinct uncertainty.
+    why: Two qualifiers doing the same job make the degree of confidence harder to read.
+    applies_at: hedging language
+    overlaps:
+      - R-221
+      - R-714
+    bad_example: This may possibly suggest that...
+    good_example: This may suggest that...
+
+  - id: R-L04-015
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §H [29:30]
+    principle: 'Avoid these filler phrases: ''note that'', ''it should be noted that'', ''it is important to realize'', ''it''s well known'', ''so called''.'
+    why: Needless words. Cut them. The reader can tell what's notable without being told.
+    applies_at: anywhere these phrases appear
+    overlaps: []
+    note: Same logic as 'it is important to note that' banned in lecture2 R-L02-001.
+
+  - id: R-L04-016
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - lecture4 §H [29:30]
+    principle: Use 'respectively' sparingly.
+    why: A reader may lose the pairing in long lists. Keep short pairings clear.
+    applies_at: line editing
+    overlaps: []
+    note: Check what removing the word would do to the meaning.
+
+  - id: R-L04-017
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §H [29:30]
+    principle: Use adverbs rarely.
+    why: Adverbs inflate sentences without adding meaning. 'Significantly larger' usually means just 'larger'; 'very important' is just 'important'.
+    applies_at: line editing
+    overlaps: []
+
+  - id: R-L04-018
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §I [30:05]
+    principle: 'Sentence priorities: (1) complete sentence; (2) not run-on; (3) one clause only, subject-verb-object.'
+    why: Run-on sentences with multiple clauses are hard to understand. One clause per sentence keeps it simple.
+    applies_at: sentence construction
+    overlaps:
+      - R-L03-002
+    overlap_note: lecture3 R-L03-002 is the 35-word threshold; lecture4 R-L04-018 is the structural prescription (one clause).
+
+  - id: R-L04-019
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §I [30:58]
+    principle: Simple is best. Scientists make complex ideas simple — not the other way around.
+    why: Anti-humanities doctrine. Complexity is not sophistication; it's failure to communicate.
+    applies_at: whole-paper voice
+    overlaps: []
+    note: Greg's slogan.
+
+  - id: R-L04-020
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §I [31:24, 32:35]
+    principle: Talks and proposals are not to your advisor — they're to the other people in the room.
+    why: Your advisor knows what you're doing. Simplify for non-specialists. If you can explain your thoughts clearly to others, the thoughts are clear to yourself.
+    applies_at: talks, proposal presentations
+    overlaps: []
+    note: Applies to writing for non-specialist audiences (press releases too).
+
+  - id: R-L04-021
+    category: logic
+    severity: error
+    strictness: law
+    source:
+      - lecture4 §J [33:30, 34:32, 36:08]
+    principle: Do not plagiarize. Our most prized possession as scientists is our integrity.
+    why: Plagiarism = career-ending. Careers are built on reputations; reputations depend on integrity. Build on others' ideas, but don't copy their words or structures.
+    applies_at: any use of others' work
+    overlaps: []
+
+  - id: R-L04-022
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §J [35:12]
+    principle: Self-plagiarism is OK with caveats; copying others' words is never OK.
+    why: 95% of plagiarism-detector fires are self-plagiarism (PhD thesis → paper). That's reasonable. Copying others without attribution is the actual problem.
+    applies_at: reusing your own prior text
+    overlaps: []
+    note: Self-plagiarism still requires disclosure in many venues — check journal policy.
+
+  - id: R-L04-023
+    category: logic
+    severity: error
+    strictness: law
+    source:
+      - lecture4 §J [37:52, 38:47]
+    principle: When using LLMs for first draft, change the words completely afterward.
+    why: You are fully responsible for submitted text. LLM output may derive from other papers; you can plagiarize without realizing. Detection software isn't guaranteed to catch it.
+    applies_at: LLM-assisted drafting
+    overlaps: []
+    note: Greg's LLM-plagiarism doctrine. Pairs with lecture2 R-L02-004 (LLM hallucination) and lecture1 R-L01-027 (LLM agent origin).
+
+  - id: R-L04-024
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §J [40:55, 42:23]
+    principle: When reproducing or adapting others' figures, give explicit attribution in the caption.
+    why: Readers should be able to identify the original data, design and contribution.
+    applies_at: figure reproduction or adaptation
+    overlaps: []
+    bad_example: '[Reproduced plot, no caption attribution]'
+    good_example: Adapted from [source], with the axes converted to physical units.
+    note: For exact reproduction, get permission from the author.
+
+  - id: R-L04-025
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §J [37:04]
+    principle: Honest mistakes in papers are not integrity violations.
+    why: 'Papers can be wrong — equation missing a factor of 10, etc. Happens to everybody. Errata exist for this reason. Integrity violations are deliberate: plagiarism, fraud, data fabrication.'
+    applies_at: distinguishing mistakes from misconduct
+    overlaps: []
+    note: Greg's integrity-vs-mistake distinction.
+
+  - id: R-L04-026
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §K.1 [43:46]
+    principle: Repeated root words in a sentence ('growth of planetesimals ... growth rate') signal awkward construction.
+    why: Often indicates the writer hasn't found the real subject. Rewrite to put the actor as the subject.
+    applies_at: line editing
+    overlaps: []
+    bad_example: Growth of planetesimals by the streaming instability provides for increased growth rate.
+    good_example: The streaming instability increases the planetesimal growth rate.
+    note: Diagnostic — find the real actor, make it the subject.
+
+  - id: R-L04-027
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §K.2 [45:26]
+    principle: Combine 'observed X with Y and made measurements of Z' into 'measured Z of X with Y'.
+    why: Two-clause observation sentences can usually compress into one verb + one instrument + one target. Less is more.
+    applies_at: observation sentence construction
+    overlaps: []
+    bad_example: We observed 20 high-redshift galaxies with FIRE and made redshift measurements.
+    good_example: We measured redshifts of 20 high-redshift galaxies from FIRE spectra.
+
+  - id: R-L04-028
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §K.3 [47:21]
+    principle: Consider numbering long lists of assumptions when the clauses separate the subject from its verb or make the items difficult to track.
+    why: Numbering can clarify distinct conditions. A short list after the main verb often reads easily inline.
+    applies_at: complex assumption/condition sentences
+    overlaps:
+      - R-L03-033
+    overlap_note: lecture3 R-L03-033 is the inline-list numbering rule; lecture4 R-L04-028 is the application to assumption lists.
+
+  - id: R-L04-029
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §K.4 [49:51]
+    principle: When a sentence has 'the X of Y is unclear' with X being a long noun phrase, split into two sentences.
+    why: Subject 'importance' and verb 'is' separated by long clause. Hard to read. Accept the split — even if each piece is imperfect.
+    applies_at: line editing
+    overlaps:
+      - R-L04-007
+    overlap_note: R-L04-007 is the proximity principle; R-L04-029 is the split-sentence remedy when proximity can't be achieved.
+
+  - id: R-L04-030
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §K.5 [49:33]
+    principle: '3-item lists: numbering is your choice. 4+ items: numbering really helps.'
+    why: Cognitive limit at 3; beyond that, numbers guide the reader.
+    applies_at: inline enumerations
+    overlaps:
+      - R-L03-033
+    overlap_note: Same rule as lecture3 R-L03-033, reinforced with the live-editing example.
+
+  - id: R-L04-031
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture4 §F [25:44]
+    principle: '''It has been claimed that...'' is extremely passive and distances you from the claim.'
+    why: '''It has been'' is the most passive construction. Use only when you genuinely want to disclaim responsibility for the cited claim.'
+    applies_at: attribution language
+    overlaps: []
+    note: Pairs with R-L04-011 (passive for hedging).
+
+  - id: R-L04-032
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture4 §C [14:52]
+    principle: Highlight the subject of each sentence as an editing technique — check whether subjects jump around.
+    why: If subjects jump from X to Y to X, the paragraph lacks flow. Highlighting reveals the pattern.
+    applies_at: paragraph-level editing technique
+    overlaps:
+      - R-L04-006
+    overlap_note: R-L04-006 is the principle; R-L04-032 is the editing technique.

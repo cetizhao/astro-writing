@@ -1,0 +1,486 @@
+version: 1
+provenance: greg_slides
+rules:
+
+  - id: R-800
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p03
+    principle: Treat every proposal as a request to a group of people to provide resources for your work — frame the writing as persuasion of a specific audience, not as description of your science.
+    why: Proposers commonly write as if describing their own science; reviewers read as decision-makers allocating scarce resources. Audience-awareness is the load-bearing point.
+    greg_comment_template: Who is this written for? It reads like a science description, not a request for resources.
+    note: 'Four genres share this frame: observing, supercomputing, funding, fellowship.'
+
+  - id: R-801
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p03
+    principle: 'Answer two distinct questions explicitly: (1) why are your ideas important, and (2) why are your ideas important to the people evaluating them?'
+    why: Importance-in-the-abstract is the easy one; importance-to-the-evaluators (aligning with reviewer priorities) is the one proposers commonly forget.
+    greg_comment_template: You've shown why this matters to you. Why does it matter to the reviewer?
+
+  - id: R-802
+    category: process
+    severity: style
+    strictness: heuristic
+    source:
+      - proposals:p03
+    principle: 'Treat proposals as career evidence: a track record of winning resources demonstrates that others in your field take your ideas seriously (relevant for faculty recruitment / PI standing).'
+    why: Connects proposal-writing to long-term career incentives beyond the immediate ask.
+
+  - id: R-803
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p07
+    principle: 'Design the proposal to survive panel triage: a committee of 6–12 reads ~100 proposals and discards (not defers) the lowest ~30% before any careful read.'
+    why: Clarity at the top of the proposal is existential — if the thesis is not findable in the triage pass, the careful read never happens.
+    greg_comment_template: Will this survive triage? A skim-reader has 30 seconds — where's the point?
+
+  - id: R-804
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p07
+    principle: 'Identify the panel''s expertise level for your specific proposal genre and calibrate jargon accordingly: fellowship panels may be general astronomers; observing panels may be sub-field experts.'
+    why: Mixed-expertise panels reward proposals that sell to non-experts; specialist prose loses the non-specialist majority.
+
+  - id: R-805
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - proposals:p07
+    principle: Avoid jargon and acronyms in proposals — sell your ideas to non-experts, because not every panelist is a specialist in your sub-field.
+    why: 'Triple-emphasis peeve of Greg''s: jargon excludes the mixed-expertise panel and signals parochial thinking.'
+    greg_comment_template: Spell this out. Would a galactic astronomer understand it? An extragalactic one?
+    note: Reinforces R-070 (class2); proposal context is stricter because audience is mixed.
+
+  - id: R-810
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p10
+    principle: Open the science case by stating explicitly what science you want to do.
+    why: Reviewers cannot evaluate importance or feasibility without first knowing what is being proposed.
+
+  - id: R-811
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p10
+    principle: Demonstrate that you have the resources to do the proposed science; for observers, this includes sufficient modeling expertise on the team.
+    why: Resource gaps sink feasibility; a team missing modeling can't deliver on observational claims.
+
+  - id: R-812
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p10
+    principle: Use Co-Is to provide resources, technical expertise, and a fresh pair of eyes for a critical read of the proposal.
+    why: Co-Is are both a credibility signal (team strength) and an editorial resource (internal review).
+
+  - id: R-813
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p10
+    principle: Write the feasibility section FIRST — before fully justifying the science — and address the sample explicitly.
+    why: Inverts the natural temptation to justify science before proving it can be done; feasibility is where proposals live or die.
+    greg_comment_template: Where's the feasibility? You've justified the science but not shown it can be done.
+
+  - id: R-814
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p10
+    principle: 'Calibrate the requested resources to the science: quality is judged proportional to the ask (10 nights of VLT is held to a higher bar than 1 hour of LCO photometry).'
+    why: Bigger asks invite stricter scrutiny; reviewers ask 'is this the right resource for the science?'
+    greg_comment_template: Is this the right resource for the science? A 10-night VLT ask needs a 10-night justification.
+
+  - id: R-815
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p11
+    principle: Before requesting premium facilities, ask whether less expensive or less oversubscribed resources can achieve the same science.
+    why: Reviewers will ask this question; preempting it strengthens the case.
+    note: 'Concrete alternatives named: ALMA Morita/ACA, smaller telescopes, bad-weather filler time. For unique capabilities (JWST mid-IR, HST UV, high-res wide-field optical), justify why cheaper options cannot do the science.'
+
+  - id: R-820
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p12
+    principle: 'Adopt the reviewer''s perspective: explicitly answer ''Why should I care about your work?'' from their seat, not yours.'
+    why: The reviewer is a real, finite-attention human reading many proposals — the case for caring must be immediate and concrete.
+    greg_comment_template: Why should I care about this? (Literally, me — the overworked reviewer.)
+
+  - id: R-821
+    category: logic
+    severity: error
+    strictness: law
+    source:
+      - proposals:p13
+    principle: Do not assert that your science is important — demonstrate why it is important with concrete evidence, examples, or argument.
+    why: '''Show, don''t tell'' applies to scientific significance: the case for importance must be shown, not declared.'
+    greg_comment_template: You're telling me it's important. Show me why.
+    note: Direct transplant of the creative-writing maxim into proposal significance sections.
+
+  - id: R-830
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - proposals:p14
+    principle: Treat figures and illustrations as critical, not optional — they carry weight that text cannot.
+    why: In a triaged panel, figures are often the only thing every reviewer reads.
+    greg_comment_template: Where's the figure for this? Reviewers will skim past this prose.
+
+  - id: R-831
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p14
+    principle: 'Use figures to address gaps in the literature: explicitly show sample selection, and confirm it is unbiased and of sufficient (but not excessive) size.'
+    why: Sample bias and sizing are common objections; a figure preempts them.
+    greg_comment_template: Show me the sample. Is it unbiased? Sufficient but not too much?
+
+  - id: R-832
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p14
+    principle: 'For case studies, show the object: if it is weird, demonstrate the weirdness and argue generalizability; if it is normal, show that too.'
+    why: Weird-vs-normal is the load-bearing question for single-object proposals.
+
+  - id: R-833
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - proposals:p14
+    principle: Use cartoons and schematics when they clarify the argument — they are encouraged, not frivolous.
+    why: Astronomers over-produce polished plots and under-use simple conceptual cartoons; cartoons often communicate the logic faster.
+    greg_comment_template: A cartoon would carry this point better than another plot.
+
+  - id: R-840
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - proposals:p15
+    principle: Never manipulate formatting (font size, margins, length limits) to fit more text into a proposal — compliance with stated format is mandatory.
+    why: Gaming format is detectable and reads as desperation; some panels reject non-compliant proposals unread.
+    greg_comment_template: Are you within the page limit honestly? Tighten the prose, not the margins.
+
+  - id: R-841
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p15
+    principle: Win space by writing concisely, not by gaming the format.
+    why: The legitimate way to 'play games' with length is to tighten prose.
+    note: Acknowledges non-native English speakers are disadvantaged at maximizing information per line — an equity caveat.
+
+  - id: R-842
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p15
+    principle: Structure the proposal into explicit Science Justification and Technical Justification sections.
+    why: These are the two things every panel scores separately; conflating them hurts both.
+
+  - id: R-850
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p16
+    principle: Treat the Science Justification as a condensed paper Introduction — apply the funnel/inverse-pyramid flow (R-001).
+    why: The proposal is a compressed paper; the same structural doctrine applies.
+
+  - id: R-851
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p16
+    principle: 'Structure the Science Justification in four paragraphs: (1) Big Picture, (2) narrow from big picture to the specific problem, (3) explain the problem, prior work, and limitations of past studies, (4) state how you will solve the problem.'
+    why: Four-paragraph funnel matches the inverse-pyramid doctrine at proposal length.
+    greg_comment_template: 'Restructure into four paragraphs: big picture → narrow to problem → prior work + limits → your solution.'
+
+  - id: R-852
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p16
+    principle: Frame the science problem so the proposed observation discriminates between two competing possible solutions — a binary, decisive test is ideal.
+    why: An observation that rules out a hypothesis is stronger than one that adds another data point.
+    greg_comment_template: Can you frame this as a test between two competing hypotheses? A decisive observation beats a correlative one.
+
+  - id: R-853
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p16
+      - proposals:p17
+    principle: Place the thesis sentence at the end of the first paragraph, or elsewhere, depending on how the proposal is structured — but it must be on the first page.
+    why: Position is flexible; presence on page 1 is not.
+
+  - id: R-854
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p16
+    principle: 'Cite broadly: include literature from a wide range of groups, and cite your own work only minimally.'
+    why: Heavy self-citation reads as self-promotion and weakens credibility with reviewers.
+    greg_comment_template: Cite widely. Your own work should be a minority of the references.
+
+  - id: R-860
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p17
+    principle: 'Write a single thesis sentence that concisely states three things: (1) the problem you will solve, (2) the resources you are requesting, and (3) how you will use those resources to solve the problem.'
+    why: The thesis sentence is the spine of the proposal — reviewers under time pressure use it as the anchor for evaluating everything else.
+    greg_comment_template: Where is the thesis sentence? It needs to state the problem, the resources, and the method in one sentence.
+
+  - id: R-861
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - proposals:p17
+    principle: Boldface the thesis sentence so reviewers can find it.
+    why: Making the reviewer hunt for your point is a fatal usability error under triage.
+    greg_comment_template: Boldface the thesis sentence. Reviewers must find it in 5 seconds.
+
+  - id: R-862
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p17
+    principle: 'Build the entire proposal around the thesis sentence: text before it establishes why the problem matters; text after it explains how you will solve the problem.'
+    why: The thesis sentence is the structural pivot; everything before is motivation, everything after is execution.
+
+  - id: R-863
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - proposals:p17
+    principle: Place the thesis sentence on the first page, and include a similar version in the abstract.
+    why: Both the triage pass and the abstract-only readers must encounter the thesis.
+
+  - id: R-864
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p17
+    principle: Write the thesis sentence early, but expect to revise it through submission — each revision may force adjustments to the proposal's logic.
+    why: The thesis sentence is not a one-shot artifact; it co-evolves with the science case.
+
+  - id: R-870
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p18
+    principle: 'A proposal must demonstrate four things: (1) the questions are important and interesting, (2) the program is technically feasible, (3) you are competent to execute it, and (4) it will provide a definitive answer to the questions posed.'
+    why: These four map directly to what TAC/panel reviewers score against; each must be explicitly defensible.
+    greg_comment_template: 'Does this proposal hit all four: important, feasible, competent, definitive? Which is weakest?'
+
+  - id: R-871
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p18
+    principle: Put key points up front — do not make the reader work to find them.
+    why: The reviewer's effort budget is the scarce resource; anything that taxes it hurts the proposal.
+    greg_comment_template: Don't make it hard on the reader. Move the key point up.
+    note: Reinforces R-001 (inverse pyramid).
+
+  - id: R-872
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - proposals:p18
+    principle: Be direct, straightforward, and clear in prose.
+    why: Indirection reads as evasion or muddle in a competitive context.
+
+  - id: R-873
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p18
+    principle: Use illustrations and cartoons to communicate points that are hard to convey in text alone.
+    why: Reinforces R-833; proposal context makes it higher-stakes.
+
+  - id: R-874
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p18
+    principle: Make the abstract capture all key points of the proposal.
+    why: Many reviewers read only the abstract before triage; if it doesn't carry the case, the rest doesn't get read.
+
+  - id: R-880
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p19
+    principle: Identify weaknesses in the draft and decide how to address them — distinguish weaknesses a reviewer would notice from minor details only you would see.
+    why: Author-visible flaws waste editing time; reviewer-visible flaws lose proposals.
+
+  - id: R-881
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p19
+    principle: Over-write the first draft (e.g., 2.5–3 pages for a 2-page proposal), then cut to length by making the prose more concise.
+    why: Concision is a downstream property of editing, not of first-draft writing; you cannot write tight on the first pass, only cut to tight.
+    greg_comment_template: Over-write then cut. You can't write tight on the first pass.
+
+  - id: R-882
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p19
+    principle: Let Co-Is and collaborators edit the draft — external eyes catch problems you are blind to.
+    why: Reinforces R-812; editing context separate from team-building context.
+
+  - id: R-883
+    category: process
+    severity: error
+    strictness: law
+    source:
+      - proposals:p19
+    principle: Finish the draft 1–2 weeks before the deadline (not 24 hours) — earlier still for high-stakes calls like JWST or Galactic ALMA.
+    why: Last-minute writing is detectable in the prose; high-stakes calls punish rushed drafts.
+    greg_comment_template: When is your draft done? Not 24 hours before. 1–2 weeks minimum.
+
+  - id: R-890
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p20
+    principle: 'Structure the Technical Justification as a chain: general goal (tied to big picture) → specific observable (tied to the goal) → required S/N (tied to the science question) → analysis tools (tied back to the general goal).'
+    why: Each link must be explicit; a broken link anywhere collapses the case.
+    greg_comment_template: 'Walk the chain: goal → observable → S/N → tools. Where does it break?'
+
+  - id: R-891
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p20
+    principle: State the signal-to-noise ratio (S/N) required to measure the specific observable and answer the science question.
+    why: Without an S/N target, the feasibility case is hand-waving.
+
+  - id: R-892
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p20
+    principle: Name the analysis tools you will use to turn the observable into the general-goal result.
+    why: Closes the chain back to the goal; reviewers want to see the path from data to answer.
+
+  - id: R-893
+    category: process
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p20
+    principle: Treat feasibility as iterative with the science case — running feasibility after the science justification can reveal the science is impossible, forcing revisions to both.
+    why: Feasibility is a design constraint, not a checkbox; it reshapes the science.
+
+  - id: R-894
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p20
+    principle: Recognize that a strong technical justification will not by itself win funding, but a weak one will sink an otherwise strong proposal.
+    why: Technical soundness is necessary-but-not-sufficient; reviewers use it as a knockout criterion, not a tiebreaker.
+    greg_comment_template: A bad technical justification kills proposals. This one is not yet airtight.
+
+  - id: R-895
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - proposals:p21
+    principle: 'Justify the exposure time: explain why each requested exposure is needed to answer the science goal, and account for observational overheads (slews, calibrations, readouts) — do not quote only on-source integration time.'
+    why: Under-budgeting overheads is a classic way for a technical case to look optimistic and get penalized.
+    greg_comment_template: Did you include overheads? On-source time alone is not the time request.
+
+  - id: R-896
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p21
+    principle: Justify the telescope and instrument choice — for space facilities (HST/JWST), explicitly state why the science cannot be done from the ground.
+    why: 'TAC scrutiny of space-based asks: the bar is that ground facilities genuinely cannot do the science.'
+
+  - id: R-897
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p21
+    principle: 'Justify sample size on two axes: the minimum required to answer the science goal, and sufficiency to answer it robustly. Describe the selection method and identify biases.'
+    why: Sample size and bias are standard reviewer objections; preempting them strengthens the case.
+
+  - id: R-898
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - proposals:p21
+    principle: If the likely outcome is an upper limit (non-detection), explain why that upper limit is scientifically useful.
+    why: Reviewers discount non-detections unless the upper limit itself discriminates between hypotheses.
+
+  - id: R-899
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - proposals:p22
+    principle: Do not leave LLM-generated logic unedited — rewrite heavily to remove LLM tells ('LLM-hua'); fix not just wording but also the underlying logic.
+    why: LLM text has a detectable accent/logic that grates on experienced reviewers.
+    greg_comment_template: This reads LLM-generated. Edit heavily — the logic, not just the wording.
+    note: Greg's coinage 'LLM-hua' (话 / 'speech') names the recognizable flavor of LLM prose. Voice material — preserve the term.

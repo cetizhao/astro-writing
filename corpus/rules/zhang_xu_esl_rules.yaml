@@ -1,0 +1,1467 @@
+version: 1
+provenance: external_reference
+arxiv: '1011.5973'
+rules:
+
+  - id: R-900
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p03
+    principle: Use 'equation' for 方程 and 'formula' for 公式. Do not substitute 'formula' when an equation is meant.
+    why: These translate to different Chinese words but students routinely substitute one for the other.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: Insert this formula into the model.
+    good_example: Insert this equation into the model.
+    trigger: Word 'formula' used where a mathematical equality is meant.
+    greg_comment_template: 'Common ESL trap (per Zhang & Xu): ''formula'' means 公式, not 方程. Use ''equation'' here.'
+
+  - id: R-901
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p03
+    principle: Use 'question' with ask/answer (something unclear you want to ask); use 'problem' with formulate/solve (something wrong you want to fix). Both translate to 问题 in Chinese but are not interchangeable.
+    why: Confusing the two makes the sentence claim an error where only an inquiry was intended.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: I have a problem about the last page of your presentation.
+    good_example: I have a question about the last page of your presentation.
+    trigger: '''problem'' followed by ''about'' in a context where clarification is sought, or ''question'' paired with ''solve''.'
+
+  - id: R-902
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p03
+    principle: Use 'too' (end of clause) and 'also' (after auxiliary) for 'in addition, compared to others'. Use 'as well' (end of clause) for 'in addition, compared to oneself' (i.e., contains '另外' sense).
+    why: All three translate to 也/又, but position and comparison-axis differ.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: In the mean time, I finished this too. (when meaning 'additionally, by me')
+    good_example: In the mean time, I finished this as well.
+
+  - id: R-903
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p04
+    principle: Distinguish 'few' (几乎没有 / almost none, negative polarity) from 'a few' (几个, positive polarity) from 'several' (几个, a relatively larger number). 'very few' emphasizes the negative.
+    why: '''few'' and ''a few'' differ by an article but have near-opposite meaning.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Cross-reference: class7 R-239 covers the same pair — keep both; this entry adds ''several'' context.'
+    bad_example: Few students came last night. (intending 'several came')
+    good_example: A few students came last night.
+    greg_comment_template: 'Per Zhang & Xu: ''few'' = almost none; ''a few'' = several. The article flips the meaning here.'
+
+  - id: R-904
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p04
+    principle: Distinguish 'property' (general attribute, tangible or intangible) from 'character' (typical qualities of a class, mostly of people; also a fictional person) from 'characteristic' (innate distinguishing trait of a specific thing).
+    why: All three translate to 特征/特性/性质 but apply to different objects.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    examples:
+      - A star has the following properties. (general attributes)
+      - The characteristics of neutron stars are listed in Table 1. (innate distinguishing traits)
+    bad_example: The characters of neutron stars are listed in Table 1.
+    good_example: The characteristics of neutron stars are listed in Table 1.
+
+  - id: R-905
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p04
+    principle: Use 'obscure' (verb and adjective) to mean BLOCK FROM VIEW (遮挡), NOT 模糊 (blur). For an out-of-focus image use 'fuzzy'/'blurred'; for a dimmed source use 'dark'/'faint'. The noun 'obscuration' is correct for foreground blocking.
+    why: Chinese students assume 'obscure = 模糊' and misuse it; the correct sense is line-of-sight blocking by dust/gas.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Astronomy-specific, high-value.'
+    bad_example: The image of the star is obscure because the telescope is out of focus.
+    good_example: The image of the star is blurred because the telescope is out of focus.
+    trigger: '''obscure'' used to describe image quality rather than line-of-sight blocking.'
+
+  - id: R-906
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p04
+    principle: Distinguish 'Finally' (lastly / in sequence) from 'At last' (after long waiting, with relief). They are not interchangeable.
+    why: 'Swapping them changes the meaning: ''At last, we reconstruct...'' implies struggle, not just sequence.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: At last, we reconstruct the expansion history of the universe up to z=7.
+    good_example: Finally, we reconstruct the expansion history of the universe up to z=7.
+
+  - id: R-907
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p04
+      - zhang_xu:p05
+    principle: Distinguish 'suspect/suspicious' (POSITIVE epistemic inclination — you think it IS the case) from 'doubt/doubtful' (NEGATIVE epistemic inclination — you think it is NOT the case). Both translate to 怀疑 in Chinese but are near-opposite in English.
+    why: Wrong choice inverts the claim.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: We doubt that the deviation is caused by over-simplification. (intending positive belief)
+    good_example: We suspect that the deviation is caused by over-simplification.
+    greg_comment_template: 'Per Zhang & Xu: ''suspect'' = you think yes; ''doubt'' = you think no. This sentence flips the intended claim.'
+
+  - id: R-908
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p05
+    principle: Use 'distinction' for a QUALITATIVE (categorical) difference; use 'difference' for a QUANTITATIVE (measurable) difference.
+    why: Translates both to 区别/不同 but the qualitative/quantitative axis differs.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    examples:
+      - A distinction should be made between a star and a planet. (categorical)
+      - The difference between the two measurements is only 10%. (measurable)
+
+  - id: R-909
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p05
+      - zhang_xu:p06
+    principle: Use 'because' for unambiguous causation (preferred). Avoid 'as' for cause (ambiguous with 'as a role'); use 'since' only when its temporal sense is not at risk. When 'due to' precedes a clause, retain 'the fact that' — do not drop it.
+    why: '''as'' primarily means 作为; ''since'' primarily means ''ever since''. Chinese 因为/由于 maps to several English words that differ in precision.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Cross-reference: class7 R-238 also covers preposition/connector choice at a higher level.'
+    preferred_pattern: Result clause FIRST, cause with 'because' LAST — keeps primary/secondary relationship clear.
+    bad_example: However, due to the inner disk temperature is lower than several keV, the flux contributes...
+    good_example: However, the flux below 2 keV contributes a considerable portion, because the inner disk temperature is lower than several keV.
+    trigger: '''due to'' immediately followed by a finite clause; ''as'' used as a causal connector.'
+
+  - id: R-910
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p06
+    principle: Use 'revise' to update/improve something not wrong but incomplete; 'correct' to fix an actual error; 'modify' for a change intermediate between revise and correct.
+    why: Three Chinese senses of 修改/改正/修订 all map to different English verbs.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    examples:
+      - The manuscript has been revised by updating the reference list. (not wrong, improved)
+      - We have corrected three mistakes. (actually wrong)
+      - We have modified the introduction by including more background. (intermediate change)
+
+  - id: R-911
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p06
+    principle: Use 'slightly' (not 'lightly') as the degree modifier for slight obstructions/obscuration.
+    why: '''lightly'' has different collocations; ''slightly obscured'' is the idiomatic astronomy phrase.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: '...broad line regions are lightly obscured.'
+    good_example: '...broad line regions are slightly obscured.'
+
+  - id: R-912
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p06
+    principle: In astronomy, 'luminous' = intrinsic luminosity large (亮度); 'bright' = apparent flux large (流强). Antonym of 'bright' = 'faint'. 'luminous' has no standard antonym — sometimes 'weak' or 'less luminous'.
+    why: A source can be MORE luminous yet Fainter depending on distance. Conflating them corrupts physical interpretation.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Astronomy-specific, high-value ESL signal.'
+    bad_example: Source A is more luminous than source B because it is at a farther distance, although source A is also more luminous than source B.
+    good_example: Source A is more luminous than source B because it is at a farther distance, although source B is much brighter than source A.
+    greg_comment_template: 'Per Zhang & Xu (astronomy ESL trap): ''luminous'' = intrinsic; ''bright'' = apparent flux. Distance matters — check which one you mean.'
+
+  - id: R-913
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p06
+    principle: Distinguish 'just' (恰好, exactly — affirmative evaluation) from 'only' (只能够, merely — negative evaluation). They are near-opposite in model/data assessment.
+    why: Chinese authors cannot distinguish them yet they convey opposite evaluations of a model.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Cross-reference: class7 R-240 covers ''only'' placement; this rule adds the just-vs-only semantic contrast.'
+    examples:
+      - 'This model can just explain the data. (positive: it precisely explains it)'
+      - 'This model can only explain the data. (negative: it can do nothing else)'
+
+  - id: R-914
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p07
+    principle: 'Use ''radiative + N'' when N itself involves radiation (radiative transfer, radiative process); ''radiation + N'' when a given radiation undergoes N (radiation transfer = how given radiation moves); ''radiating + N'' only when N is currently producing radiation (radiating source). NEVER ''radiating transfer/process/mechanism'' (these do not radiate). Adverb: ''radiatively''.'
+    why: The choice depends on whether the modified noun itself radiates; wrong choice corrupts the physics.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Physics-specific.'
+    bad_examples:
+      - radiating transfer
+      - radiating process
+      - radiating mechanism
+    good_examples:
+      - radiative transfer
+      - radiative cooling
+      - radiation source
+      - The electrons cool down radiatively.
+
+  - id: R-915
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p07
+    principle: 'Use the correct noun for a visual element: ''figure'' (umbrella), ''plot'' (data points/curves), ''picture'' (general image incl. hand-drawn), ''photo'' (camera photograph), ''illustration''/''schematic''/''diagram'' (示意图), ''flow chart'' (process flow).'
+    why: These are not interchangeable; 'photo' specifically implies a camera.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    trigger: '''picture'' used for a plotted graph; ''photo'' used for a hand-drawn schematic.'
+
+  - id: R-916
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p07
+      - zhang_xu:p08
+    principle: Use 'limit' (verb) to actively restrict (限制); 'limitation' (noun) for a scope limit (局限); 'constrain' (verb) to bound a quantity by data (约束); 'constraint' (noun) for the resulting bound. Limit ≠ constrain; constrain (verb) ≠ constraint (noun).
+    why: All four translate to 限制/约束 but the syntactic role and the meaning differ.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    examples:
+      - We limit the redshift range from 0.1 to 0.3. (active restriction)
+      - The range is constrained between 0.1 and 0.3 with their emission lines. (data bound)
+      - We obtain a constraint to its redshift. (noun)
+      - The main limitation of this method is that it applies only to low redshift. (scope limit)
+    bad_example: We constrain the redshift range between 0.1 and 0.3.
+    good_example: We limit the redshift range from 0.1 to 0.3.
+
+  - id: R-917
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p08
+    principle: Use 'between X and Y' or 'from X to Y' for numeric ranges — NEVER mix them as 'between X to Y'.
+    why: Mixed construction is ungrammatical and ambiguous.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: between 0.1 to 0.3
+    good_examples:
+      - between 0.1 and 0.3
+      - from 0.1 to 0.3
+
+  - id: R-918
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p08
+    principle: 'Some nouns are invariable in singular and plural: literature, staff, faculty, deer, sheep, fish, Chinese, Japanese.'
+    why: Adding -s to these is ungrammatical.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: There are two Chineses in this class.
+    good_example: There are two Chinese in this class.
+
+  - id: R-919
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p08
+    principle: '''evidence'', ''equipment'', ''horsepower'', ''information'', ''manpower'' are uncountable — they have NO plural form and do not take ''an''. To count them, use measure phrases (''a piece of evidence'', ''pieces of evidence'', ''a lot of equipment'').'
+    why: Native-like countability is a top ESL marker; 'evidences'/'informations' immediately flag non-native writing.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - There is one evidence...
+      - There are many evidences...
+      - an information
+      - many informations
+    good_examples:
+      - There is evidence...
+      - There is one piece of evidence...
+      - There are many pieces of evidence...
+      - This observation provides information...
+
+  - id: R-920
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p09
+    principle: 'Use the correct irregular plural: datum→data, nucleus→nuclei, spectrum→spectra, focus→foci, medium→media, radius→radii, nova→novae, locus→loci, formula→formulae, torus→tori, index→indices, modulus→moduli, continuum→continua.'
+    why: Latin/Greek plurals are standard in physics and astronomy; wrong plural forms are visible ESL markers.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - spectrums
+      - nucleuses
+      - datas
+      - 'formulas (in formal astronomy writing — note: ''formulas'' is increasingly accepted in casual US usage but ''formulae'' is the prescriptive astronomy form)'
+    good_examples:
+      - spectra
+      - nuclei
+      - data
+      - formulae
+
+  - id: R-921
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p09
+      - zhang_xu:p10
+    principle: 'Pluralize the noun after ''different'', ''various'', or numbers >1 (including non-integers >1): ''different kinds'', ''various methods'', ''two advantages'', ''1.3 meters''.'
+    why: Quantifier-noun agreement is a high-frequency ESL error.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - different kind
+      - Various method
+      - Two advantage
+      - 1.3 meter
+    good_examples:
+      - different kinds
+      - various methods
+      - two advantages
+      - 1.3 meters
+
+  - id: R-922
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p10
+    principle: 'Demonstratives must agree in number with the noun: ''this/that'' + singular, ''these/those'' + plural.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: This two pictures are taken...
+    good_example: These two pictures are taken...
+
+  - id: R-923
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p10
+    principle: 'Two-part nouns (glasses, trousers, clothes, scissors) require counters: ''a pair of glasses'', ''two pairs of trousers''.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+
+  - id: R-924
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p10
+    principle: Collective nouns (committee, majority, number) may take singular or plural verb depending on whether the group is treated as one body or as individuals. 'a number of' + plural verb; 'the number of' + singular verb.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    examples:
+      - A large number of problems were encountered.
+      - The number of solutions was limited.
+
+  - id: R-925
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p10
+    principle: 'Unit SYMBOLS are invariable: write ''2 keV'', ''2 km'', ''2 kg'' (never ''keVs'', ''kms'', ''kgs''). Spelled-out unit WORDS do pluralize: ''2 meters'', ''2 grams'', ''2 ergs''.'
+    why: Pluralizing the symbol is a frequent Chinese-author error in physics writing.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - 2 keVs
+      - 2 kgs
+      - 2 kms
+    good_examples:
+      - 2 keV
+      - 2 kg
+      - 2 km
+      - 2 meters
+      - 2 grams
+
+  - id: R-926
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p10
+    principle: 'When listing multiple numbered items coordinated by ''and'', pluralize the common noun: ''equations (10) and (11)'', ''figures 4 and 5''. The fixed expression is ''as follows'' (never ''as follow'' or ''as following'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - From equation (10) and (11), we calculate their relations, as shown in figure 4 and 5.
+      - as follow
+    good_examples:
+      - From equations (10) and (11), we calculate their relations, as shown in figures 4 and 5.
+      - as follows
+
+  - id: R-927
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p11
+    principle: '''everyone'' takes a singular verb; use singular ''their'' (inclusive they) for the back-reference — not ''his'' or ''her''. ''none'' takes singular verb when meaning ''not one'' and plural when meaning ''not any''.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    examples:
+      - Everyone wants their work published quickly.
+      - None of the telephones is working. (= not one)
+      - None are working. (= not any)
+
+  - id: R-928
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p11
+    principle: 'In scientific writing, use the FIRST (primary) dictionary meaning of polysemous words to avoid ambiguity. Specifically: ''for'' = purpose (use ''because''/''since'' for cause); ''as'' = role (never ''because''); ''while'' = temporal (use ''whereas'' for contrast).'
+    why: Polysemy creates ambiguity; scientific prose prioritizes the univocal reading.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - As the disk is thin, the flux is high. (ambiguous 'as')
+      - While others found a flat spectrum, we found a steep one. (use 'whereas')
+    good_examples:
+      - Because the disk is thin, the flux is high.
+      - Whereas others found a flat spectrum, we found a steep one.
+
+  - id: R-929
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p11
+    principle: Distinguish 'even though' (虽然, although), 'even if' (尽管, even if hypothetical), and bare 'even' (甚至, even). Choose the right intensifier.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+
+  - id: R-930
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p11
+      - zhang_xu:p12
+    principle: '''primary'' means MAIN/principal — NOT ''initial'' (→ use ''initial''), NOT ''elementary'' (→ use ''elementary''), NOT ''preliminary'' (→ use ''preliminary'').'
+    why: Chinese speakers systematically misuse 'primary' for these related-but-distinct senses.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: After analyzing these data, our primary conclusion is that the disk radius is 20 km. (intending 'tentative/initial')
+    good_examples:
+      - the primary component is a blackbody (main)
+      - our preliminary conclusion is that the disk radius is 20 km (tentative)
+
+  - id: R-931
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p12
+    principle: 'A singular countable noun MUST be preceded by ''a'' (indefinite) or ''the'' (definite). The article + quantifier order changes meaning: ''three books'' (any three) vs ''the three books'' (only three exist) vs ''three most popular books'' (any three of the top) vs ''the three most popular books'' (the top three).'
+    why: Article choice is a meaning-changing decision, not cosmetic.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Cross-reference: class7 R-236 is the high-level rule; this entry adds the quantifier-order nuance and several astronomy-specific omission patterns.'
+    greg_comment_template: 'Common ESL trap (per Zhang & Xu): missing article before a singular countable noun.'
+
+  - id: R-932
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p12
+      - zhang_xu:p13
+    principle: 'Use ''the'' before specific definite references: ''the left panel of Figure 2'', ''the following section'', ''the following paragraph'', ''the above calculations'', ''From the above discussions''. Chinese authors frequently omit ''the'' in these contexts.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - In left panel of Figure 2
+      - In following section, we show...
+      - In above calculations, we have...
+    good_examples:
+      - In the left panel of Figure 2
+      - In the following section, we show...
+      - In the above calculations, we have...
+
+  - id: R-933
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p13
+    principle: '''same'' ALWAYS requires ''the'' (never bare ''same'', never ''a same''); the fixed comparison is ''the same as'' (never ''same with''). ''single'' + singular countable noun still requires an article: ''a single book'', ''the single tree''. ''a sufficient amount of'' — ''a'' is required.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - Same method is also used here.
+      - Our calculation result is same with that reported in Zhang et al. (1989).
+      - a same phenomenon
+      - If there is sufficient amount of matter...
+    good_examples:
+      - The same method is also used here.
+      - Our calculation result is the same as that reported in Zhang et al. (1989).
+      - the same phenomenon
+      - If there is a sufficient amount of matter...
+
+  - id: R-934
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p13
+    principle: 'Do NOT use ''the'' before references that are already definite: ''equation 3'' (not ''the equation 3''), ''table 4'', ''figure 5'', ''as described above'' (not ''as the description above''), ''as follows'' (not ''as the follows'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - the equation 3
+      - the table 4
+      - the figure 5
+      - This is shown in the equation (10) and the figure 5.
+      - As the description above
+      - as the follows
+    good_examples:
+      - equation 3
+      - table 4
+      - figure 5
+      - This is shown in equation (10) and figure 5.
+      - As described above
+      - as follows
+
+  - id: R-935
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p13
+      - zhang_xu:p14
+    principle: 'Physical-quantity symbols generally do NOT take ''the'' (they are already definite): ''Ep of Swift GRBs'' (not ''the Ep''). BUT when the spelled-out quantity phrase governs, ''the'' is required: ''the peak energy Ep''.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - We employ this empirical relation to estimate the Ep of Swift GRBs.
+    good_examples:
+      - We employ this empirical relation to estimate Ep of Swift GRBs.
+      - We employ this empirical relation to estimate the peak energy Ep of Swift GRBs.
+
+  - id: R-936
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p14
+    principle: 'Abstract nouns naming a field/discipline do NOT take ''the'': ''cosmology'' (not ''the cosmology''). Adding ''the'' implies one of several countable instances.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: The role of MXBs in the cosmology...
+    good_example: The role of MXBs in cosmology...
+
+  - id: R-937
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p14
+    principle: '''a'' vs ''an'' depends on SOUND, not spelling: silent-h → ''an hour''; pronounced-h → ''a histology class''; ''u'' pronounced /juː/ → ''a uniform''; ''o'' pronounced /wʌ/ → ''a one-way path''. For abbreviations, the recommended convention (universally accepted) is the LETTER-SOUND rule: vowel-sounding letters (A E F H I L M N O R S X) take ''an''; consonant-sounding letters (B C D G J K P Q T U V W Y Z) take ''a''. Apply consistently throughout.'
+    why: Chinese authors often apply the spelling rule instead of the sound rule.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Sub-agent reports even native-speaker editors sometimes wrongly ''correct'' ''a UV peak'' to ''an UV peak''; be aware.'
+    good_examples:
+      - an hour
+      - a uniform
+      - a one-way path
+      - an AGN
+      - an X-ray
+      - a UV bump
+      - an M-dwarf
+      - an SFR
+
+  - id: R-938
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p15
+    principle: Use 'in Figure N' (not 'as Figure N') when referring to where results are shown. Use 'similar to' (never 'similar with/as'), 'different from' (never 'different with'), 'differ from' (never 'differ with' in the comparison sense).
+    why: Wrong preposition is a top ESL marker.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Cross-reference: class7 R-238 covers ''different from'' and others at a higher level; this entry adds ''as''→''in'' for figure references.'
+    bad_examples:
+      - The results are shown as Figure 2.
+      - Our solution differs with previous solutions.
+      - Our solution are different with your solutions.
+    good_examples:
+      - The results are shown in Figure 2.
+      - Our solution differs from previous solutions.
+      - Our solution is different from your solutions.
+
+  - id: R-939
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p15
+    principle: Distinguish 'to do something' (causal/resultative — doing X caused Y) from 'in order to do something' (purpose — to achieve Y, do X). When in doubt or when fronting the purpose clause, prefer 'in order to' to avoid ambiguity.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    examples:
+      - I have solved this problem to get this result. (solving → got the result)
+      - I have solved this problem in order to get this result. (to obtain the result, I solved it)
+
+  - id: R-940
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p15
+      - zhang_xu:p16
+    principle: 'Polysyllabic adverbs/adjectives form comparatives and superlatives with ''more/most + base word'', not ''-er/-est''. ''easily'' → ''more easily'' (NOT ''easier''). Irregular comparatives: better/best, worse/worst, more/most, less/least. ''fast'' → ''faster/fastest'' (NOT ''more fastly''/''most fastly'').'
+    why: The 'easier' overgeneralization from 'easy'→'easier' is a systematic student error.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - more easily → easier (WRONG)
+      - He speaks more fastly than Mary.
+      - He runs most fastly in Class 1.
+    good_examples:
+      - This method solves it more easily.
+      - He speaks faster than Mary.
+      - He runs fastest in Class 1.
+
+  - id: R-941
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p17
+    principle: Use 'higher/lower' for physical PROPERTIES/VALUES (flux, luminosity, accretion rate, temperature, speed, mass). Reserve 'larger/smaller' for GEOMETRIC size. 'This box has a larger size' is fine; 'a larger flux' is wrong.
+    why: Chinese 大/小 conflates these; English separates them by axis.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Astronomy-specific.'
+    bad_examples:
+      - larger flux
+      - smaller luminosity
+      - larger accretion rate
+      - smaller temperature
+      - larger speed
+      - large mass
+      - small mass
+    good_examples:
+      - higher flux
+      - lower luminosity
+      - higher accretion rate
+      - lower temperature
+      - higher speed
+      - high mass
+      - low mass
+
+  - id: R-942
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p17
+    principle: 'Use the correct technical term, not a Chinglish calque. Canonical corrections: χ² = ''chi-squared'' (not ''chi square''); 长轴/短轴 = ''major/minor axis'' (not ''long/short axis''); 上限/下限 = ''upper/lower limit'' (not ''up/low limit''); 最右/最左/最上/最下 = ''rightmost/leftmost/uppermost/lowermost'' (not ''most right/left/upper/lower''); 均方根 = ''root mean square (RMS)'' (not ''root-mean square'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - chi square
+      - long axis
+      - short axis
+      - up limit
+      - low limit
+      - large mass
+      - small mass
+      - most right
+      - most left
+      - most upper
+      - most lower
+      - root-mean square
+    good_examples:
+      - chi-squared
+      - major axis
+      - minor axis
+      - upper limit
+      - lower limit
+      - high mass
+      - low mass
+      - rightmost
+      - leftmost
+      - uppermost
+      - lowermost
+      - root mean square
+
+  - id: R-943
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p18
+    principle: 'Use the correct English technical phrase, not a word-for-word Chinese calque: 多次观测 = ''multiple observations data'' or ''multiply observed data'' (not ''multi-times observations data'' / ''multi-timely observed data''); 视线 = ''line of sight (LOS)'' (not ''sight line''); 数量级 = ''order of magnitude'' (say ''smaller by about one order of magnitude'', not ''one order smaller''); 平方根 = ''square root'' (not ''square-root'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+
+  - id: R-944
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p18
+    principle: Use 'the following equation' or 'the equation as follows' — NOT 'the below equation'. 'following' is invariant (never 'followings').
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - The luminosity can be calculated from the below equation.
+      - followings
+    good_examples:
+      - The luminosity can be calculated from the following equation.
+      - The luminosity can be calculated from the equation as follows.
+      - following
+
+  - id: R-945
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p18
+    principle: Use 'for why' (not bare 'why') after antecedents like 'explanation', 'evidence', 'overview', 'reason'.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: '...looking for a fundamental explanation why the electron mass could not be any different...'
+    good_example: '...looking for a fundamental explanation for why the electron mass could not be any different...'
+
+  - id: R-946
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p36
+      - zhang_xu:p39
+    principle: 'Chinese verbs used in passive sense must take English passive voice (''be + past participle''). Common traps: ''has clarified'' → ''has been clarified''; ''is consists of'' → ''consists of'' OR ''is composed of'' (never ''is consists of''); ''divide into'' → ''are divided into''; ''locates'' → ''is located''; ''transforms to'' → ''is converted to''; ''attribute to'' → ''is attributed to'' or ''is due to''; ''results from'' (in passive sense) → ''is resulted from''; ''relates to'' → ''is related to''; ''associates with'' → ''is associated with''.'
+    why: Chinese has no morphological passive marker for these verbs; ESL writers drop the English passive, producing ungrammatical sentences.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. p39 duplicates p36 examples [7][8][9] (PDF artifact confirmed by OCR sub-agent); merged here.'
+    bad_examples:
+      - Several issues about black hole growth have clarified.
+      - The configuration is consists of three parts.
+      - Models divide into three classes.
+      - Black hole locates in center of galaxy.
+      - the gravitational potential energy transforms to the radiation on NS surface.
+      - The observed spectral variation may attribute to...
+      - The bubble nebula result from the radiatively driven outflow.
+      - The gas pressure relates to its temperature.
+    good_examples:
+      - Several issues about black hole growth have been clarified.
+      - 'The configuration consists of three parts. (or: is composed of three parts)'
+      - Models are divided into three classes.
+      - A black hole is located in the center of a galaxy.
+      - the gravitational potential energy is converted to the radiation on NS surface.
+      - 'The observed spectral variation may be attributed to... (or: is due to...)'
+      - 'The bubble nebula is resulted from the radiatively driven outflow. (or active: The outflow results in the bubble nebula.)'
+      - The gas pressure is related to its temperature.
+
+  - id: R-947
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p37
+    principle: Do NOT over-apply the passive. 'is disappeared' → 'has disappeared' (present perfect, active) or 'is absent' (adjective). 'All models are included a component' → 'All models include a component'.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Note the asymmetry with R-946: passive is required for some verbs and forbidden for others; L1 transfer produces both directions of error.'
+    bad_examples:
+      - After the correction, the peak in the spectrum is disappeared.
+      - All models are included an interstellar absorption component.
+    good_examples:
+      - After the correction, the peak in the spectrum has disappeared.
+      - All models include an interstellar absorption component.
+
+  - id: R-948
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p18
+      - zhang_xu:p19
+    principle: 'Use the correct part of speech: ''sun'' = noun, ''solar'' = adjective (''solar mass'', NOT ''sun mass''); ''emission'' = noun (use as adjunct: ''emission process'', NOT ''emitting process''); ''irradiation'' (照射, radiation enters object) vs ''illumination'' (照亮, surface brightens) — both uncountable; ''complicated'' (messy, multi-factor) vs ''complex'' (large scale, not messy) vs ''sophisticated'' (logically intricate); ''double'' = adj/verb, ''twice'' = multiplier adverb; ''present'' (active) vs ''is presented'' (passive) — match voice.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - sun mass
+      - sun energy
+      - emitting process
+      - Our result is present in section 3.
+    good_examples:
+      - solar mass
+      - solar energy
+      - emission process
+      - Our result is presented in section 3.
+
+  - id: R-949
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p19
+    principle: 'Use the adverb form when modifying an adjective: ''relatively large/small'' (NOT ''relative large''); ''evenly divided'' (NOT ''even divided''); ''sufficiently significant'' (NOT ''enough significant''). Use ''compared to'' (NOT ''comparing to'') for passive comparison.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - relative large statistical scatter
+      - comparing to that of SNe Ia
+      - enough significant
+      - in this studying
+    good_examples:
+      - relatively large statistical scatter
+      - compared to that of SNe Ia
+      - sufficiently significant
+      - in this study
+
+  - id: R-950
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p19
+    principle: Use 'scatter' (noun) for the statistical dispersion in a correlation/relation — NOT 'scattering'. 'scattering' has a different physics meaning (Compton scattering etc.).
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: The anti-correlation shows larger scattering.
+    good_example: The anti-correlation shows larger scatter.
+
+  - id: R-951
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p19
+    principle: '''where'' as a relative adverb already means ''preposition + which'' — do NOT add ''in/at/on'' before ''where''.'
+    why: Common Chinese-author calque.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - '...in where many neutron stars move at high speed.'
+      - '...on where there are many beautiful flowers.'
+      - '...at where no source was found before.'
+    good_examples:
+      - '...where many neutron stars move at high speed.'
+      - '...where there are many beautiful flowers.'
+      - '...where no source was found before.'
+
+  - id: R-952
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p20
+      - zhang_xu:p21
+    principle: 'The choice between present participle (-ing) and past participle (-ed) as an adverbial modifier depends on the main-clause subject. AGENT subject → -ing (''Comparing to X, we find...''); THEME/PATIENT subject → -ed (''Compared to X, the mass can be calculated...''). Apply this rule WITHIN a single sentence: each participle phrase must agree with its own clause''s subject.'
+    why: Wrong voice on the participle is one of the most frequent Chinese-author errors.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Covers compare/base/basing/based/accompanied/surrounded/originated/dominating.'
+    bad_examples:
+      - Compared to the joint constraints, we can find the contribution. (subject is 'we' → should be 'Comparing')
+      - '...would not be significant enough, comparing to that of SNe Ia. (subject is ''the contribution'' → should be ''compared'')'
+      - Comparing to neutron stars, stellar mass black holes are found to be much heavier.
+      - Base on these data, we can calculate the mass.
+      - the fall-back matter after the accompanied supernova explosion...
+      - The accretion disk surrounded the black hole...
+      - The neutron star originated from a supernova explosion is about 1000 years old.
+      - the dominated process in this system
+    good_examples:
+      - Comparing to the joint constraints, we can find the contribution.
+      - '...would not be significant enough, compared to that of SNe Ia.'
+      - Compared to neutron stars, stellar mass black holes are found to be much heavier.
+      - Basing on these data, we can calculate the mass.
+      - the fall-back matter after the accompanying supernova explosion...
+      - The accretion disk surrounding the black hole...
+      - The neutron star originating from a supernova explosion is about 1000 years old.
+      - the dominating (or dominant) process in this system
+
+  - id: R-953
+    category: word_choice
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p22
+    principle: 'Distinguish look-alike pairs: ''imagine'' (想象) vs ''image'' (图像); ''photo'' (照片) vs ''photon'' (光子); ''assess'' (评估) vs ''access'' (访问); ''complement'' (补充) vs ''compensate'' (补偿) vs ''compliment'' (赞扬); ''accept'' (接收) vs ''except'' (除……以外); ''advice'' (noun) vs ''advise'' (verb); ''affect'' (verb, influence) vs ''effect'' (noun, result; verb = to bring about); ''adapt'' (适应) vs ''adopt'' (采纳); ''latter'' (sequence) vs ''later'' (time); ''it''s'' (it is, conversational — avoid in scientific writing) vs ''its'' (possessive).'
+    why: Look-alike pairs are high-frequency visible errors.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Cross-reference: class7 R-232 covers affect/effect specifically; this entry aggregates the broader Zhang & Xu confusing-pair catalog.'
+    greg_comment_template: 'Common ESL trap (per Zhang & Xu): look-alike pair — check which member is intended here.'
+    bad_examples:
+      - We can calculate it's surface temperature.
+      - the latter harbor supermassive black holes (when meaning sequence)
+      - We observed a neutron star first and a black hole latter. (when meaning time)
+    good_examples:
+      - We can calculate its surface temperature.
+      - We are confident that it is a black hole. (full form, not 'it's', in scientific writing)
+
+  - id: R-954
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p22
+    principle: When adding '-ing' to words ending in 'y', keep the 'y' (applying, studying, flying, accompanying). Only change 'y' to 'i' when adding '-ed' (applied, studied, flied, accompanied).
+    why: Systematic L1-transfer spelling error.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - appling
+      - studyng
+      - accompanied by -ing suffix
+    good_examples:
+      - applying
+      - studying
+      - accompanying
+
+  - id: R-955
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p23
+      - zhang_xu:p24
+    principle: 'Use the correct fixed collocation: ''consist of'' = be composed of (NEVER ''is consisted of'' as a verb phrase; NEVER ''consist in'' meaning ''be composed of''); ''agree with'' (a person) cannot be modified by ''well'' directly when using ''be'' — write ''are in good agreement with'' OR ''agree well with'' (not ''are well agree with''); ''generally consistent with'' (not ''in general consistent with''); ''spherically symmetric'' / ''spherical symmetry'' (not ''spherical symmetric'' / ''spherically symmetry''); ''detailed description'' / ''in detail'' (not ''detail description'' / ''in details'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - A hydrogen atom is consisted of a proton and an electron.
+      - These results are well agree with Zhang et al. (1999).
+      - Our result is in general consistent with observations.
+      - spherical symmetric
+    good_examples:
+      - A hydrogen atom consists of a proton and an electron.
+      - These results agree well with Zhang et al. (1999).
+      - These results are in good agreement with Zhang et al. (1999).
+      - Our result is generally consistent with observations.
+      - spherically symmetric
+
+  - id: R-956
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p23
+    principle: 'Preposition collocations that Chinese authors frequently break: ''the left panel OF Figure 9'' (not ''in''); ''impacts regarding/on'' (not ''to''); ''at the end of this chapter'' (not ''in the end of''); ''share with us'' (not ''share us with''); ''Unlike the case of'' (not ''Unlike in the case with''); ''compare to'' = similarity; ''compare with'' = difference; ''over-production'' / ''under-production'' (hyphenated compound verbs); ''Despite'' (NEVER ''Despite of''); a gerund (''uncovering'') acting as a noun requires ''of'' → ''the uncovering of the mysteries''.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - The left panel in Figure 9 shows...
+      - may have fundamental impacts to the evolution
+      - in the end of this chapter
+      - share us with their experiences
+      - Unlike in the case with the uniformity...
+      - the uncovering the mysteries
+      - Despite of tremendous progress...
+    good_examples:
+      - The left panel of Figure 9 shows...
+      - may have fundamental impacts regarding (or on) the evolution
+      - at the end of this chapter
+      - share with us their experiences
+      - Unlike the case of the uniformity...
+      - the uncovering of the mysteries
+      - Despite tremendous progress...
+
+  - id: R-957
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p23
+    principle: 'With ''make possible'', when the direct object is long, place ''possible'' before the object: ''made possible the studies of the formation processes of...''. Use ''More than'' or ''Over'' (NOT ''Over than'' — redundant).'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - These observations have made the studies of... possible. (object too long for trailing 'possible')
+      - Over than 20 experts...
+    good_examples:
+      - These observations have made possible the studies of...
+      - More than 20 experts...
+      - Over 20 experts...
+
+  - id: R-958
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p25
+    principle: 'Transitive vs intransitive: ''refer to X'' requires ''to'' (''We also referred to Figure 3'', NOT ''referred Figure 3''). ''lead'' (transitive, time-order: X leads Y = X comes before Y) vs ''lead to'' (causal: X leads to Y = X causes Y) — same word, different meaning. Distinguish ''may'' (modal verb) / ''maybe'' (adverb = perhaps) / ''may be'' (verb phrase). ''may totally from'' is missing a verb — write ''may come from'' / ''may originate from'' / ''may be from''.'
+    why: These are high-frequency verb-form errors.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - We also referred Figure 3 and Figure 4.
+      - '...direct evidence is not always what leads the discovery.'
+      - This maybe the reason.
+      - this burst may totally from the external shock.
+    good_examples:
+      - We also referred to Figure 3 and Figure 4.
+      - '...direct evidence is not always what leads to the discovery.'
+      - This may be the reason.
+      - Maybe this is the reason.
+      - this burst may come totally from the external shock.
+
+  - id: R-959
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p26
+      - zhang_xu:p31
+    principle: In English, 'or' (mutually exclusive) is sharply distinct from 'and' (simultaneous). Chinese '和' is ambiguous and is over-translated as 'and' — partition lists call for 'or'. Black holes are EITHER stellar-mass OR intermediate OR supermassive (not all simultaneously). 'cannot' (American, ApJ) vs 'can not' (British, MNRAS) — match the journal's house style.
+    why: The and/or confusion is a leading L1-transfer error in scientific taxonomies.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - Black holes... can divide into stellar mass, intermediate mass and supermassive black holes.
+      - mathematical, physical and astrophysical black holes (when listing a partition)
+    good_examples:
+      - Black holes... can be divided into stellar mass, intermediate mass or supermassive black holes.
+      - mathematical, physical or astrophysical black holes
+
+  - id: R-960
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p26
+    principle: 'Avoid wordy/redundant compounds: ''research work''→''research''; ''simulation results''→''simulation''; ''calculation results''→''calculation''; ''application results''→''application''; ''knowledge memory/information''→''memory/information''; ''two and a half decades''→''25 years''; ''500 students in college''→''500 college students''. Avoid verbal pileup (''to be + adverb + to represent'' → ''almost equally well represent''). Use one-word exact opposites: ''significantly over-produces'' / ''under-produces''. ''concerning'' → ''the characteristics of'' when meaning ''about the properties of''. ''In this paper, IDEAS was used'' → ''In this study, IDEAS was used'' (a method is used in a study, not a paper).'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - research work
+      - calculation results
+      - two and a half decades
+      - 500 students in college
+      - almost equally well to represent
+      - much over produces
+      - lack to produce
+      - fundamental questions concerning astrophysical black holes...
+      - In this paper, IDEAS was used...
+    good_examples:
+      - research
+      - calculation
+      - 25 years
+      - 500 college students
+      - almost equally well represent
+      - significantly over-produces
+      - under-produces
+      - fundamental questions concerning the characteristics of astrophysical black holes...
+      - In this study, IDEAS was used...
+
+  - id: R-961
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p27
+    principle: 'Match American vs British spelling to the target journal (US journals → American; European/UK journals → British) and apply consistently. Four systematic differences: (1) -er ↔ -re (center/centre, meter/metre, theater/theatre); (2) -ize/-yze ↔ -ise/-yse (organize/organise, analyze/analyse); (3) -log ↔ -logue (analog/analogue, catalog/catalogue); (4) -o ↔ -ou (color/colour, behavior/behaviour, labor/labour).'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. NOTE: the source table header on p27 reads ''英式拼写和英式拼写'' (UK and UK) — this is a known source typo for ''英式拼写和美式拼写'' (UK and US); the column content makes the intent unambiguous. Preserved here as written per consolidator instruction.'
+    greg_comment_template: 'Per Zhang & Xu: pick US or UK spelling based on the target journal and apply it consistently.'
+
+  - id: R-962
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p27
+      - zhang_xu:p28
+    principle: An equation is part of the sentence — punctuation (especially after the equation) is mandatory. If the equation ends a clause, place the appropriate comma or period immediately after it. If a display equation does NOT end in a period, the following sentence must NOT start a new paragraph and must begin lowercase. If the equation DOES end in a period, the following sentence may or may not start a new paragraph but must begin uppercase.
+    why: Chinese authors often treat equations as floating objects, dropping the trailing punctuation.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: "...short-term oscillations\n   B_NS(t) = B_d(t)(1 + Σ k_i sin(φ_i + 2π t / T_i))\n   where t is the pulsar's age..."
+    good_example: "...short-term oscillations,\n   B_NS(t) = B_d(t)(1 + Σ k_i sin(φ_i + 2π t / T_i)),\n   where t is the pulsar's age..."
+
+  - id: R-963
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p28
+    principle: Use a semicolon ';' to separate two closely related independent clauses (where Chinese would use 排比 parallelism with a Chinese semicolon). The English ';' introduces a supplement/extension. Also use ';' to separate list items when those items themselves contain commas (e.g. multi-institution acknowledgements with name + institution + role).
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: We thank A. Smith, North Observatory, for timing data, B. Lee, South Observatory, for helpful discussions, and the NSFC, for financial support.
+    good_example: We thank A. Smith, North Observatory, for timing data; B. Lee, South Observatory, for helpful discussions; and the NSFC, for financial support.
+
+  - id: R-964
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p28
+    principle: 'In LaTeX, type curly quotes correctly: ``...'''' produces double quotes; `...'' produces single quotes. Typing straight quotes ''...'' or "..." is wrong.'
+    why: A chronic Chinese-author typographic error.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+
+  - id: R-965
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p28
+      - zhang_xu:p29
+    principle: 'Use the en dash ''–'' (LaTeX ''--'') for ranges ''from X to Y'' with no surrounding spaces: ''9 am–5 pm'', ''1921–1949'', ''chapters 8–9'', ''Figure 1–4'', ''5–50 kg''. When numbers carry sign modifiers (+, <, >), use ''to''/''through'' instead: ''2 to +12 km'', ''−1 to 3 mag'', ''<5 to 15 g''. Astronomical source names use an en dash (−), not a hyphen (-): ''GRO J1655−40'', ''Cyg X−1''.'
+    why: Wrong dash is endemic in Chinese-authored astronomy papers, especially for source names.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - GRO J1655-40
+      - Cyg X-1
+      - 2 – +12 km
+      - between 0.1 to 0.3
+    good_examples:
+      - GRO J1655−40
+      - Cyg X−1
+      - 2 to +12 km
+      - between 0.1 and 0.3
+
+  - id: R-966
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p29
+    principle: 'Hyphenate compound modifiers: (1) multi-prefix compounds (''mid-infrared'', ''post-reorganization''); (2) compounds ending in ''-like''/''-wide'' when polysyllabic or already hyphenated (''resonance-like'', ''rare-earth-like''); (3) two-or-more-word modifiers to avoid ambiguity (''American-football player''); (4) number+noun modifiers (''20th-century'', ''three-dimensional'', ''three-stage'', ''4-mm-thick layer'', ''a 3-year-old child'' — but predicative ''He is 3 years old'' has NO hyphen); (5) single-letter/Greek-letter/symbol modifiers (''K-Ar age'', ''O-ring'', ''X-band'', ''x-axis'', ''α-helix'', ''γ-ray'', ''π-electron'').'
+    why: Hyphenation is the most frequent typographic ESL error in physics writing.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - American football player (ambiguous)
+      - thirty days period
+      - a 3 years old child
+      - He is 3-year-old.
+      - γ ray
+    good_examples:
+      - American-football player
+      - thirty-day period
+      - a 3-year-old child
+      - He is 3 years old.
+      - γ-ray
+
+  - id: R-967
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p30
+    principle: 'SI prefixes are case-sensitive: ''eV'' (not ''ev''), ''keV'' (not ''KeV''), ''MeV'' (not ''meV''), ''GeV'', ''TeV''. Capitalize multipliers ≥ 10⁶ (mega M, giga G, tera T, peta P, exa E, zetta Z, yotta Y); lowercase multipliers ≤ 10³ (milli m, micro μ, nano n, pico p, femto f, atto a, zepto z, yocto y); kilo k, hecto h, deka da, deci d, centi c.'
+    why: Wrong unit capitalization is a top Chinese-author error in physics writing.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - ev
+      - KeV
+      - meV
+    good_examples:
+      - eV
+      - keV
+      - MeV
+
+  - id: R-968
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p31
+    principle: 'Capitalize first letter of: specific eras/epochs (the Stone Age, the Paleozoic Era), proper nouns including galaxies/constellations (the Milky Way), and the proper-noun component of compound nouns (subsequent common nouns stay lowercase: ''Shenzhou spacecraft''). After a colon, capitalize the first letter of a following full sentence (lowercase tolerated but considered non-standard); keep lowercase for a following word/phrase. Capitalize the first letter inside quotation marks if the quoted material is a complete sentence. Do not place a comma between an end-quotation mark and the surrounding clause.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - will all matter in the universe eventually fall into black holes?
+      - '...into black holes?", are quite speculative'
+    good_examples:
+      - Will all matter in the universe eventually fall into black holes?
+      - '...into black holes?" are quite speculative'
+
+  - id: R-969
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p31
+    principle: 'Verbs of requirement/demand/insistence take a subjunctive (bare infinitive) in the that-clause: ''It requires that a clock still show proper time...'' (NOT ''shows'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: It requires that a clock still shows proper time...
+    good_example: It requires that a clock still show proper time...
+
+  - id: R-970
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p32
+    principle: Spell out one-word numbers in prose; use Arabic digits when a physical-unit value follows ('about twenty black holes' but '10 solar masses'). Sentence-initial numbers MUST be spelled out ('Twelve parameters...'). Numbers in a parallel series must use the same form. When two numbers modify each other, spell one out ('twenty 2 keV particles'). Standalone fractions are spelled out ('one half of the sample'). Continuous ranges use 'to' or en-dash ('1 to 2 m', '140–150 m'). Decades take lowercase 's' with NO apostrophe ('1930s', not '1930's').
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - about 20 black holes
+      - 10 solar masses (when standalone)
+      - 12 parameters were selected
+      - 1930's
+    good_examples:
+      - about twenty black holes
+      - 10 solar masses (with unit)
+      - Twelve parameters were selected
+      - 1930s
+
+  - id: R-971
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p33
+    principle: 'Italic vs roman typography: mathematical and physical-quantity symbols that CAN take a value are italic (x, y, z, A, B, C); UNITS are roman (kg, km, eV); named functions are roman (sin, cos, log, ln — LaTeX: \sin, \cos, \log, \ln); descriptive text in formulas is roman (\rm). Subscripts that are word abbreviations are roman (M_{\rm BH} — ''BH'' cannot take a value); subscripts that themselves take a value are italic (M_k where k is a variable). When M_{\rm BH} is used as a quantity in body text, the leading M is italic; only the descriptive subscript is roman.'
+    why: Most-cited typographic ESL error in physics writing.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. p23 example confirmed by sub-agent as reconstructed from context (PDF rendering issue) but content verified good.'
+    bad_examples:
+      - M_BH with italic 'BH' subscript
+      - sin in italic
+      - kg in italic
+    good_examples:
+      - M_{\rm BH}
+      - \sin
+      - roman kg
+
+  - id: R-972
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p33
+      - zhang_xu:p34
+    principle: 'Abbreviations: ''Professor'' → ''Prof.'' (not ''Pro.''); ''Doctor'' → ''Dr.'' (not ''Doc.''); insert a space after the period (''Prof. Zhang'', not ''Prof.Zhang''). ''Figure'' → ''Fig.'', ''Table'' → ''Tbl.'' — abbreviations must NOT appear at sentence start, and require a space before the numeral (''Figure 6'', ''Fig. 6'', ''Tbl. 10'', not ''Figure.6'', ''Figure6'', ''Fig.6'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - Dear Pro.Zhang
+      - Doc. Smith
+      - Figure.6
+      - Fig.6
+      - Tbl10
+    good_examples:
+      - Dear Prof. Zhang
+      - Dr. Smith
+      - Figure 6
+      - Fig. 6
+      - Tbl. 10
+
+  - id: R-973
+    category: format
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p34
+    principle: 'Spacing (high-frequency L1-transfer error because Chinese has no word-spacing): (1) insert a space between a numeric value and its unit (''10 eV'', ''20 kg'', ''40 km''); EXCEPTION: no space before degree/minute/second of arc or Celsius (''2°'', ''10′'', ''5″'', ''30℃''). (2) Opening parenthesis ''('' gets a space before but none after; closing '')'' gets no space before but a space after (unless followed by punctuation). (3) Comma, period, semicolon take NO space before and MUST have a space after. (4) Abbreviation period requires a following space (''Dr. Liu'', not ''Dr.Liu''). (5) No spaces around a slash joining paired words (''his/her'').'
+    why: Zhang & Xu explicitly attribute this pattern to L1 interference ('由于中文没有空格的概念'). This is a high-confidence Chinese-author signal.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - This problem has been solved(Einstein 1915)and consequently applied to many astrophysical settings( Freedman 1932;Lieu 1945).
+      - From Figure 3,we find that Dr.Liu's calculations...
+      - From Fig.3,we find that Dr.Liu's calculations...
+      - 10eV
+      - his / her
+    good_examples:
+      - This problem has been solved (Einstein 1915) and consequently applied to many astrophysical settings (Freedman 1932; Lieu 1945).
+      - From Figure 3, we find that Dr. Liu's calculations...
+      - 10 eV
+      - his/her
+
+  - id: R-974
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p34
+      - zhang_xu:p35
+    principle: 'When a reference is a grammatical subject or object, write the year in parentheses: ''Zhang et al. (1999) have shown...''. When the reference is NOT a grammatical constituent, the whole citation goes in parentheses: ''...black holes can eat matter (Zhang et al. 1999)''. Never write ''Zhang et al. 1999 have shown...'' (year outside parentheses when author is subject) and never nest parentheses around the year: ''(Zhang et al. (1999))'' is wrong.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - Zhang et al. 1999 have shown...
+      - (Zhang et al. (1999))
+    good_examples:
+      - Zhang et al. (1999) have shown...
+      - (Zhang et al. 1999)
+
+  - id: R-975
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p35
+    principle: 'Sub-images of a multi-panel figure are called ''panels'' (top/middle/bottom/upper/upper-left/lower-right), NOT ''sub-figures''. Line-type vocabulary: ''solid line'', ''dotted line'' (not ''dot line''), ''dashed line'' (not ''dash line''), ''dot-dashed line''. Every axis must have a name and a unit. Plot text must be at least as large as body text when printed at journal size; most plotting programs default to too-small fonts.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - sub-figure
+      - dot line
+      - dash line
+    good_examples:
+      - panel
+      - dotted line
+      - dashed line
+
+  - id: R-976
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p35
+    principle: 'Zhang & Xu prescribe: ''In scientific writing, prefer the passive voice; avoid "People have done...". Use "It has been calculated... by xxx", or just cite.'' They ALSO note (p37) the inverse: do NOT use the passive where active is required.'
+    why: 'Voice choice is contextual: passive is required for some verbs (R-946) and forbidden for others (R-947). The high-level preference is where Zhang & Xu diverge from modern Anglo-American style guides.'
+    note: 'DOCTRINE CONFLICT — Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. This prescription CONTRADICTS Greg''s class6/class7 doctrine (active preferred for clarity; see Duke''s three principles R-200). Treat as context-dependent: where Zhang & Xu and Greg disagree, Greg wins. Adopt this rule ONLY for the specific verb-form cases in R-946/R-947, not as a blanket voice preference.'
+    greg_comment_template: Voice here is fine in the active — modern astronomy style guides (Duke, Caltech ay31) prefer active. Zhang & Xu's blanket passive-voice preference is dated.
+
+  - id: R-977
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p37
+      - zhang_xu:p38
+    principle: 'Tense rules for scientific writing: (1) describe your own work in THIS paper — present simple (''We study...'', ''We analyze these data...''); (2) describe your own earlier work — past simple; (3) describe others'' earlier work — past simple; (4) when your current work continues earlier work (yours or others''), describe that earlier work in present perfect (''It has been shown that...''); (5) Summary section: present/past/present perfect all acceptable; (6) response-to-referee letter: past simple or present perfect (''We included Figure 2...'', ''We have improved the manuscript substantially.''); (7) universal facts now accepted (''the Earth is round'', ''according to Einstein, energy is proportional to mass'') take present simple; (8) in the FINAL draft of Abstract and Conclusions, prefer present perfect to state new results: ''We have studied...'', ''We have calculated...'', ''We have obtained...'', ''We have shown...'', ''We have found that...''.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - We studied the spectral properties in this paper. (in Abstract, intending new result)
+      - Einstein showed that energy is proportional to mass. (universal fact → present simple)
+    good_examples:
+      - We have studied the spectral properties...
+      - According to Einstein, energy is proportional to mass.
+
+  - id: R-978
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p40
+    principle: Apart from imperatives, a complete English sentence must have exactly ONE subject (plus predicate and object). Multiple subjects in one clause (a typical Chinese run-on) are ungrammatical. Fix with subordination ('because...') or a semicolon.
+    why: Chinese allows subject-drop and subject stacking; English does not.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - The black hole binary is a very exciting source of high frequency QPOs, we therefore decided to study it.
+      - The black hole binaries contain a primary black hole and a companion star, the mass exchange between them through an accretion disk...
+    good_examples:
+      - The black hole binary is a very exciting source of high frequency QPOs; we therefore decided to study it.
+      - We decided to study the black hole binary, because it is a very exciting source of high frequency QPOs.
+
+  - id: R-979
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p40
+    principle: 'Chinglish verb-form errors: ''is come from''/''is coming from'' → ''comes from'' or ''is from''; ''is originated from'' → ''originates from''; ''is also have''/''is also having'' → ''also has''; ''There will have...'' (calque of Chinese 会有/将有) → ''There will be...''.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - It is come from
+      - It is originated from
+      - is also have a relativistic jet
+      - There will have an ESAC-HXMT workshop
+    good_examples:
+      - It comes from
+      - It originates from
+      - also has a relativistic jet
+      - There will be an ESAC-HXMT workshop
+
+  - id: R-980
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p40
+    principle: 'Avoid colloquial intensifiers in scientific writing: ''a little low'' → ''slightly too low'' or ''somewhat low''. Use ''currently'' instead of ''now'' in formal scientific prose.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - Its surface temperature is a little low.
+      - now
+    good_examples:
+      - Its surface temperature is slightly too low.
+      - currently
+
+  - id: R-981
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p41
+    principle: 'Subject-verb agreement: the verb''s number agrees with the grammatical HEAD of the subject, not the nearest noun. ''The energy spectrum of black hole binaries IS mostly flat'' (head = spectrum, singular). ''data'' is treated as PLURAL in scientific writing (''data are'', not ''data is''). ''each'' governs a singular noun and singular verb (''The flux of each source was used'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - The energy spectrum of the two sources are different.
+      - The fluxes of each source were used.
+      - The original and actual data is inconsistent.
+      - The energy spectrum of black hole binaries are mostly flat.
+    good_examples:
+      - The energy spectrum of the two sources is different.
+      - The flux of each source was used.
+      - The original and actual data are inconsistent.
+      - The energy spectrum of black hole binaries is mostly flat.
+
+  - id: R-982
+    category: grammar
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p41
+    principle: 'Missing copula: Chinese often drops ''be'' where English requires it. ''The black hole mass related to the mass function'' → ''The black hole mass IS related to the mass function.'' Inverse case also occurs (Chinese ''是'' where English does not use ''be'').'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: The black hole mass related to the mass function.
+    good_example: The black hole mass is related to the mass function.
+
+  - id: R-983
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p41
+    principle: 'Misplaced modifier / wrong head noun: ''The first detected bursts with S/N > 5'' reads as ''detected'' modifying ''bursts'', but the intended meaning is ''first [bursts detected with S/N > 5]''. Reduce the relative clause correctly: ''The first bursts detected with signal-to-noise ratio larger than 5 are selected for further analysis.'''
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+
+  - id: R-984
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p42
+    principle: '''is divided into'' requires naming the partition explicitly: ''can be divided into two classes: stellar-mass and super-massive'' — NOT ''is divided into stellar mass and super massive''. Distinguish ''speed'' (scalar, |velocity|) from ''velocity'' (vector). When a quantity has a sign ambiguity (e.g. ''recession velocity of the Universe''), use ''speed'' for the magnitude. Chinese 速度 is ambiguous.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Physics-specific.'
+    bad_examples:
+      - The black hole phenomenon is divided into stellar mass and super massive.
+      - the recession velocity of the Universe (when magnitude is meant)
+    good_examples:
+      - 'The black hole phenomenon can be divided into two classes: stellar-mass and super-massive.'
+      - the recession speed of the Universe
+
+  - id: R-985
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p43
+    principle: Place the MAIN meaning at the FRONT of the sentence; place purpose, location, reason, and time at the END. Chinese ordering (background-first) is the reverse of English preferred ordering (claim-first). This is an emphasis rule, not a hard grammar rule — front-loaded versions are usually 'not grammatically wrong' but misplace emphasis.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. This strongly reinforces Greg''s own class2 inverse-pyramid rule (R-001) — Zhang & Xu independently prescribe the same main-point-first doctrine.'
+    bad_examples:
+      - For the application in galaxy formation, this paper studies...
+      - To ensure sufficient signal to noise ratio, this source was observed for three days.
+      - When f is taken as the control parameter, the inferred values of g are shown in Fig. 8.
+      - Based on the observations presented here, it is found that this system contains a black hole.
+    good_examples:
+      - This paper studies... for application in galaxy formation.
+      - This source was observed for three days to ensure sufficient signal to noise ratio.
+      - The inferred values of g are shown in Fig. 8 when f is taken as the control parameter.
+      - It is found that this system contains a black hole, based on the observations presented here.
+
+  - id: R-986
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p43
+    principle: Avoid over-complicated Chinese-style sentences with many subjects and nested clauses — they read fine when mentally translated back into Chinese but are unwieldy in English. Split into shorter sentences, and move parenthetical 'as shown by...' phrases to clause ends.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+
+  - id: R-987
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p44
+    principle: Chinese idiom is 'because...therefore' (因为…所以); English idiom is the REVERSE — state the conclusion first, then the reason ('therefore...because'). This mismatch is, per Zhang & Xu, the leading cause of awkward or intent-miscommunicating Chinese-English prose.
+    why: Reinforces R-985 (claim-first) for causal constructions specifically.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_example: Because this source is very luminous and shows extremely strong variability, we thus conclude it must contain a black hole.
+    good_example: We thus conclude this source must contain a black hole, because it is very luminous and shows extremely strong variability.
+
+  - id: R-988
+    category: structure
+    severity: error
+    strictness: law
+    source:
+      - zhang_xu:p44
+    principle: 'Two fixed scientific-English patterns: ''A increases with increasing B'' or simply ''A increases with B'' (NOT ''A increases by increasing B'', ''A increases with B increases'', ''A increases with increases B''). Inverse: ''A decreases with increasing B''. Do NOT write ''increases with increasing of the X'' — drop ''of the''.'
+    why: These two templates are the canonical English renderings of Chinese 'A 随 B 增加而增加/减少'.
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule.'
+    bad_examples:
+      - the inner disk radius increases with increasing of the disk accretion rate.
+      - A increases by increasing B.
+      - A increases with B increases.
+    good_examples:
+      - the inner disk radius increases with the disk accretion rate.
+      - A increases with increasing B.
+      - A decreases with increasing B.
+
+  - id: R-989
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - zhang_xu:p16
+      - zhang_xu:p17
+    principle: 'Translate Chinese place names correctly: split proper name from generic name (Taihang Mountains, Hongze Lake, the Huaihe River, the Bohai Sea); use the apostrophe separator where a/o/e begins a syllable following another syllable to prevent misreading (''Xi''an City'', NOT ''Xian City''); use ''Shaanxi'' (double-a) for 陕西 and ''Shanxi'' for 山西.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Niche for astronomy papers but included for completeness.'
+
+  - id: R-990
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - zhang_xu:p24
+      - zhang_xu:p25
+    principle: 'Use the correct preposition collocation (Zhang & Xu Table 6 — high-frequency errors): ''agree on terms'', ''agree to a proposal'', ''agree with a person'', ''begin by/from/with'', ''capable of doing'', ''capacity to do'', ''conform to'' (resemble) vs ''conform with'' (in harmony with), ''consistent with'', ''correspond to'' (resemble) vs ''correspond with'' (communicate), ''differ from something'' (comparison) vs ''differ with somebody'' (disagree), ''evidence for a theory'' vs ''evidence of something'', ''indifferent to'', ''preference for'', ''prevent from doing'', ''range from X to Y'', ''refer to'', ''result from'' (源于) vs ''result in'' (导致) vs ''result of'' (结果), ''relieve from a duty'', ''responsibility for an action'' vs ''responsibility to someone''.'
+    note: 'Source: Zhang & Xu (2010), cited by Greg on class7:p44. Not Greg''s own rule. Cross-reference: class7 R-238 covers the high-level principle; this entry aggregates the full Zhang & Xu reference table.'
+    greg_comment_template: 'Per Zhang & Xu: check the preposition collocation — ''{verb} {wrong_prep}'' should be ''{verb} {right_prep}''.'

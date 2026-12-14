@@ -1,0 +1,622 @@
+version: 1
+provenance: greg_lecture
+rules:
+
+  - id: R-L03-001
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §A [14:16]
+    principle: Write for the reader, not for yourself.
+    why: 'Except for the thesis proposal, papers are written for other people. The 对牛弹琴 (''playing the lute to the cow'') idiom: you may be playing for yourself, but if you want the reader to enjoy it, write to them.'
+    applies_at: whole-paper level, especially Introduction and Discussion
+    overlaps:
+      - R-L01-004
+    overlap_note: lecture1 R-L01-004 covers 'write FOR reader'; lecture3 version adds the 对牛弹琴 framing and is paired with the 'readers are lazy' emphasis.
+    note: Greg's go-to opening for the lecture on structure.
+
+  - id: R-L03-002
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §B [16:42]
+    principle: Around 35 words, check whether the sentence still has a clear main clause and a manageable number of ideas.
+    why: Long sentences lose readers. Greg scans sentence length first when editing.
+    applies_at: sentence level
+    overlaps:
+      - R-449
+      - R-506
+    bad_example: We find, after applying our correction for differential extinction using the method of Cardelli et al. (1989) with R_V = 3.1, and after also correcting for the contribution from underlying chromospheric activity following the procedure described in Section 2.3, that the abundance is depleted by approximately 1.2 dex relative to the standard value.
+    good_example: We correct for differential extinction (Cardelli et al. 1989; R_V = 3.1) and chromospheric activity (Section 2.3). The abundance is depleted by ~1.2 dex relative to the standard value.
+    note: The example illustrates how a chain of clauses can obscure the action.
+
+  - id: R-L03-003
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §B [16:42]
+    principle: Around 150 words, check whether a paragraph still develops one point and remains easy to scan.
+    why: Full-column paragraphs are physically difficult to read. Greg skips them. Visual block of text signals 'move on' to the reader.
+    applies_at: paragraph level
+    overlaps:
+      - R-L02-009
+    overlap_note: R-L02-009 discusses sections. R-449 and R-506 cover length as a cue to check readability.
+
+  - id: R-L03-004
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §B [16:42]
+    principle: Avoid full-column paragraphs (single paragraph spanning the entire text column).
+    why: Greg's brain skips these. Even if the writing is fine, the visual block triggers 'this is too dense'.
+    applies_at: paragraph level
+    overlaps: []
+    note: Visual-design reinforcement of R-L03-003.
+
+  - id: R-L03-005
+    category: structure
+    severity: style
+    strictness: guideline
+    source:
+      - lecture3 §C [18:52]
+    principle: Greg favors descriptive headings when these help readers locate a finding or distinguish adjacent topics.
+    why: A conventional heading can orient readers well, especially with descriptive subheadings or a prescribed journal structure.
+    applies_at: section/subsection titles
+    overlaps: []
+    bad_example: '3 Results
+
+      3.1 Analysis
+
+      3.2 Discussion of results'
+    good_example: '3 Results
+
+      3.1 Stellar mass estimates from SED fitting
+
+      3.2 Comparison with previous measurements'
+    note: Greg accepts 'Introduction' as a generic title but discourages generic Results/Analysis/Discussion subsection names.
+
+  - id: R-L03-006
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §C, §F [18:52, 32:00]
+    principle: Use parallel section/subsection titles when comparing items.
+    why: If each subsection compares a different simulation (TNG, EAGLE, Illustris), use the same subsection structure within each — only the name changes. Readers can follow the comparison without rereading.
+    applies_at: sections that compare multiple items
+    overlaps: []
+    note: Pairs with R-L03-007 (parallel sentence/paragraph structures for arguments).
+
+  - id: R-L03-007
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §F [23:16, 32:00]
+    principle: Use parallel sentence and paragraph structures when comparing items or arguments.
+    why: If you describe model A as 'X because Y, despite Z', describe model B in the same order. Reader's pattern-matching does the work.
+    applies_at: comparison paragraphs
+    overlaps:
+      - R-L03-006
+    overlap_note: R-L03-006 is at section-title level; R-L03-007 is at sentence/paragraph level.
+
+  - id: R-L03-008
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §D [20:06]
+    principle: Long subsections benefit from an introductory paragraph that states the conclusion.
+    why: The introductory paragraph sets the stage AND often contains the subsection's conclusion. Subsequent paragraphs support that conclusion.
+    applies_at: subsection openings
+    overlaps: []
+    note: Operationalizes the inverse-pyramid at subsection level.
+
+  - id: R-L03-009
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §D [24:09]
+    principle: One topic per paragraph.
+    why: 'Unfocused paragraphs are very hard to read. Reverse-outline to check: each paragraph should reduce to a single topical claim.'
+    applies_at: paragraph level
+    overlaps: []
+    note: Greg recommends reverse outlining as the editing technique.
+
+  - id: R-L03-010
+    category: transitions
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §D [24:49]
+    principle: The topic sentence should also transition from the previous paragraph.
+    why: 'Topic sentence has two jobs: signal what THIS paragraph is about, AND bridge from what came before. Topic = transition + topic.'
+    applies_at: paragraph openings
+    overlaps: []
+    note: Reinforces class7 transition-word rules with the dual-function framing.
+
+  - id: R-L03-011
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §E [25:27, 25:55, 26:58]
+    principle: Maintain consistent tense throughout the paper.
+    why: 'Greg''s preference: observations and data reduction in past tense; analysis in present tense (he ''feels like he''s doing it with the reader''); discussion of how the universe is in present tense. Other authors put more in past tense — fine, just be consistent.'
+    applies_at: verb tense across sections
+    overlaps: []
+    note: Greg-contested — your advisor may differ. Note Greg's specific convention.
+
+  - id: R-L03-012
+    category: transitions
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §F [27:37]
+    principle: Repeat key terms to maintain flow between paragraphs.
+    why: Repeating the technical term (not substituting synonyms) helps the reader track the through-line.
+    applies_at: cross-paragraph flow
+    overlaps: []
+    note: 'Counter-intuitive — many students think they should vary vocabulary. Greg says no: repeat the key term.'
+
+  - id: R-L03-013
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §F [27:37]
+    principle: Start paragraphs from familiar ideas; lead the reader to the unfamiliar.
+    why: If you start with unfamiliar ideas, the reader makes unintended connections. Starting familiar gives them a foothold.
+    applies_at: paragraph openings, sentence openings
+    overlaps: []
+    note: Connects to topic-sentence rule R-L03-010 — familiar-to-unfamiliar is one way to bridge.
+
+  - id: R-L03-014
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - lecture3 §G [29:15]
+    principle: Greg prefers a more explicit transition than sentence-initial 'Besides,' in formal prose.
+    why: An explicit connection can clarify whether the author is adding evidence or changing direction.
+    applies_at: any use of 'besides'
+    overlaps: []
+    note: This is a preference about register. 'Besides' can function as an adverb.
+
+  - id: R-L03-015
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §H [30:32]
+    principle: Do not use 'unfortunately' for empirical or technical observations.
+    why: '''Unfortunately, this point is two orders of magnitude below where it should be'' — that''s not unfortunate, that''s just the data. ''Unfortunately'' editorializes the universe. Reserve for genuinely subjective contexts (''unfortunately, the weather was bad'').'
+    applies_at: anywhere the word 'unfortunately' appears
+    overlaps: []
+    note: Anti-editorializing rule.
+
+  - id: R-L03-016
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §I [33:47]
+    principle: Write quickly, edit slowly.
+    why: Editing is where quality comes from. Get words on the page first; reorganize and refine afterwards.
+    applies_at: workflow
+    overlaps:
+      - R-L01-013
+    overlap_note: lecture1 R-L01-013 is the 10:1 editing ratio; lecture3 R-L03-016 is the operational 'write fast, edit slow' phrasing.
+
+  - id: R-L03-017
+    category: structure
+    severity: warn
+    strictness: law
+    source:
+      - lecture3 §I [36:21]
+    principle: Stay focused on the argument; do not add tangential material. (画蛇添足)
+    why: 'The 成语 画蛇添足 (''drawing a snake and adding feet''): the winner drew the snake fast, then added feet to show off — and lost. Don''t add feet to your snake. If material doesn''t serve the argument, cut it or move it to an appendix.'
+    applies_at: editing, scope decisions
+    overlaps: []
+    note: Greg invokes 画蛇添足 as the editing-doctrine slogan. Pairs with paper-length rule R-L03-018.
+
+  - id: R-L03-018
+    category: format
+    severity: warn
+    strictness: heuristic
+    source:
+      - lecture3 §I [37:18]
+    principle: Papers should be 10–12 pages. 15+ pages signals unfocused work.
+    why: Shorter papers are easier to read, easier to write, better focused. Nobody reads 25–30 page papers. (Greg admits he's bad at this himself — 'do as I say, not as I do'.)
+    applies_at: whole-paper scope
+    overlaps: []
+    note: Strong Greg preference. The 15-page threshold is firm.
+
+  - id: R-L03-019
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §J [38:17]
+    principle: Show, don't tell.
+    why: '''Galaxy formation is important'' — is it? Don''t tell the reader what to think. Show the evidence; let them draw the conclusion. Visuals do most of this work.'
+    applies_at: claims about importance, novelty, significance
+    overlaps: []
+    bad_example: Star formation is a fundamentally important process in astrophysics.
+    good_example: Star formation converts ~1–10 M_sun/yr of gas into stars in Milky-Way-like galaxies (Bigiel & Blitz 2012), setting the chemical and structural evolution of galaxies.
+
+  - id: R-L03-020
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §J [40:20, 42:59]
+    principle: Figures should be self-explanatory without the caption.
+    why: 80% of readers navigate by figures alone. Labels, legends, arrows belong in the figure itself, not just the caption.
+    applies_at: figure design
+    overlaps:
+      - R-L02-016
+    overlap_note: lecture2 R-L02-016 covers figure self-containment; lecture3 adds the '80% figure-only readers' framing and the 'label in figure' prescription.
+
+  - id: R-L03-021
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §K [46:09]
+    principle: Use large fonts in figures.
+    why: Small fonts are unreadable, especially for older readers. If your eyes can't read the labels, neither can the reader's.
+    applies_at: figure typography
+    overlaps: []
+    note: Greg jokes about his own eyes worsening — 'give it 30 years and you'll be there'.
+
+  - id: R-L03-022
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §K [46:09]
+    principle: No confusograms — figures with too much information packed in.
+    why: Readers skip them, don't understand them, don't remember them. If the idea is controversial, they won't believe it.
+    applies_at: figure design
+    overlaps: []
+    note: 'Greg''s term: ''confusogram''.'
+
+  - id: R-L03-023
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §K [49:10]
+    principle: 'Audience-test important figures: show without context, see if the viewer understands.'
+    why: If your office-mate can't follow the figure cold, neither can a reader. Especially important for the main result figure.
+    applies_at: main / important figures
+    overlaps: []
+    note: Office-mate test or group-meeting test.
+
+  - id: R-L03-024
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §K [47:50]
+    principle: Help readers see how the fit relates to the data. Greg stresses that the fit should be believable by eye.
+    why: With substantial scatter, readers need the uncertainty and the evidence behind the stated trend.
+    applies_at: figures with regression lines or correlation claims
+    overlaps: []
+    bad_example: A line over scattered points with no explanation of the fitted trend or its uncertainty.
+    good_example: Show the observed scatter with the fit, explain the uncertainty band and report the estimated slope and its uncertainty.
+    note: Assess presentation only. Never infer significance by eye or change binning, limits or uncertainties just to make a trend look stronger.
+
+  - id: R-L03-025
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §J [40:06, 46:09]
+    principle: Independent variable on x-axis, dependent on y-axis.
+    why: Standard convention; readers parse the figure wrong if axes are swapped.
+    applies_at: 2D plots
+    overlaps: []
+    note: Astronomy sometimes inverts (e.g., magnitude increasing upward), but check this is intentional.
+
+  - id: R-L03-026
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §L [50:50, 51:27]
+    principle: Design tables for downstream users — think about how others will use the data.
+    why: 'A useful table can be the most cited part of a paper (e.g., Picon & Mamajek 2013 — ~1500 citations, most readers never read the text). Ask: what columns would a user want? RA, Dec, properties?'
+    applies_at: large reference tables
+    overlaps: []
+    note: Pairs with the office-mate test (R-L03-023) — ask a coauthor to try downloading and using the table.
+
+  - id: R-L03-027
+    category: format
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §L [52:47]
+    principle: Move large tables to the appendix.
+    why: Two pages of tables in the main text disrupts the narrative. Main-text tables should be small and central.
+    applies_at: tables > 1 page
+    overlaps: []
+    note: Standard advice; Greg is firm on it.
+
+  - id: R-L03-028
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §L [53:36]
+    principle: Long derivations go in the appendix.
+    why: Even when derivations are fundamental (e.g., a new Athena++ module), the main text can describe the equations and outcomes; the derivation goes to the appendix where the module still stands on its own.
+    applies_at: equations and derivations
+    overlaps: []
+    note: Greg self-describes as a 'simple observer' — but the rule applies regardless of paper type.
+
+  - id: R-L03-029
+    category: word_choice
+    severity: style
+    strictness: guideline
+    source:
+      - lecture3 §M.1 [01:08:52]
+    principle: Greg prefers 'use' to 'utilize' when both express the same action.
+    why: The shorter word is familiar and direct.
+    applies_at: anywhere 'utilize' or 'utilizing' appears
+    overlaps: []
+    note: Greg lists this as one of his most-hated words. Covered in the language lecture.
+
+  - id: R-L03-030
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §M.1 [01:10:19]
+    principle: Avoid 'nature' as a vague descriptor.
+    why: People use 'nature' when they don't know how to define what they're talking about. 'Physical nature of...' is almost always replaceable with something more specific.
+    applies_at: anywhere 'nature' is used as a noun modifier
+    overlaps: []
+    note: 'Exception: when the object genuinely is undefined (''the nature of dark matter''), it''s tolerable. Greg still dislikes it.'
+
+  - id: R-L03-031
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §M.1 [01:10:47]
+    principle: '''Evidence'' is uncountable — use ''growing evidence'' or ''a growing body of evidence'', not ''a growing number of evidence''.'
+    why: Countability error. Greg flags this consistently in Chinese-ESL writing.
+    applies_at: uses of 'evidence'
+    overlaps: []
+    note: Common ESL trap.
+
+  - id: R-L03-032
+    category: word_choice
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §M.1 [01:11:24]
+    principle: Avoid 'key' as a generic emphasis word.
+    why: Overused. Has become a 'ChatGPT word'. When you find yourself writing 'key', ask what it actually means — usually you can cut it or be more specific.
+    applies_at: anywhere 'key' appears as an adjective
+    overlaps: []
+    note: Greg's anti-LLM-prose rule. Pairs with lecture2 R-L02-001 (ChatGPT-hua).
+
+  - id: R-L03-033
+    category: format
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §M.2 [01:09:41]
+    principle: Greg prefers numbering four or more distinct items. Check whether numbering helps the reader follow them.
+    why: A complex series can be hard to track or refer back to. Short parallel items often work inline.
+    applies_at: inline enumerations
+    overlaps: []
+    note: Greg's specific cutoff. Use (1), (2), (3), (4) inline or numbered list environment.
+
+  - id: R-L03-034
+    category: format
+    severity: style
+    strictness: guideline
+    source:
+      - lecture3 §M.3 [01:12:15]
+    principle: On arXiv, drop author initials from citation commands when possible.
+    why: Greg hates how author initials crowd the citation. He strips them in arXiv versions ('old people like me hate it'). The journal version will reinsert them automatically.
+    applies_at: citation style on arXiv submissions
+    overlaps: []
+    note: Greg-contested. Implemented via natbib's \citet vs \citeauthor or by manually editing the .bib.
+
+  - id: R-L03-035
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §M.3 [01:13:13]
+    principle: Prefer 'continuum' over 'continua' (and similar — default to the more common form).
+    why: Less common forms make the reader pause. Continuum is safer.
+    applies_at: any near-synonym choice
+    overlaps: []
+    note: 'Generalizes: when in doubt, pick the more common form.'
+
+  - id: R-L03-036
+    category: transitions
+    severity: style
+    strictness: guideline
+    source:
+      - lecture3 §M.4 [01:14:29]
+    principle: Consider a clause linking paragraphs if a single connective leaves the relationship unclear.
+    why: A short shared idea can show how the next point follows from the previous one.
+    applies_at: paragraph openings, especially between distinct topics
+    overlaps:
+      - R-L02-001
+    overlap_note: R-L02-001 also discusses formulaic transitions.
+
+  - id: R-L03-037
+    category: grammar
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §M.4 [01:16:10]
+    principle: Keep modifiers close to the nouns they modify.
+    why: Long-range modifiers create ambiguity and slow the reader.
+    applies_at: noun-phrase construction
+    overlaps: []
+    bad_example: the measurement reported in the catalog of the flux at 250 microns
+    good_example: the catalog measurement of the 250-micron flux
+    note: Noun and its modifier should be adjacent. Example generalized 2026-06-13.
+
+  - id: R-L03-038
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §M.5 [01:22:43]
+    principle: Split a long sentence where a change of focus or an embedded clause makes the main claim hard to follow.
+    why: Long sentences lose readers. If you find a sentence running past ~35 words (R-L03-002), look for a natural break point.
+    applies_at: sentence-level editing
+    overlaps:
+      - R-L03-002
+    overlap_note: R-L03-002 prompts the check. A split is one possible edit.
+
+  - id: R-L03-039
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §M.6 [01:23:44]
+    principle: State alternative models explicitly — do not leave them implied.
+    why: If you propose model X, the reader needs to know what model Y is to evaluate X. 'Implied' alternatives confuse the reader.
+    applies_at: Introduction (problem framing) and Discussion
+    overlaps: []
+    bad_example: We propose that the emission originates from shocked gas.
+    good_example: 'Two classes of model have been proposed: (i) shocked gas, in which...; (ii) photoionization, in which... Here we test (ii).'
+    note: Example generalized 2026-06-13.
+
+  - id: R-L03-040
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §M.7 [01:25:57]
+    principle: '''In this paper, ...'' is boring but useful — it reorients the reader after the problem setup.'
+    why: 'Signals: ''that was the problem; now here''s what we''re doing.'' Greg likes it even though it''s stylistically flat.'
+    applies_at: final paragraph of Introduction
+    overlaps: []
+    note: Counter to over-elaborate transitions. Boring is fine here.
+
+  - id: R-L03-041
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §M.7 [01:19:51]
+    principle: Split paragraphs that mix two distinct ideas.
+    why: One topic per paragraph (R-L03-009). When a paragraph contains two arguments (e.g., 'dust can explain X' AND 'high-density gas can also explain X'), the reader can't tell which is being defended.
+    applies_at: paragraph-level editing
+    overlaps:
+      - R-L03-009
+    overlap_note: R-L03-009 is the principle; R-L03-041 is the editing action.
+
+  - id: R-L03-042
+    category: structure
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §N.1 [01:34:00]
+    principle: The first sentence of the paper is the hardest to write — often written last.
+    why: It sets the frame for the entire Introduction. Greg often writes it last (other than the abstract). Aim for a bigger-picture hook that orients the reader to the field.
+    applies_at: opening sentence of Introduction
+    overlaps: []
+    note: Greg's editorial confession.
+
+  - id: R-L03-043
+    category: structure
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §N.2 [01:36:32]
+    principle: First paragraph of Introduction cites review papers, not 30 specific papers.
+    why: Grad students learn a field by finding recent reviews and reading the papers that cite them. Citing the review is also less citation-cluttered than 30 specific papers.
+    applies_at: Introduction ¶1
+    overlaps: []
+    note: Specific to the opening paragraph — later paragraphs cite specific papers.
+
+  - id: R-L03-044
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §N.3 [01:34:40]
+    principle: Cut redundant modifiers and wordy constructions.
+    why: If the modifier is already implied by the noun, cut it. If a verb phrase can be one word, use the one word.
+    applies_at: line editing
+    overlaps: []
+    bad_example: the data are carefully calibrated using standard procedures
+    good_example: the data are calibrated using standard procedures
+
+  - id: R-L03-045
+    category: word_choice
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §N.3 [01:34:50]
+    principle: '''providing constraints'' → ''constraining''. ''making an analysis of'' → ''analyzing''.'
+    why: Verb phrases masquerading as noun phrases are wordy and weak. Use the verb.
+    applies_at: line editing
+    overlaps: []
+    note: Anti-nominalization rule.
+
+  - id: R-L03-046
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §N.4 [01:37:54]
+    principle: First-paragraph framing should foreshadow the paper's actual argument.
+    why: If your paper argues that an observed effect comes from selection (not intrinsic physics), the Introduction's first paragraph should not frame the intrinsic-physics explanation as dominant — that throws the reader in the wrong direction.
+    applies_at: Introduction ¶1
+    overlaps: []
+    note: Logical-coherence rule — Intro framing and paper's conclusion must align. Example generalized 2026-06-13.
+
+  - id: R-L03-047
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §N.5 [01:39:02]
+    principle: Do not restate a correlation as if it were an explanation of itself.
+    why: '''X correlates with Y, as larger X corresponds to larger Y'' — the second clause IS the correlation, not an explanation. Cut the restatement.'
+    applies_at: sentence-level logic
+    overlaps: []
+    note: Tautology rule.
+
+  - id: R-L03-048
+    category: grammar
+    severity: style
+    strictness: heuristic
+    source:
+      - lecture3 §N.6 [01:39:55]
+    principle: Use 'either' only with a matching 'or'.
+    why: '''attributed to either X, Y, Z'' without an ''or'' is a grammar error.'
+    applies_at: any use of 'either'
+    overlaps: []
+    note: Common ESL slip.
+
+  - id: R-L03-049
+    category: logic
+    severity: warn
+    strictness: guideline
+    source:
+      - lecture3 §N.9 [01:45:50]
+    principle: Make the paper's contribution explicit relative to prior work.
+    why: If prior work already explained the phenomenon, what does THIS paper do beyond them? Don't write as if the problem is solved — the reader will think your paper is unnecessary.
+    applies_at: Introduction (positioning) and Discussion
+    overlaps: []
+    note: Pairs with R-L03-039 (state alternatives) and R-L03-046 (foreshadow argument). Prior-work reference generalized 2026-06-13.
