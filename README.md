@@ -6,17 +6,14 @@ An editing skill for astronomy papers and observing proposals. It helps authors 
 
 Astro Writing is based on **Greg Herczeg’s [Advanced Writing for Astronomy](https://gherczeg.github.io/writingcourse/)** at Peking University. This project adapts his course principles into editorial questions and example comments and is shared with his permission.
 
-## What a review looks like
+## Features
 
-> We detected Hα emission in 30 of the 100 stars. The median line luminosity of the sample is 0.002 solar luminosities.
-
-**“of the sample” · [R-L05-001](corpus/rules/lecture5_rules.yaml)**
-
-Does the median describe the 30 detections or all 100 stars? If it covers all 100, how did you account for the 70 non-detections?
-
-读者需要知道这个中位数代表哪一组恒星。如果统计涵盖全部目标，请说明如何处理未检出源。
-
-The skill leaves the choice of sample to the author. For a wording issue such as “may possibly perhaps indicate”, it can edit the phrase directly to “may indicate” while preserving the uncertainty.
+- **Review the argument** across a manuscript or within a single section. Check whether the discussion answers the research question and whether the results support the conclusions.
+- **Clarify methods and results** by flagging missing steps, ambiguous sample definitions, unclear comparisons and unexplained non-detections.
+- **Review observing proposals** for a clear connection between the science goal, the measurements needed and the requested telescope time.
+- **Get bilingual feedback** with short English comments tied to specific passages and Chinese explanations of why each change matters.
+- **Polish the language** while preserving the author’s voice, technical terms and degree of scientific certainty.
+- **Edit files directly or preview revisions.** Choose a section or the full manuscript. The skill summarizes changes and flags unresolved scientific questions for the author.
 
 ## Install
 
